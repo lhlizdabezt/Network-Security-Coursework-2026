@@ -1,0 +1,45 @@
+{
+  "release": "v1.1.0",
+  "date": "2026-08-24",
+  "status": "PASS",
+  "typst_files_checked": 8,
+  "packet_tracer_files": 4,
+  "supplemental_source_figures": 31,
+  "pdfs": [
+    {
+      "path": "labs/01-secure-passwords-ssh/report.pdf",
+      "pages": 26,
+      "bytes": 533709,
+      "text_characters": 25161,
+      "sha256": "4C3A24DC233DCED84101E389DEE89ABD17AD67E11D0CEEC0E358339AA23FA1DF",
+      "empty_pages": []
+    },
+    {
+      "path": "final-review/primary/Network-Security-Final-Review-Guide.pdf",
+      "pages": 39,
+      "bytes": 607129,
+      "text_characters": 38011,
+      "sha256": "CDBBCCC0DF305911E0499AC3F0525CF533485F166F7A56CD6E2AD632F198C323",
+      "empty_pages": []
+    },
+    {
+      "path": "final-review/supplemental/Network-Security-Supplemental-Review-Guide.pdf",
+      "pages": 105,
+      "bytes": 2418777,
+      "text_characters": 95405,
+      "sha256": "82E7EC14827D8D64396860BCCA991A314F8BD3A245ECDF7355DAD099E4B8333C",
+      "empty_pages": []
+    }
+  ],
+  "checks": {
+    "source_counts": "PASS",
+    "pka_sha256": "PASS",
+    "a4_geometry": "PASS",
+    "text_bounds": "PASS",
+    "mojibake_markers": "PASS",
+    "required_visuals": "PASS",
+    "svg_ascii_and_path_safety": "PASS",
+    "blocked_artifact_types": "PASS"
+  },
+  "errors": []
+}

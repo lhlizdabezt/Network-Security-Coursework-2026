@@ -1,15 +1,25 @@
-# Version 1.0.0
+# Version 1.1.0
 
-Initial public academic release.
+Complete Network Security assessment and final-review release.
 
-## Included
+## Added
 
-- Reproducible Typst source and PDF for the secure passwords and SSH laboratory.
-- Curated configuration, verification, and Packet Tracer assessment captures.
-- English Vigenere cryptanalysis domain glossary.
-- Aggregate QA record for two private revision-note projects.
-- Local and continuous verification workflows.
+- Four canonical Cisco Packet Tracer activity-state files:
+  - 4.4.8 - Configure Secure Passwords and SSH.
+  - 7.4.9 - Configure Server-Based Authentication with TACACS+ and RADIUS.
+  - 8.6.5 - Configure IP ACLs to Mitigate Attacks.
+  - 14.9.11 - Layer 2 VLAN Security.
+- Primary final-review guide: 97 questions, 417 choices, and 131 answer references.
+- Supplemental review guide: 230 questions, 979 choices, 323 answer rows, and 31 source figures.
+- English public covers, instructions, metrics, headers, captions, lab notes, artifact inventory, and expanded visual gallery.
 
-## Publication boundary
+## Verification
 
-Official Cisco activity files, lecturer material, Moodle content, answer banks, archives, extraction caches, and duplicate drafts are not included.
+- Rebuilt the secure-management report and both final-review PDFs from Typst source.
+- Checked every expected Packet Tracer file against its SHA-256 record.
+- Reconciled guide counts, PDF page geometry, text layers, metadata, and required figures.
+- Excluded raw HTML, blank duplicates, unrelated course files, caches, logs, archives, and redundant preview trees.
+
+## Evidence boundary
+
+Lab 1 includes report and screenshot evidence. Labs 2-4 remain binary submission artifacts whose assessment state must be inspected in Packet Tracer. Lab 4's labelled source matches an unlabelled local duplicate and is not presented as independently verified completion.

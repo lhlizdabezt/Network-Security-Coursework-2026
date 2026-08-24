@@ -1,19 +1,31 @@
 [CmdletBinding()]
-param()
+param(
+    [string]$PythonPath = $env:NETWORK_SECURITY_PYTHON
+)
 
 $ErrorActionPreference = "Stop"
 $repositoryRoot = (Resolve-Path (Join-Path $PSScriptRoot "..")).Path
-$labRoot = Join-Path $repositoryRoot "labs\01-secure-passwords-ssh"
 
-if (-not (Get-Command typst -ErrorAction SilentlyContinue)) {
-    throw "Typst was not found on PATH."
+foreach ($command in @("typst", "typstyle")) {
+    if (-not (Get-Command $command -ErrorAction SilentlyContinue)) {
+        throw "$command was not found on PATH."
+    }
 }
 
-if (-not (Get-Command typstyle -ErrorAction SilentlyContinue)) {
-    throw "typstyle was not found on PATH."
+if ([string]::IsNullOrWhiteSpace($PythonPath)) {
+    $pythonCommand = Get-Command python -ErrorAction SilentlyContinue
+    if (-not $pythonCommand) {
+        throw "Python was not found. Pass -PythonPath with a Python executable."
+    }
+    $PythonPath = $pythonCommand.Source
 }
 
-$typstFiles = Get-ChildItem -LiteralPath $labRoot -Recurse -File -Filter "*.typ"
+& $PythonPath -c "import fitz"
+if ($LASTEXITCODE -ne 0) {
+    throw "PyMuPDF is required by scripts/verify_repository.py."
+}
+
+$typstFiles = Get-ChildItem -LiteralPath $repositoryRoot -Recurse -File -Filter "*.typ"
 foreach ($typstFile in $typstFiles) {
     & typstyle --check $typstFile.FullName
     if ($LASTEXITCODE -ne 0) {
@@ -21,33 +33,40 @@ foreach ($typstFile in $typstFiles) {
     }
 }
 
-Push-Location $labRoot
-try {
-    & typst compile --root $labRoot "main.typ" "report.pdf"
-    if ($LASTEXITCODE -ne 0) {
-        throw "Typst compilation failed."
+$builds = @(
+    @{
+        Root = Join-Path $repositoryRoot "labs\01-secure-passwords-ssh"
+        Input = "main.typ"
+        Output = "report.pdf"
+    },
+    @{
+        Root = Join-Path $repositoryRoot "final-review\primary"
+        Input = "main.typ"
+        Output = "Network-Security-Final-Review-Guide.pdf"
+    },
+    @{
+        Root = Join-Path $repositoryRoot "final-review\supplemental"
+        Input = "main.typ"
+        Output = "Network-Security-Supplemental-Review-Guide.pdf"
     }
-}
-finally {
-    Pop-Location
-}
-
-$requiredEvidence = @(
-    "assets\topology-console.png",
-    "assets\assessment-rta.png",
-    "assets\assessment-sw1-security.png",
-    "assets\completion.png",
-    "report.pdf"
 )
 
-foreach ($relativePath in $requiredEvidence) {
-    $targetPath = Join-Path $labRoot $relativePath
-    if (-not (Test-Path -LiteralPath $targetPath -PathType Leaf)) {
-        throw "Required evidence is missing: $relativePath"
+foreach ($build in $builds) {
+    Push-Location $build.Root
+    try {
+        & typst compile --root $build.Root $build.Input $build.Output
+        if ($LASTEXITCODE -ne 0) {
+            throw "Typst compilation failed in $($build.Root)."
+        }
     }
-    if ((Get-Item -LiteralPath $targetPath).Length -eq 0) {
-        throw "Required evidence is empty: $relativePath"
+    finally {
+        Pop-Location
     }
 }
 
-Write-Host "Verification passed: $($typstFiles.Count) Typst files and $($requiredEvidence.Count) required artifacts."
+& $PythonPath (Join-Path $PSScriptRoot "verify_repository.py") $repositoryRoot
+if ($LASTEXITCODE -ne 0) {
+    throw "Repository verification failed."
+}
+
+Write-Host "Verification passed: $($typstFiles.Count) Typst files, $($builds.Count) PDF builds, four Packet Tracer activities, and two review datasets."

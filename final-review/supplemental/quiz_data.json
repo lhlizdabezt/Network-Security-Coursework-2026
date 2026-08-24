@@ -1,0 +1,4720 @@
+{
+  "document": {
+    "title": "Network Security Supplemental Review Guide",
+    "student": "Luong Hai Long",
+    "student_id": "22207056",
+    "source_policy": "Question prompts, options, answer markings, answer mappings, and exhibits come only from the seven supplied HTML files.",
+    "section_count": 7,
+    "question_count": 230,
+    "multiple_choice_count": 222,
+    "matching_count": 8,
+    "option_count": 979,
+    "answer_row_count": 323,
+    "image_count": 31
+  },
+  "sections": [
+    {
+      "title": "Modules 18–19 — VPNs",
+      "source_file": "Modules 18 - 19_ VPNs Group Exam Answers Full.html",
+      "source_sha256": "2e3f1ede8ad85cf078713e3cc17bff026025e245a188434d44a06d58b6b55fc1",
+      "question_count": 22,
+      "questions": [
+        {
+          "number": 1,
+          "type": "multichoice",
+          "question": "Which two statements describe the IPsec protocol framework? (Choose two.)",
+          "options": [
+            "AH uses IP protocol 51.",
+            "AH provides integrity and authentication.",
+            "AH provides encryption and integrity.",
+            "ESP uses UDP protocol 51.",
+            "AH provides both authentication and encryption."
+          ],
+          "correct_indices": [
+            0,
+            1
+          ],
+          "answer_rows": [
+            "AH uses IP protocol 51.",
+            "AH provides integrity and authentication."
+          ],
+          "images": []
+        },
+        {
+          "number": 2,
+          "type": "multichoice",
+          "question": "What technology is used to negotiate security associations and calculate shared keys for an IPsec VPN tunnel?",
+          "options": [
+            "PSK",
+            "SHA",
+            "3DES",
+            "IKE"
+          ],
+          "correct_indices": [
+            3
+          ],
+          "answer_rows": [
+            "IKE"
+          ],
+          "images": []
+        },
+        {
+          "number": 3,
+          "type": "multichoice",
+          "question": "What are the two modes used in IKE Phase 1? (Choose two.)",
+          "options": [
+            "passive",
+            "primary",
+            "main",
+            "secondary",
+            "aggressive"
+          ],
+          "correct_indices": [
+            2,
+            4
+          ],
+          "answer_rows": [
+            "main",
+            "aggressive"
+          ],
+          "images": []
+        },
+        {
+          "number": 4,
+          "type": "multichoice",
+          "question": "What takes place during IKE Phase 2 when establishing an IPsec VPN?",
+          "options": [
+            "Traffic is exchanged between IPsec peers.",
+            "IPsec security associations are exchanged.",
+            "ISAKMP security associations are exchanged.",
+            "Interesting traffic is identified."
+          ],
+          "correct_indices": [
+            1
+          ],
+          "answer_rows": [
+            "IPsec security associations are exchanged."
+          ],
+          "images": []
+        },
+        {
+          "number": 5,
+          "type": "matching",
+          "question": "A site-to-site IPsec VPN is to be configured. Place the configuration steps in order.",
+          "options": [],
+          "correct_indices": [],
+          "answer_rows": [
+            "Configure the ISAKMP policies for IKE Phase 2. → Step 1",
+            "Configure a Crypto Map for the IPsec Policy. → Step 2",
+            "Apply the IPsec Policy. → Step 3",
+            "Verify that the IPsec Tunnel is operational. → Step 4",
+            "Configure the ISAKMP policies for IKE Phase 1. → Step 5"
+          ],
+          "images": [
+            {
+              "source_url": "https://itexamanswers.net/wp-content/uploads/2021/05/2024-12-10_152245.jpg",
+              "local_path": "assets/s01_q05_01.jpg",
+              "source_sha256": "3ea7e2e55989b1ad1553a119e1adfafbcbaf763e19a6bd94d2e083c68427a049",
+              "stored_sha256": "3ea7e2e55989b1ad1553a119e1adfafbcbaf763e19a6bd94d2e083c68427a049",
+              "width_px": 1166,
+              "height_px": 504,
+              "format": "JPEG"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "type": "multichoice",
+          "question": "Refer to the exhibit. A VPN tunnel is configured on the WAN between R1 and R2. On which R1 interface(s) would a crypto map be applied in order to create a VPN between R1 and R2?",
+          "options": [
+            "G0/0 and G0/1",
+            "G0/0",
+            "all R1 interfaces",
+            "S0/0/0"
+          ],
+          "correct_indices": [
+            3
+          ],
+          "answer_rows": [
+            "S0/0/0"
+          ],
+          "images": [
+            {
+              "source_url": "https://itexamanswers.net/wp-content/uploads/2021/05/i273176v3n1_Chap8-1.jpg",
+              "local_path": "assets/s01_q06_01.jpg",
+              "source_sha256": "ddfedbee0c83b89794301b6e182f6b20282f7a72284f8a6da2ff6882a7671f31",
+              "stored_sha256": "ddfedbee0c83b89794301b6e182f6b20282f7a72284f8a6da2ff6882a7671f31",
+              "width_px": 418,
+              "height_px": 276,
+              "format": "JPEG"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "type": "multichoice",
+          "question": "Router R1 has configured ISAKMP policies numbered 1, 5, 9, and 203. Router R2 only has default policies. How will R1 attempt to negotiate the IKE Phase 1 ISAKMP tunnel with R2?",
+          "options": [
+            "R1 and R2 cannot match policies because the policy numbers are different.",
+            "R1 will attempt to match policy #1 with the most secure matching policy on R2.",
+            "R1 will try to match policy #203 with the most secure default policy on R2.",
+            "R1 will begin to try to match policy #1 with policy #65514 on R2."
+          ],
+          "correct_indices": [
+            1
+          ],
+          "answer_rows": [
+            "R1 will attempt to match policy #1 with the most secure matching policy on R2."
+          ],
+          "images": []
+        },
+        {
+          "number": 8,
+          "type": "multichoice",
+          "question": "When the CLI is used to configure an ISR for a site-to-site VPN connection, what is the purpose of the crypto map command in interface configuration mode?",
+          "options": [
+            "to configure the transform set",
+            "to bind the interface to the ISAKMP policy",
+            "to force IKE Phase 1 negotiations to begin",
+            "to negotiate the SA policy"
+          ],
+          "correct_indices": [
+            1
+          ],
+          "answer_rows": [
+            "to bind the interface to the ISAKMP policy"
+          ],
+          "images": []
+        },
+        {
+          "number": 9,
+          "type": "multichoice",
+          "question": "Which statement describes the effect of key length in deterring an attacker from hacking through an encryption key?",
+          "options": [
+            "The length of a key does not affect the degree of security.",
+            "The shorter the key, the harder it is to break.",
+            "The length of a key will not vary between encryption algorithms.",
+            "The longer the key, the more key possibilities exist."
+          ],
+          "correct_indices": [
+            3
+          ],
+          "answer_rows": [
+            "The longer the key, the more key possibilities exist."
+          ],
+          "images": []
+        },
+        {
+          "number": 10,
+          "type": "multichoice",
+          "question": "Which two statements describe a remote access VPN? (Choose two.)",
+          "options": [
+            "It may require VPN client software on hosts.",
+            "It requires hosts to send TCP/IP traffic through a VPN gateway.",
+            "It connects entire networks to each other.",
+            "It is used to connect individual hosts securely to a company network over the Internet.",
+            "It requires static configuration of the VPN tunnel."
+          ],
+          "correct_indices": [
+            0,
+            3
+          ],
+          "answer_rows": [
+            "It may require VPN client software on hosts.",
+            "It is used to connect individual hosts securely to a company network over the Internet."
+          ],
+          "images": []
+        },
+        {
+          "number": 11,
+          "type": "multichoice",
+          "question": "Which protocol creates a virtual point-to-point connection to tunnel unencrypted traffic between Cisco routers from a variety of protocols?",
+          "options": [
+            "IKE",
+            "IPsec",
+            "OSPF",
+            "GRE"
+          ],
+          "correct_indices": [
+            3
+          ],
+          "answer_rows": [
+            "GRE"
+          ],
+          "images": []
+        },
+        {
+          "number": 12,
+          "type": "multichoice",
+          "question": "How is “tunneling” accomplished in a VPN?",
+          "options": [
+            "New headers from one or more VPN protocols encapsulate the original packets.",
+            "All packets between two hosts are assigned to a single physical medium to ensure that the packets are kept private.",
+            "Packets are disguised to look like other types of traffic so that they will be ignored by potential attackers.",
+            "A dedicated circuit is established between the source and destination devices for the duration of the connection."
+          ],
+          "correct_indices": [
+            0
+          ],
+          "answer_rows": [
+            "New headers from one or more VPN protocols encapsulate the original packets."
+          ],
+          "images": []
+        },
+        {
+          "number": 13,
+          "type": "multichoice",
+          "question": "Which two scenarios are examples of remote access VPNs? (Choose two.)",
+          "options": [
+            "All users at a large branch office can access company resources through a single VPN connection.",
+            "A small branch office with three employees has a Cisco ASA that is used to create a VPN connection to the HQ.",
+            "A toy manufacturer has a permanent VPN connection to one of its parts suppliers.",
+            "A mobile sales agent is connecting to the company network via the Internet connection at a hotel.",
+            "An employee who is working from home uses VPN client software on a laptop in order to connect to the company network."
+          ],
+          "correct_indices": [
+            3,
+            4
+          ],
+          "answer_rows": [
+            "A mobile sales agent is connecting to the company network via the Internet connection at a hotel.",
+            "An employee who is working from home uses VPN client software on a laptop in order to connect to the company network."
+          ],
+          "images": []
+        },
+        {
+          "number": 14,
+          "type": "multichoice",
+          "question": "Which statement accurately describes a characteristic of IPsec?",
+          "options": [
+            "IPsec works at the application layer and protects all application data.",
+            "IPsec is a framework of standards developed by Cisco that relies on OSI algorithms.",
+            "IPsec is a framework of proprietary standards that depend on Cisco specific algorithms.",
+            "IPsec works at the transport layer and protects data at the network layer.",
+            "IPsec is a framework of open standards that relies on existing algorithms."
+          ],
+          "correct_indices": [
+            4
+          ],
+          "answer_rows": [
+            "IPsec is a framework of open standards that relies on existing algorithms."
+          ],
+          "images": []
+        },
+        {
+          "number": 15,
+          "type": "multichoice",
+          "question": "Which is a requirement of a site-to-site VPN?",
+          "options": [
+            "It requires hosts to use VPN client software to encapsulate traffic.",
+            "It requires the placement of a VPN server at the edge of the company network.",
+            "It requires a VPN gateway at each end of the tunnel to encrypt and decrypt traffic.",
+            "It requires a client/server architecture."
+          ],
+          "correct_indices": [
+            2
+          ],
+          "answer_rows": [
+            "It requires a VPN gateway at each end of the tunnel to encrypt and decrypt traffic."
+          ],
+          "images": []
+        },
+        {
+          "number": 16,
+          "type": "multichoice",
+          "question": "Consider the following configuration on a Cisco ASA:\ncrypto ipsec transform-set ESP-DES-SHA esp-des esp-sha-hmac\nWhat is the purpose of this command?",
+          "options": [
+            "to define the ISAKMP parameters that are used to establish the tunnel",
+            "to define the encryption and integrity algorithms that are used to build the IPsec tunnel",
+            "to define what traffic is allowed through and protected by the tunnel",
+            "to define only the allowed encryption algorithms"
+          ],
+          "correct_indices": [
+            1
+          ],
+          "answer_rows": [
+            "to define the encryption and integrity algorithms that are used to build the IPsec tunnel"
+          ],
+          "images": []
+        },
+        {
+          "number": 17,
+          "type": "multichoice",
+          "question": "What is needed to define interesting traffic in the creation of an IPsec tunnel?",
+          "options": [
+            "security associations",
+            "hashing algorithm",
+            "access list",
+            "transform set"
+          ],
+          "correct_indices": [
+            2
+          ],
+          "answer_rows": [
+            "access list"
+          ],
+          "images": []
+        },
+        {
+          "number": 18,
+          "type": "multichoice",
+          "question": "What is a function of the GRE protocol?",
+          "options": [
+            "to configure the set of encryption and hashing algorithms that will be used to transform the data sent through the IPsec tunnel",
+            "to encapsulate multiple OSI Layer 3 protocol packet types inside an IP tunnel",
+            "to configure the IPsec tunnel lifetime",
+            "to provide encryption through the IPsec tunnel"
+          ],
+          "correct_indices": [
+            1
+          ],
+          "answer_rows": [
+            "to encapsulate multiple OSI Layer 3 protocol packet types inside an IP tunnel"
+          ],
+          "images": []
+        },
+        {
+          "number": 19,
+          "type": "multichoice",
+          "question": "Refer to the exhibit. What HMAC algorithm is being used to provide data integrity?",
+          "options": [
+            "MD5",
+            "AES",
+            "SHA",
+            "DH"
+          ],
+          "correct_indices": [
+            2
+          ],
+          "answer_rows": [
+            "SHA"
+          ],
+          "images": [
+            {
+              "source_url": "https://itexamanswers.net/wp-content/uploads/2021/05/i272209v1n1_272209.jpg",
+              "local_path": "assets/s01_q19_01.jpg",
+              "source_sha256": "0ba1cb1f5f4c9f68656bf62e7c93403623fc9bcf129a59874eb08e442a579070",
+              "stored_sha256": "0ba1cb1f5f4c9f68656bf62e7c93403623fc9bcf129a59874eb08e442a579070",
+              "width_px": 554,
+              "height_px": 179,
+              "format": "JPEG"
+            }
+          ]
+        },
+        {
+          "number": 20,
+          "type": "multichoice",
+          "question": "Two corporations have just completed a merger. The network engineer has been asked to connect the two corporate networks without the expense of leased lines. Which solution would be the most cost effective method of providing a proper and secure connection between the two corporate networks?",
+          "options": [
+            "Cisco AnyConnect Secure Mobility Client with SSL",
+            "Cisco Secure Mobility Clientless SSL VPN",
+            "Frame Relay",
+            "remote access VPN using IPsec",
+            "site-to-site VPN"
+          ],
+          "correct_indices": [
+            4
+          ],
+          "answer_rows": [
+            "site-to-site VPN"
+          ],
+          "images": []
+        },
+        {
+          "number": 21,
+          "type": "multichoice",
+          "question": "Refer to the exhibit. What show command displays whether the securityk9 software is installed on the router and whether the EULA license has been activated?",
+          "options": [
+            "show running-config",
+            "show version",
+            "show interfaces s0/0/0",
+            "show crypto isakmp policy 1"
+          ],
+          "correct_indices": [
+            1
+          ],
+          "answer_rows": [
+            "show version"
+          ],
+          "images": [
+            {
+              "source_url": "https://itexamanswers.net/wp-content/uploads/2021/05/Network-Security-Version-1-Network-Security-1.0-Modules-18-19-VPNs-Group-Exam-Answers-03-1.png",
+              "local_path": "assets/s01_q21_01.png",
+              "source_sha256": "e15cdefb3c7eebedd1ae7159d348cbdce164a6eff3b8ec21aaea1048d9440248",
+              "stored_sha256": "e15cdefb3c7eebedd1ae7159d348cbdce164a6eff3b8ec21aaea1048d9440248",
+              "width_px": 704,
+              "height_px": 247,
+              "format": "PNG"
+            }
+          ]
+        },
+        {
+          "number": 22,
+          "type": "multichoice",
+          "question": "What type of traffic is supported by IPsec?",
+          "options": [
+            "IPsec supports all IPv4 traffic.",
+            "IPsec supports layer 2 multicast traffic.",
+            "IPsec supports all traffic permitted through an ACL.",
+            "IPsec only supports unicast traffic."
+          ],
+          "correct_indices": [
+            3
+          ],
+          "answer_rows": [
+            "IPsec only supports unicast traffic."
+          ],
+          "images": []
+        }
+      ]
+    },
+    {
+      "title": "Module 2 — Network Threats",
+      "source_file": "Module 2_ Quiz - Network Threats (Answers) Network Security.html",
+      "source_sha256": "508ec93acf7e7107ed2409b2666fcd36496e3c4f9b8d39510691c568dd8ad74c",
+      "question_count": 3,
+      "questions": [
+        {
+          "number": 1,
+          "type": "multichoice",
+          "question": "In what way are zombies used in security attacks?",
+          "options": [
+            "They probe a group of machines for open ports to learn which services are running.",
+            "They target specific individuals to gain corporate or personal information.",
+            "They are infected machines that carry out a DDoS attack.",
+            "They are maliciously formed code segments used to replace legitimate applications."
+          ],
+          "correct_indices": [
+            2
+          ],
+          "answer_rows": [
+            "They are infected machines that carry out a DDoS attack."
+          ],
+          "images": []
+        },
+        {
+          "number": 2,
+          "type": "multichoice",
+          "question": "What is an example of a local exploit?",
+          "options": [
+            "A threat actor performs a brute force attack on an enterprise edge router to gain illegal access.",
+            "A threat actor tries to gain the user password of a remote host by using a keyboard capture software installed on it by a Trojan.",
+            "A buffer overflow attack is launched against an online shopping website and causes the server crash.",
+            "Port scanning is used to determine if the Telnet service is running on a remote server."
+          ],
+          "correct_indices": [
+            1
+          ],
+          "answer_rows": [
+            "A threat actor tries to gain the user password of a remote host by using a keyboard capture software installed on it by a Trojan."
+          ],
+          "images": []
+        },
+        {
+          "number": 3,
+          "type": "multichoice",
+          "question": "Which two statements describe access attacks? (Choose two.)",
+          "options": [
+            "Password attacks can be implemented by the use of brute-force attack methods, Trojan horses, or packet sniffers.",
+            "Trust exploitation attacks often involve the use of a laptop to act as a rogue access point to capture and copy all network traffic in a public location, such as a wireless hotspot.",
+            "Buffer overflow attacks write data beyond the allocated buffer memory to overwrite valid data or to exploit systems to execute malicious code.",
+            "To detect listening services, port scanning attacks scan a range of TCP or UDP port numbers on a host.",
+            "Port redirection attacks use a network adapter card in promiscuous mode to capture all network packets that are sent across a LAN."
+          ],
+          "correct_indices": [
+            0,
+            2
+          ],
+          "answer_rows": [
+            "Password attacks can be implemented by the use of brute-force attack methods, Trojan horses, or packet sniffers.",
+            "Buffer overflow attacks write data beyond the allocated buffer memory to overwrite valid data or to exploit systems to execute malicious code."
+          ],
+          "images": []
+        }
+      ]
+    },
+    {
+      "title": "CCNA Cyber Ops v1.1 — Final Exam",
+      "source_file": "CCNA Cyber Ops (Version 1.1) - FINAL Exam Answers Full.html",
+      "source_sha256": "4a7e96e779b11caf4f964cc870e1b214a4b0f8b298e9f5b90b5f626334c60b6a",
+      "question_count": 62,
+      "questions": [
+        {
+          "number": 1,
+          "type": "multichoice",
+          "question": "Refer to the exhibit. A network security specialist issues the command tcpdump to capture events. What does the number 6337 indicate?",
+          "options": [
+            "the number of transactions currently captured",
+            "the process id of the tcpdump command",
+            "the port that tcpdump is listening to",
+            "the Snort signature id that tcpdump will watch and capture"
+          ],
+          "correct_indices": [
+            1
+          ],
+          "answer_rows": [
+            "the process id of the tcpdump command"
+          ],
+          "images": [
+            {
+              "source_url": "https://itexamanswers.net/wp-content/uploads/2020/07/i305687v1n2_305686.png",
+              "local_path": "assets/s03_q01_01.png",
+              "source_sha256": "6031d1997faebeb42d9a09c03b88f5dfdc71ce97a2a0ebce7175e60f06e36546",
+              "stored_sha256": "6031d1997faebeb42d9a09c03b88f5dfdc71ce97a2a0ebce7175e60f06e36546",
+              "width_px": 700,
+              "height_px": 123,
+              "format": "PNG"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "type": "multichoice",
+          "question": "How do cybercriminals make use of a malicious iFrame?",
+          "options": [
+            "The iFrame allows multiple DNS subdomains to be used.",
+            "The attacker embeds malicious content in business appropriate files.",
+            "The iFrame allows the browser to load a web page from another source.",
+            "The attacker redirects traffic to an incorrect DNS server."
+          ],
+          "correct_indices": [
+            2
+          ],
+          "answer_rows": [
+            "The iFrame allows the browser to load a web page from another source."
+          ],
+          "images": []
+        },
+        {
+          "number": 3,
+          "type": "multichoice",
+          "question": "What is a difference between symmetric and asymmetric encryption algorithms?",
+          "options": [
+            "Symmetric encryption algorithms are used to encrypt data. Asymmetric encryption algorithms are used to decrypt data.",
+            "Symmetric algorithms are typically hundreds to thousands of times slower than asymmetric algorithms.",
+            "Symmetric encryption algorithms are used to authenticate secure communications. Asymmetric encryption algorithms are used to repudiate messages.",
+            "Symmetric encryption algorithms use pre-shared keys. Asymmetric encryption algorithms use different keys to encrypt and decrypt data."
+          ],
+          "correct_indices": [
+            3
+          ],
+          "answer_rows": [
+            "Symmetric encryption algorithms use pre-shared keys. Asymmetric encryption algorithms use different keys to encrypt and decrypt data."
+          ],
+          "images": []
+        },
+        {
+          "number": 4,
+          "type": "multichoice",
+          "question": "What is a network tap?",
+          "options": [
+            "a Cisco technology that provides statistics on packets flowing through a router or multilayer switch",
+            "a technology used to provide real-time reporting and long-term analysis of security events",
+            "a feature supported on Cisco switches that enables the switch to copy frames and forward them to an analysis device",
+            "a passive device that forwards all traffic and physical layer errors to an analysis device"
+          ],
+          "correct_indices": [
+            3
+          ],
+          "answer_rows": [
+            "a passive device that forwards all traffic and physical layer errors to an analysis device"
+          ],
+          "images": []
+        },
+        {
+          "number": 5,
+          "type": "multichoice",
+          "question": "Refer to the exhibit. A network administrator is viewing some output on the Netflow collector. What can be determined from the output of the traffic flow shown?",
+          "options": [
+            "This is a UDP DNS response to a client machine.",
+            "This is a UDP DNS request to a DNS server.",
+            "This is a TCP DNS request to a DNS server.",
+            "This is a TCP DNS response to a client machine."
+          ],
+          "correct_indices": [
+            0
+          ],
+          "answer_rows": [
+            "This is a UDP DNS response to a client machine."
+          ],
+          "images": [
+            {
+              "source_url": "https://itexamanswers.net/wp-content/uploads/2020/07/5_i305289v1n1_Exhibit.png",
+              "local_path": "assets/s03_q05_01.png",
+              "source_sha256": "125bc858914fe33aca4fc9cbe4cc32bbe42632479a8ee914723b637fbd8b7588",
+              "stored_sha256": "125bc858914fe33aca4fc9cbe4cc32bbe42632479a8ee914723b637fbd8b7588",
+              "width_px": 611,
+              "height_px": 282,
+              "format": "PNG"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "type": "multichoice",
+          "question": "According to NIST, which step in the digital forensics process involves preparing and presenting information that resulted from scrutinizing data?",
+          "options": [
+            "examination",
+            "reporting",
+            "collection",
+            "analysis"
+          ],
+          "correct_indices": [
+            1
+          ],
+          "answer_rows": [
+            "reporting"
+          ],
+          "images": []
+        },
+        {
+          "number": 7,
+          "type": "multichoice",
+          "question": "A technician notices that an application is not responding to commands and that the computer seems to respond slowly when applications are opened. What is the best administrative tool to force the release of system resources from the unresponsive application?",
+          "options": [
+            "Event Viewer",
+            "System Restore",
+            "Add or Remove Programs",
+            "Task Manager"
+          ],
+          "correct_indices": [
+            3
+          ],
+          "answer_rows": [
+            "Task Manager"
+          ],
+          "images": []
+        },
+        {
+          "number": 8,
+          "type": "multichoice",
+          "question": "Which three technologies should be included in a security information and event management system in a SOC? (Choose three.)",
+          "options": [
+            "firewall appliance",
+            "threat intelligence",
+            "VPN connection",
+            "security monitoring",
+            "vulnerability tracking",
+            "intrusion prevention"
+          ],
+          "correct_indices": [
+            1,
+            3,
+            4
+          ],
+          "answer_rows": [
+            "threat intelligence",
+            "security monitoring",
+            "vulnerability tracking"
+          ],
+          "images": []
+        },
+        {
+          "number": 9,
+          "type": "multichoice",
+          "question": "In which situation is an asymmetric key algorithm used?",
+          "options": [
+            "An office manager encrypts confidential files before saving them to a removable device.",
+            "Two Cisco routers authenticate each other with CHAP.",
+            "User data is transmitted across the network after a VPN is established.",
+            "A network administrator connects to a Cisco router with SSH."
+          ],
+          "correct_indices": [
+            3
+          ],
+          "answer_rows": [
+            "A network administrator connects to a Cisco router with SSH."
+          ],
+          "images": []
+        },
+        {
+          "number": 10,
+          "type": "multichoice",
+          "question": "Which two statements are characteristics of a virus? (Choose two.)",
+          "options": [
+            "A virus replicates itself by independently exploiting vulnerabilities in networks.",
+            "A virus typically requires end-user activation.",
+            "A virus provides the attacker with sensitive data, such as passwords.",
+            "A virus can be dormant and then activate at a specific time or date.",
+            "A virus has an enabling vulnerability, a propagation mechanism, and a payload."
+          ],
+          "correct_indices": [
+            1,
+            3
+          ],
+          "answer_rows": [
+            "A virus typically requires end-user activation.",
+            "A virus can be dormant and then activate at a specific time or date."
+          ],
+          "images": []
+        },
+        {
+          "number": 11,
+          "type": "multichoice",
+          "question": "Which Windows Event Viewer log includes events regarding the operation of drivers, processes, and hardware?",
+          "options": [
+            "system logs",
+            "application logs",
+            "security logs",
+            "setup logs"
+          ],
+          "correct_indices": [
+            0
+          ],
+          "answer_rows": [
+            "system logs"
+          ],
+          "images": []
+        },
+        {
+          "number": 12,
+          "type": "multichoice",
+          "question": "What is the responsibility of the human resources department when handling a security incident?",
+          "options": [
+            "Perform actions to minimize the effectiveness of the attack and preserve evidence.",
+            "Review the incident policies, plans, and procedures for local or federal guideline violations.",
+            "Coordinate the incident response with other stakeholders and minimize the damage of the incident.",
+            "Apply disciplinary measures if an incident is caused by an employee."
+          ],
+          "correct_indices": [
+            3
+          ],
+          "answer_rows": [
+            "Apply disciplinary measures if an incident is caused by an employee."
+          ],
+          "images": []
+        },
+        {
+          "number": 13,
+          "type": "multichoice",
+          "question": "Which two net commands are associated with network resource sharing? (Choose two.)",
+          "options": [
+            "net use",
+            "net start",
+            "net share",
+            "net stop",
+            "net accounts"
+          ],
+          "correct_indices": [
+            0,
+            2
+          ],
+          "answer_rows": [
+            "net use",
+            "net share"
+          ],
+          "images": []
+        },
+        {
+          "number": 14,
+          "type": "multichoice",
+          "question": "A network security professional has applied for a Tier 2 position in a SOC. What is a typical job function that would be assigned to a new employee?",
+          "options": [
+            "monitoring incoming alerts and verifying that a true security incident has occurred",
+            "hunting for potential security threats and implementing threat detection tools",
+            "further investigating security incidents",
+            "serving as the point of contact for a customer"
+          ],
+          "correct_indices": [
+            2
+          ],
+          "answer_rows": [
+            "further investigating security incidents"
+          ],
+          "images": []
+        },
+        {
+          "number": 15,
+          "type": "multichoice",
+          "question": "What are three responsibilities of the transport layer? (Choose three.)",
+          "options": [
+            "meeting the reliability requirements of applications, if any",
+            "identifying the applications and services on the client and server that should handle transmitted data",
+            "multiplexing multiple communication streams from many users or applications on the same network",
+            "directing packets towards the destination network",
+            "formatting data into a compatible form for receipt by the destination devices",
+            "conducting error detection of the contents in frames"
+          ],
+          "correct_indices": [
+            0,
+            1,
+            2
+          ],
+          "answer_rows": [
+            "meeting the reliability requirements of applications, if any",
+            "identifying the applications and services on the client and server that should handle transmitted data",
+            "multiplexing multiple communication streams from many users or applications on the same network"
+          ],
+          "images": []
+        },
+        {
+          "number": 16,
+          "type": "multichoice",
+          "question": "Which technique is necessary to ensure a private transfer of data using a VPN?",
+          "options": [
+            "scalability",
+            "authorization",
+            "virtualization",
+            "encryption"
+          ],
+          "correct_indices": [
+            3
+          ],
+          "answer_rows": [
+            "encryption"
+          ],
+          "images": []
+        },
+        {
+          "number": 17,
+          "type": "multichoice",
+          "question": "As described by the SANS Institute, which attack surface includes the use of social engineering?",
+          "options": [
+            "Internet attack surface",
+            "software attack surface",
+            "human attack surface",
+            "network attack surface"
+          ],
+          "correct_indices": [
+            2
+          ],
+          "answer_rows": [
+            "human attack surface"
+          ],
+          "images": []
+        },
+        {
+          "number": 18,
+          "type": "multichoice",
+          "question": "Refer to the exhibit. A network administrator is showing a junior network engineer some output on the server. Which service would have to be enabled on the server to receive such output?",
+          "options": [
+            "SNMP",
+            "ICMP",
+            "debug",
+            "AAA"
+          ],
+          "correct_indices": [
+            0
+          ],
+          "answer_rows": [
+            "SNMP"
+          ],
+          "images": [
+            {
+              "source_url": "https://itexamanswers.net/wp-content/uploads/2020/07/i305287v1n1_snmp.png",
+              "local_path": "assets/s03_q18_01.png",
+              "source_sha256": "d94435f3e3e297604666f02eafedd0cc80868e97c5da0684115fc861e20aef52",
+              "stored_sha256": "d94435f3e3e297604666f02eafedd0cc80868e97c5da0684115fc861e20aef52",
+              "width_px": 683,
+              "height_px": 92,
+              "format": "PNG"
+            }
+          ]
+        },
+        {
+          "number": 19,
+          "type": "multichoice",
+          "question": "Which scenario is probably the result of activities by a group of hacktivists?",
+          "options": [
+            "The major power grid in a country is experiencing frequent attacks from another country.",
+            "The central database of student grades is accessed and a few grades are modified illegally.",
+            "The sales record files of recent years in a large company suddenly cannot be opened and an offer comes forward promising that the data could be restored for a hefty fee.",
+            "The internal emails related to the handling of an environmental disaster by a petroleum company appear on multiple websites."
+          ],
+          "correct_indices": [
+            3
+          ],
+          "answer_rows": [
+            "The internal emails related to the handling of an environmental disaster by a petroleum company appear on multiple websites."
+          ],
+          "images": []
+        },
+        {
+          "number": 20,
+          "type": "multichoice",
+          "question": "What are two advantages of the NTFS file system compared with FAT32? (Choose two.)",
+          "options": [
+            "NTFS is easier to configure.",
+            "NTFS provides more security features.",
+            "NTFS allows the automatic detection of bad sectors.",
+            "NTFS supports larger partitions.",
+            "NTFS allows faster access to external peripherals such as a USB drive.",
+            "NTFS allows faster formatting of drives."
+          ],
+          "correct_indices": [
+            1,
+            3
+          ],
+          "answer_rows": [
+            "NTFS provides more security features.",
+            "NTFS supports larger partitions."
+          ],
+          "images": []
+        },
+        {
+          "number": 21,
+          "type": "multichoice",
+          "question": "What two assurances does digital signing provide about code that is downloaded from the Internet? (Choose two.)",
+          "options": [
+            "The code is authentic and is actually sourced by the publisher.",
+            "The code contains no errors.",
+            "The code has not been modified since it left the software publisher.",
+            "The code contains no viruses.",
+            "The code was encrypted with both a private and public key."
+          ],
+          "correct_indices": [
+            0,
+            2
+          ],
+          "answer_rows": [
+            "The code is authentic and is actually sourced by the publisher.",
+            "The code has not been modified since it left the software publisher."
+          ],
+          "images": []
+        },
+        {
+          "number": 22,
+          "type": "multichoice",
+          "question": "Which statement identifies an important difference between the TACACS+ and RADIUS protocols?",
+          "options": [
+            "TACACS+ provides extensive accounting capabilities when compared to RADIUS.",
+            "RADIUS can cause delays by establishing a new TCP session for each authorization request.",
+            "The RADIUS protocol encrypts the entire packet transmission.",
+            "The TACACS+ protocol allows for separation of authentication from authorization."
+          ],
+          "correct_indices": [
+            3
+          ],
+          "answer_rows": [
+            "The TACACS+ protocol allows for separation of authentication from authorization."
+          ],
+          "images": []
+        },
+        {
+          "number": 23,
+          "type": "multichoice",
+          "question": "What is a function of SNMP?",
+          "options": [
+            "synchronizes the time across all devices on the network",
+            "provides a message format for communication between network device managers and agents",
+            "captures packets entering and exiting the network interface card",
+            "provides statistical analysis on packets flowing through a Cisco router or multilayer switch"
+          ],
+          "correct_indices": [
+            1
+          ],
+          "answer_rows": [
+            "provides a message format for communication between network device managers and agents"
+          ],
+          "images": []
+        },
+        {
+          "number": 24,
+          "type": "multichoice",
+          "question": "What commonly motivates cybercriminals to attack networks as compared to hactivists or state-sponsored hackers?",
+          "options": [
+            "fame seeking",
+            "financial gain",
+            "status among peers",
+            "political reasons"
+          ],
+          "correct_indices": [
+            1
+          ],
+          "answer_rows": [
+            "financial gain"
+          ],
+          "images": []
+        },
+        {
+          "number": 25,
+          "type": "multichoice",
+          "question": "In a networking class, the instructor tells the students to ping the other computers in the classroom from the command prompt. Why do all pings in the class fail?",
+          "options": [
+            "Port 25 is blocked and preventing the echo request from being transmitted.",
+            "The computers are on different networks.",
+            "A virus is on the classroom computers.",
+            "The Windows firewall is blocking the ping."
+          ],
+          "correct_indices": [
+            3
+          ],
+          "answer_rows": [
+            "The Windows firewall is blocking the ping."
+          ],
+          "images": []
+        },
+        {
+          "number": 26,
+          "type": "multichoice",
+          "question": "Which method can be used to harden a device?",
+          "options": [
+            "use SSH and disable the root account access over SSH",
+            "allow default services to remain enabled",
+            "maintain use of the same passwords",
+            "allow USB auto-detection"
+          ],
+          "correct_indices": [
+            0
+          ],
+          "answer_rows": [
+            "use SSH and disable the root account access over SSH"
+          ],
+          "images": []
+        },
+        {
+          "number": 27,
+          "type": "multichoice",
+          "question": "Because of implemented security controls, a user can only access a server with FTP. Which AAA component accomplishes this?",
+          "options": [
+            "auditing",
+            "authorization",
+            "accessibility",
+            "accounting",
+            "authentication"
+          ],
+          "correct_indices": [
+            1
+          ],
+          "answer_rows": [
+            "authorization"
+          ],
+          "images": []
+        },
+        {
+          "number": 28,
+          "type": "multichoice",
+          "question": "Which protocol translates a website name such as www.cisco.com into a network address?",
+          "options": [
+            "DNS",
+            "HTTP",
+            "FTP",
+            "DHCP"
+          ],
+          "correct_indices": [
+            0
+          ],
+          "answer_rows": [
+            "DNS"
+          ],
+          "images": []
+        },
+        {
+          "number": 29,
+          "type": "multichoice",
+          "question": "How might DNS be used by a threat actor to create mayhem?",
+          "options": [
+            "Change the timestamp on network messages in order to conceal the cyberattack.",
+            "Surveil or deny service from outside the corporate network.",
+            "Collect personal information and encode the data in outgoing DNS queries.",
+            "Intercept and decrypt network traffic."
+          ],
+          "correct_indices": [
+            2
+          ],
+          "answer_rows": [
+            "Collect personal information and encode the data in outgoing DNS queries."
+          ],
+          "images": []
+        },
+        {
+          "number": 30,
+          "type": "multichoice",
+          "question": "Refer to the exhibit. A cybersecurity analyst is viewing captured packets forwarded on switch S1. Which device has the MAC address d8:cb:8a:5c:d5:8a?",
+          "options": [
+            "web server",
+            "router DG",
+            "router ISP",
+            "PC-A",
+            "DNS server"
+          ],
+          "correct_indices": [
+            3
+          ],
+          "answer_rows": [
+            "PC-A"
+          ],
+          "images": [
+            {
+              "source_url": "https://itexamanswers.net/wp-content/uploads/2020/07/30_2020-07-28_085549.jpg",
+              "local_path": "assets/s03_q30_01.jpg",
+              "source_sha256": "8697e53bafdb9bd2f1471abc6196f73e8201e9cb0cf64396e6cd173e640a61c2",
+              "stored_sha256": "8697e53bafdb9bd2f1471abc6196f73e8201e9cb0cf64396e6cd173e640a61c2",
+              "width_px": 697,
+              "height_px": 381,
+              "format": "JPEG"
+            }
+          ]
+        },
+        {
+          "number": 31,
+          "type": "multichoice",
+          "question": "Which statement describes the policy-based intrusion detection approach?",
+          "options": [
+            "It compares the antimalware definitions to a central repository for the latest updates.",
+            "It compares the behaviors of a host to an established baseline to identify potential intrusion.",
+            "It compares the operations of a host against well-defined security rules.",
+            "It compares the signatures of incoming traffic to a known intrusion database."
+          ],
+          "correct_indices": [
+            2
+          ],
+          "answer_rows": [
+            "It compares the operations of a host against well-defined security rules."
+          ],
+          "images": []
+        },
+        {
+          "number": 32,
+          "type": "multichoice",
+          "question": "Why would threat actors prefer to use a zero-day attack in the Cyber Kill Chain weaponization phase?",
+          "options": [
+            "to launch a DoS attack toward the target",
+            "to get a free malware package",
+            "to avoid detection by the target",
+            "to gain faster delivery of the attack on the target"
+          ],
+          "correct_indices": [
+            2
+          ],
+          "answer_rows": [
+            "to avoid detection by the target"
+          ],
+          "images": []
+        },
+        {
+          "number": 33,
+          "type": "multichoice",
+          "question": "Which two services are provided by the NetFlow tool? (Choose two.)",
+          "options": [
+            "QoS configuration",
+            "usage-based network billing",
+            "log analysis",
+            "access list monitoring",
+            "network monitoring"
+          ],
+          "correct_indices": [
+            1,
+            4
+          ],
+          "answer_rows": [
+            "usage-based network billing",
+            "network monitoring"
+          ],
+          "images": []
+        },
+        {
+          "number": 34,
+          "type": "multichoice",
+          "question": "Why would a network administrator choose Linux as an operating system in the Security Operations Center (SOC)?",
+          "options": [
+            "The administrator has control over specific security functions, but not standard applications.",
+            "It is easier to use than other server operating systems.",
+            "More network applications are created for this environment.",
+            "It can be acquired at no charge."
+          ],
+          "correct_indices": [
+            3
+          ],
+          "answer_rows": [
+            "It can be acquired at no charge."
+          ],
+          "images": []
+        },
+        {
+          "number": 35,
+          "type": "multichoice",
+          "question": "Which two statements describe access attacks? (Choose two.)",
+          "options": [
+            "Buffer overflow attacks write data beyond the allocated buffer memory to overwrite valid data or to exploit systems to execute malicious code.",
+            "Port redirection attacks use a network adapter card in promiscuous mode to capture all network packets that are sent across a LAN.",
+            "Trust exploitation attacks often involve the use of a laptop to act as a rogue access point to capture and copy all network traffic in a public location, such as a wireless hotspot.",
+            "To detect listening services, port scanning attacks scan a range of TCP or UDP port numbers on a host.",
+            "Password attacks can be implemented by the use of brute-force attack methods, Trojan horses, or packet sniffers."
+          ],
+          "correct_indices": [
+            0,
+            4
+          ],
+          "answer_rows": [
+            "Buffer overflow attacks write data beyond the allocated buffer memory to overwrite valid data or to exploit systems to execute malicious code.",
+            "Password attacks can be implemented by the use of brute-force attack methods, Trojan horses, or packet sniffers."
+          ],
+          "images": []
+        },
+        {
+          "number": 36,
+          "type": "multichoice",
+          "question": "Which type of data would be considered an example of volatile data?",
+          "options": [
+            "temp files",
+            "log files",
+            "memory registers",
+            "web browser cache"
+          ],
+          "correct_indices": [
+            2
+          ],
+          "answer_rows": [
+            "memory registers"
+          ],
+          "images": []
+        },
+        {
+          "number": 37,
+          "type": "multichoice",
+          "question": "Which Linux command could be used to discover the process ID (PID) for a specific process before using the kill command?",
+          "options": [
+            "ps",
+            "ls",
+            "chkrootkit",
+            "grep"
+          ],
+          "correct_indices": [
+            0
+          ],
+          "answer_rows": [
+            "ps"
+          ],
+          "images": []
+        },
+        {
+          "number": 38,
+          "type": "multichoice",
+          "question": "Which two characteristics describe a worm? (Choose two.)",
+          "options": [
+            "infects computers by attaching to software code",
+            "travels to new computers without any intervention or knowledge of the user",
+            "hides in a dormant state until needed by an attacker",
+            "executes when software is run on a computer",
+            "is self-replicating"
+          ],
+          "correct_indices": [
+            1,
+            4
+          ],
+          "answer_rows": [
+            "travels to new computers without any intervention or knowledge of the user",
+            "is self-replicating"
+          ],
+          "images": []
+        },
+        {
+          "number": 39,
+          "type": "multichoice",
+          "question": "Which two roles are typically performed by a wireless router that is used in a home or small business? (Choose two.)",
+          "options": [
+            "WLAN controller",
+            "RADIUS authentication server",
+            "Ethernet switch",
+            "access point",
+            "repeater"
+          ],
+          "correct_indices": [
+            2,
+            3
+          ],
+          "answer_rows": [
+            "Ethernet switch",
+            "access point"
+          ],
+          "images": []
+        },
+        {
+          "number": 40,
+          "type": "multichoice",
+          "question": "Refer to the exhibit. If host A sends an IP packet to host B, what will the destination address be in the frame when it leaves host A?",
+          "options": [
+            "AA:AA:AA:AA:AA:AA",
+            "CC:CC:CC:CC:CC:CC",
+            "DD:DD:DD:DD:DD:DD",
+            "172.168.10.65",
+            "172.168.10.99",
+            "BB:BB:BB:BB:BB:BB"
+          ],
+          "correct_indices": [
+            5
+          ],
+          "answer_rows": [
+            "BB:BB:BB:BB:BB:BB"
+          ],
+          "images": [
+            {
+              "source_url": "https://itexamanswers.net/wp-content/uploads/2020/07/40_i274590v1n1_274590.png",
+              "local_path": "assets/s03_q40_01.png",
+              "source_sha256": "5d33eacb30c5ae6deb61d41810ec5008d30e7d3004258f7de8a4d9fc31fce96e",
+              "stored_sha256": "5d33eacb30c5ae6deb61d41810ec5008d30e7d3004258f7de8a4d9fc31fce96e",
+              "width_px": 584,
+              "height_px": 294,
+              "format": "PNG"
+            }
+          ]
+        },
+        {
+          "number": 41,
+          "type": "multichoice",
+          "question": "A threat actor has gained administrative access to a system and achieved the goal of controlling the system for a future DDoS attack by establishing a communication channel with a CnC owned by the threat actor. Which phase in the Cyber Kill Chain model describes the situation?",
+          "options": [
+            "delivery",
+            "exploitation",
+            "command and control",
+            "action on objectives"
+          ],
+          "correct_indices": [
+            3
+          ],
+          "answer_rows": [
+            "action on objectives"
+          ],
+          "images": []
+        },
+        {
+          "number": 42,
+          "type": "multichoice",
+          "question": "How is a source IP address used in a standard ACL?",
+          "options": [
+            "It is used to determine the default gateway of the router that has the ACL applied.",
+            "It is the address that is unknown, so the ACL must be placed on the interface closest to the source address.",
+            "It is the address to be used by a router to determine the best path to forward packets.",
+            "It is the criterion that is used to filter traffic."
+          ],
+          "correct_indices": [
+            3
+          ],
+          "answer_rows": [
+            "It is the criterion that is used to filter traffic."
+          ],
+          "images": []
+        },
+        {
+          "number": 43,
+          "type": "multichoice",
+          "question": "Refer to the exhibit. Which access list configuration on router R1 will prevent traffic from the 192.168.2.0 LAN from reaching the Restricted LAN while permitting traffic from any other LAN?",
+          "options": [
+            "R1(config-std-nacl)# permit any\nR1(config-std-nacl)# deny 192.168.2.0\nR1(config)# interface G0/2\nR1(config-if)# ip access-group BLOCK_LAN2 out",
+            "R1(config-std-nacl)# deny 192.168.2.0\nR1(config-std-nacl)# permit any\nR1(config)# interface G0/2\nR1(config-if)# ip access-group BLOCK_LAN2 out",
+            "R1(config-std-nacl)# deny 192.168.3.0\nR1(config-std-nacl)# permit any\nR1(config)# interface G0/2\nR1(config-if)# ip access-group BLOCK_LAN2 in"
+          ],
+          "correct_indices": [
+            1
+          ],
+          "answer_rows": [
+            "R1(config-std-nacl)# deny 192.168.2.0\nR1(config-std-nacl)# permit any\nR1(config)# interface G0/2\nR1(config-if)# ip access-group BLOCK_LAN2 out"
+          ],
+          "images": [
+            {
+              "source_url": "https://itexamanswers.net/wp-content/uploads/2020/07/43_i305684v1n1_305684.gif",
+              "local_path": "assets/s03_q43_01.png",
+              "source_sha256": "e02d6e7a138835b944355c734dab5dd20d5affaa0f234830392c5029728205e7",
+              "stored_sha256": "79f4e06d441372e2d3a68cbc39e9e7a92c5da66ae94df51a5b79e3548eecd84d",
+              "width_px": 570,
+              "height_px": 346,
+              "format": "PNG"
+            }
+          ]
+        },
+        {
+          "number": 44,
+          "type": "multichoice",
+          "question": "A company implements a security policy that ensures that a file sent from the headquarters office to the branch office can only be opened with a predetermined code. This code is changed every day. Which two algorithms can be used to achieve this task? (Choose two.)",
+          "options": [
+            "SHA-1",
+            "AES",
+            "3DES",
+            "HMAC",
+            "MD5"
+          ],
+          "correct_indices": [
+            1,
+            2
+          ],
+          "answer_rows": [
+            "AES",
+            "3DES"
+          ],
+          "images": []
+        },
+        {
+          "number": 45,
+          "type": "multichoice",
+          "question": "What is the result of using security devices that include HTTPS decryption and inspection services?",
+          "options": [
+            "The devices require continuous monitoring and fine tuning.",
+            "The devices introduce processing delays and privacy issues.",
+            "The devices must have preconfigured usernames and passwords for all users.",
+            "Monthly service contracts with reputable web filtering sites can be costly."
+          ],
+          "correct_indices": [
+            1
+          ],
+          "answer_rows": [
+            "The devices introduce processing delays and privacy issues."
+          ],
+          "images": []
+        },
+        {
+          "number": 46,
+          "type": "multichoice",
+          "question": "Which three are major categories of elements in a security operations center? (Choose three.)",
+          "options": [
+            "database engine",
+            "technologies",
+            "data center",
+            "people",
+            "Internet connection",
+            "processes"
+          ],
+          "correct_indices": [
+            1,
+            3,
+            5
+          ],
+          "answer_rows": [
+            "technologies",
+            "people",
+            "processes"
+          ],
+          "images": []
+        },
+        {
+          "number": 47,
+          "type": "multichoice",
+          "question": "What are two advantages of using the community VERIS database? (Choose two.)",
+          "options": [
+            "Data is in a format that allows for manipulation.",
+            "The data sets are compact for easy download.",
+            "The data is open and free to the public.",
+            "The access fee is minimal.",
+            "The database is sponsored and backed by governments."
+          ],
+          "correct_indices": [
+            0,
+            2
+          ],
+          "answer_rows": [
+            "Data is in a format that allows for manipulation.",
+            "The data is open and free to the public."
+          ],
+          "images": []
+        },
+        {
+          "number": 48,
+          "type": "multichoice",
+          "question": "Which device in a layered defense-in-depth approach denies connections initiated from untrusted networks to internal networks, but allows internal users within an organization to connect to untrusted networks?",
+          "options": [
+            "firewall",
+            "IPS",
+            "internal router",
+            "access layer switch"
+          ],
+          "correct_indices": [
+            0
+          ],
+          "answer_rows": [
+            "firewall"
+          ],
+          "images": []
+        },
+        {
+          "number": 49,
+          "type": "multichoice",
+          "question": "Based on the command output shown, which file permission or permissions have been assigned to the other user group for the data.txt file?",
+          "options": [
+            "read, write",
+            "read, write, execute",
+            "read",
+            "full access"
+          ],
+          "correct_indices": [
+            2
+          ],
+          "answer_rows": [
+            "read"
+          ],
+          "images": []
+        },
+        {
+          "number": 50,
+          "type": "multichoice",
+          "question": "What is indicated by a true negative security alert classification?",
+          "options": [
+            "Normal traffic is correctly ignored and erroneous alerts are not being issued.",
+            "An alert is verified to be an actual security incident.",
+            "Exploits are not being detected by the security systems that are in place.",
+            "An alert is incorrectly issued and does not indicate an actual security incident."
+          ],
+          "correct_indices": [
+            0
+          ],
+          "answer_rows": [
+            "Normal traffic is correctly ignored and erroneous alerts are not being issued."
+          ],
+          "images": []
+        },
+        {
+          "number": 51,
+          "type": "multichoice",
+          "question": "Which metric class in the CVSS Basic Metric Group identifies the impacts on confidentiality, integrity, and availability?",
+          "options": [
+            "Exploitability",
+            "Modified Base",
+            "Impact",
+            "Exploit Code Maturity"
+          ],
+          "correct_indices": [
+            2
+          ],
+          "answer_rows": [
+            "Impact"
+          ],
+          "images": []
+        },
+        {
+          "number": 52,
+          "type": "multichoice",
+          "question": "What are two evasion techniques that are used by hackers? (Choose two.)",
+          "options": [
+            "pivot",
+            "reconnaissance",
+            "rootkit",
+            "Trojan horse",
+            "phishing"
+          ],
+          "correct_indices": [
+            0,
+            2
+          ],
+          "answer_rows": [
+            "pivot",
+            "rootkit"
+          ],
+          "images": []
+        },
+        {
+          "number": 53,
+          "type": "multichoice",
+          "question": "Which technology might increase the security challenge to the implementation of IoT in an enterprise environment?",
+          "options": [
+            "CPU processing speed",
+            "data storage",
+            "cloud computing",
+            "network bandwidth"
+          ],
+          "correct_indices": [
+            2
+          ],
+          "answer_rows": [
+            "cloud computing"
+          ],
+          "images": []
+        },
+        {
+          "number": 54,
+          "type": "multichoice",
+          "question": "Which type of security threat would be responsible if a spreadsheet add-on disables the local software firewall?",
+          "options": [
+            "brute-force attack",
+            "Trojan horse",
+            "buffer overflow",
+            "DoS"
+          ],
+          "correct_indices": [
+            1
+          ],
+          "answer_rows": [
+            "Trojan horse"
+          ],
+          "images": []
+        },
+        {
+          "number": 55,
+          "type": "multichoice",
+          "question": "Why is Diffie-Hellman algorithm typically avoided for encrypting data?",
+          "options": [
+            "DH requires a shared key which is easily exchanged between sender and receiver.",
+            "Most data traffic is encrypted using asymmetrical algorithms.",
+            "DH runs too quickly to be implemented with a high level of security.",
+            "The large numbers used by DH make it too slow for bulk data transfers."
+          ],
+          "correct_indices": [
+            3
+          ],
+          "answer_rows": [
+            "The large numbers used by DH make it too slow for bulk data transfers."
+          ],
+          "images": []
+        },
+        {
+          "number": 56,
+          "type": "multichoice",
+          "question": "Which two net commands are associated with network resource sharing? (Choose two.)",
+          "options": [
+            "net use",
+            "net stop",
+            "net start",
+            "net share"
+          ],
+          "correct_indices": [
+            0,
+            3
+          ],
+          "answer_rows": [
+            "net use",
+            "net share"
+          ],
+          "images": []
+        },
+        {
+          "number": 57,
+          "type": "multichoice",
+          "question": "Which Linux command could be used to discover the process ID (PID) for a specific process before using the kill command?",
+          "options": [
+            "chkrootkit",
+            "grep",
+            "ls",
+            "ps"
+          ],
+          "correct_indices": [
+            3
+          ],
+          "answer_rows": [
+            "ps"
+          ],
+          "images": []
+        },
+        {
+          "number": 58,
+          "type": "matching",
+          "question": "Match the phase in the NIST incident response life cycle to the action.",
+          "options": [],
+          "correct_indices": [],
+          "answer_rows": [
+            "Document incident handling. → post-incident actvities",
+            "Conduct CSIRT response training. → preparation",
+            "Identify, analyze, and validate an incident. → detection and analysis",
+            "Implement procedures to contain the threat. → containment, eradication, and recovery"
+          ],
+          "images": [
+            {
+              "source_url": "https://itexamanswers.net/wp-content/uploads/2020/07/58_CCNA-Cybersecurity-Operations-Version-1.1-–-Final-Exam-Answers-2019-Full-100-001.png",
+              "local_path": "assets/s03_q58_01.png",
+              "source_sha256": "fc42bece940ee577c49bb52ae9071fda845fd5ef8f40777059c9e08075bc668b",
+              "stored_sha256": "fc42bece940ee577c49bb52ae9071fda845fd5ef8f40777059c9e08075bc668b",
+              "width_px": 670,
+              "height_px": 591,
+              "format": "PNG"
+            }
+          ]
+        },
+        {
+          "number": 59,
+          "type": "matching",
+          "question": "Match the alert classification with the description.",
+          "options": [],
+          "correct_indices": [],
+          "answer_rows": [
+            "malicious traffic is correctly identified as a threat → true positive",
+            "normal traffic is incorrectly identified as a threat → false positive",
+            "malicious traffic is not identified as a threat → false negative",
+            "normal traffic is not identified as a threat → true negative"
+          ],
+          "images": [
+            {
+              "source_url": "https://itexamanswers.net/wp-content/uploads/2020/07/59_CCNA-Cybersecurity-Operations-Version-1.1-–-Final-Exam-Answers-2019-Full-100-002.png",
+              "local_path": "assets/s03_q59_01.png",
+              "source_sha256": "8978b71faf014ae3e926ac1dcbf68f174d4bf6032150ef6648a55544c87ef286",
+              "stored_sha256": "8978b71faf014ae3e926ac1dcbf68f174d4bf6032150ef6648a55544c87ef286",
+              "width_px": 549,
+              "height_px": 636,
+              "format": "PNG"
+            }
+          ]
+        },
+        {
+          "number": 60,
+          "type": "matching",
+          "question": "Match the common network technology or protocol with the description. (Not all options are used.)",
+          "options": [],
+          "correct_indices": [],
+          "answer_rows": [
+            "NTP → uses a hierarchy of authoritative time sources to send time information between devices on the network",
+            "DNS → used by attackers to exfiltrate data in traffic disguised as normal client queries",
+            "Syslog → uses UDP port 514 for logging event messages from network devices and endpoints",
+            "ICMP → used by attackers to identify hosts on a network and the structure of the network"
+          ],
+          "images": [
+            {
+              "source_url": "https://itexamanswers.net/wp-content/uploads/2020/07/60_CCNA-Cybersecurity-Operations-Version-1.jpg",
+              "local_path": "assets/s03_q60_01.jpg",
+              "source_sha256": "68d33dcb02ae8bf78a0923c97eadd2024bb2961ed9fd0746af4937f3091c187e",
+              "stored_sha256": "68d33dcb02ae8bf78a0923c97eadd2024bb2961ed9fd0746af4937f3091c187e",
+              "width_px": 768,
+              "height_px": 985,
+              "format": "JPEG"
+            }
+          ]
+        },
+        {
+          "number": 61,
+          "type": "matching",
+          "question": "Match the information security component with the description.",
+          "options": [],
+          "correct_indices": [],
+          "answer_rows": [
+            "Only authorized individuals, entities, or processes can access sensitive information → confidentiality",
+            "Data is protected from unauthorized alteration. → integrity",
+            "Authorized users must have uninterrupted access to important resources and data. → availability"
+          ],
+          "images": [
+            {
+              "source_url": "https://itexamanswers.net/wp-content/uploads/2020/07/61_CCNA-Cybersecurity-Operations-Version-1.1-–-Final-Exam-Answers-2019-Full-100-004.png",
+              "local_path": "assets/s03_q61_01.png",
+              "source_sha256": "50e2dceededffb8c8571066afea20571abbad1ef22bc32dcd354bbe98ed75372",
+              "stored_sha256": "50e2dceededffb8c8571066afea20571abbad1ef22bc32dcd354bbe98ed75372",
+              "width_px": 623,
+              "height_px": 467,
+              "format": "PNG"
+            }
+          ]
+        },
+        {
+          "number": 62,
+          "type": "matching",
+          "question": "Match the network profile element to the description. (Not all options are used.)",
+          "options": [],
+          "correct_indices": [],
+          "answer_rows": [
+            "Total throughput – the amount of data passing from a given source to a given destination in a given period of time",
+            "Session duration – the time between the establishment of a data flow and its termination",
+            "Ports used – a list of TCP or UDP processes that are available to accept data",
+            "Critical asset address space – the IP addresses or the logical location of essential systems or data"
+          ],
+          "images": [
+            {
+              "source_url": "https://itexamanswers.net/wp-content/uploads/2020/07/62_CCNA-Cybersecurity-Operations-Version-1.jpg",
+              "local_path": "assets/s03_q62_01.jpg",
+              "source_sha256": "a34ea464849b2aa17e4308474fb4a85a00fd75d3cb1a90d0b4818b5165c57321",
+              "stored_sha256": "a34ea464849b2aa17e4308474fb4a85a00fd75d3cb1a90d0b4818b5165c57321",
+              "width_px": 768,
+              "height_px": 868,
+              "format": "JPEG"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Modules 8–10 — ACLs and Firewalls",
+      "source_file": "Modules 8 - 10_ ACLs and Firewalls Group Exam Answers Full.html",
+      "source_sha256": "7562579ad374f70b28c2e5e3ffd2c58cbe679d868ea1d6fc6cf470468c08f3e5",
+      "question_count": 35,
+      "questions": [
+        {
+          "number": 1,
+          "type": "multichoice",
+          "question": "When creating an ACL, which keyword should be used to document and interpret the purpose of the ACL statement on a Cisco device?",
+          "options": [
+            "remark",
+            "description",
+            "established",
+            "eq"
+          ],
+          "correct_indices": [
+            0
+          ],
+          "answer_rows": [
+            "remark"
+          ],
+          "images": []
+        },
+        {
+          "number": 2,
+          "type": "multichoice",
+          "question": "Which two pieces of information are required when creating a standard access control list? (Choose two.)",
+          "options": [
+            "access list number between 1 and 99",
+            "source address and wildcard mask",
+            "destination address and wildcard mask",
+            "subnet mask and wildcard mask",
+            "access list number between 100 and 199"
+          ],
+          "correct_indices": [
+            0,
+            1
+          ],
+          "answer_rows": [
+            "access list number between 1 and 99",
+            "source address and wildcard mask"
+          ],
+          "images": []
+        },
+        {
+          "number": 3,
+          "type": "multichoice",
+          "question": "What two steps provide the quickest way to completely remove an ACL from a router? (Choose two.)",
+          "options": [
+            "Removal of the ACEs is the only step required.",
+            "Modify the number of the ACL so that it doesn’t match the ACL associated with the interface.",
+            "Copy the ACL into a text editor, add no before each ACE, then copy the ACL back into the router.",
+            "Remove the inbound/outbound reference to the ACL from the interface.",
+            "Use the no access-list command to remove the entire ACL.",
+            "Use the no keyword and the sequence number of every ACE within the named ACL to be removed."
+          ],
+          "correct_indices": [
+            3,
+            4
+          ],
+          "answer_rows": [
+            "Remove the inbound/outbound reference to the ACL from the interface.",
+            "Use the no access-list command to remove the entire ACL."
+          ],
+          "images": []
+        },
+        {
+          "number": 4,
+          "type": "multichoice",
+          "question": "Which two types of addresses should be denied inbound on a router interface that attaches to the Internet? (Choose two.)",
+          "options": [
+            "private IP addresses",
+            "any IP address that starts with the number 127",
+            "any IP address that starts with the number 1",
+            "NAT translated IP addresses",
+            "public IP addresses"
+          ],
+          "correct_indices": [
+            0,
+            1
+          ],
+          "answer_rows": [
+            "private IP addresses",
+            "any IP address that starts with the number 127"
+          ],
+          "images": []
+        },
+        {
+          "number": 5,
+          "type": "multichoice",
+          "question": "In the creation of an IPv6 ACL, what is the purpose of the implicit final command entries, permit icmp any any nd-na and permit icmp any any nd-ns ?",
+          "options": [
+            "to allow forwarding of ICMPv6 packets",
+            "to allow automatic address configuration",
+            "to allow IPv6 to MAC address resolution",
+            "to allow forwarding of IPv6 multicast packets"
+          ],
+          "correct_indices": [
+            2
+          ],
+          "answer_rows": [
+            "to allow IPv6 to MAC address resolution"
+          ],
+          "images": []
+        },
+        {
+          "number": 6,
+          "type": "multichoice",
+          "question": "What two statements describe characteristics of IPv6 access control lists? (Choose two.)",
+          "options": [
+            "They permit ICMPv6 router advertisements by default.",
+            "They can be named or numbered.",
+            "They include two implicit permit statements by default.",
+            "They are applied to an interface with the ip access-group command .",
+            "They use prefix lengths to indicate how much of an address to match."
+          ],
+          "correct_indices": [
+            2,
+            4
+          ],
+          "answer_rows": [
+            "They include two implicit permit statements by default.",
+            "They use prefix lengths to indicate how much of an address to match."
+          ],
+          "images": []
+        },
+        {
+          "number": 7,
+          "type": "multichoice",
+          "question": "Refer to the exhibit. A network administrator created an IPv6 ACL to block the Telnet traffic from the 2001:DB8:CAFE:10::/64 network to the 2001:DB8:CAFE:30::/64 network. What is a command the administrator could use to allow only a single host 2001:DB8:CAFE:10::A/64 to telnet to the 2001:DB8:CAFE:30::/64 network?",
+          "options": [
+            "permit tcp 2001:DB8:CAFE:10::A/64 2001:DB8:CAFE:30::/64 eq 23",
+            "permit tcp 2001:DB8:CAFE:10::A/64 eq 23 2001:DB8:CAFE:30::/64",
+            "permit tcp host 2001:DB8:CAFE:10::A eq 23 2001:DB8:CAFE:30::/64",
+            "permit tcp host 2001:DB8:CAFE:10::A 2001:DB8:CAFE:30::/64 eq 23 sequence 5"
+          ],
+          "correct_indices": [
+            3
+          ],
+          "answer_rows": [
+            "permit tcp host 2001:DB8:CAFE:10::A 2001:DB8:CAFE:30::/64 eq 23 sequence 5"
+          ],
+          "images": [
+            {
+              "source_url": "https://itexamanswers.net/wp-content/uploads/2021/05/i279426v1n1_279426.jpg",
+              "local_path": "assets/s04_q07_01.jpg",
+              "source_sha256": "d0d14171d3fc000fcfc439491131b1c717a54ea319329b3532dd2eaaf0029d5e",
+              "stored_sha256": "d0d14171d3fc000fcfc439491131b1c717a54ea319329b3532dd2eaaf0029d5e",
+              "width_px": 600,
+              "height_px": 134,
+              "format": "JPEG"
+            }
+          ]
+        },
+        {
+          "number": 8,
+          "type": "multichoice",
+          "question": "When implementing components into an enterprise network, what is the purpose of a firewall?",
+          "options": [
+            "A firewall is a system that inspects network traffic and makes forwarding decisions based solely on Layer 2 Ethernet MAC addresses.",
+            "A firewall is a system that is designed to secure, monitor, and manage mobile devices, including corporate-owned devices and employee-owned devices.",
+            "A firewall is a system that stores vast quantities of sensitive and business-critical information.",
+            "A firewall is a system that enforces an access control policy between internal corporate networks and external networks."
+          ],
+          "correct_indices": [
+            3
+          ],
+          "answer_rows": [
+            "A firewall is a system that enforces an access control policy between internal corporate networks and external networks."
+          ],
+          "images": []
+        },
+        {
+          "number": 9,
+          "type": "multichoice",
+          "question": "What are two possible limitations of using a firewall in a network? (Choose two.)",
+          "options": [
+            "It provides accessibility of applications and sensitive resources to external untrusted users.",
+            "It increases security management complexity by requiring off-loading network access control to the device.",
+            "A misconfigured firewall can create a single point of failure.",
+            "Network performance can slow down.",
+            "It cannot sanitize protocol flows."
+          ],
+          "correct_indices": [
+            2,
+            3
+          ],
+          "answer_rows": [
+            "A misconfigured firewall can create a single point of failure.",
+            "Network performance can slow down."
+          ],
+          "images": []
+        },
+        {
+          "number": 10,
+          "type": "multichoice",
+          "question": "Which type of firewall makes use of a proxy server to connect to remote servers on behalf of clients?",
+          "options": [
+            "stateful firewall",
+            "stateless firewall",
+            "packet filtering firewall",
+            "application gateway firewall"
+          ],
+          "correct_indices": [
+            3
+          ],
+          "answer_rows": [
+            "application gateway firewall"
+          ],
+          "images": []
+        },
+        {
+          "number": 11,
+          "type": "multichoice",
+          "question": "How does a firewall handle traffic when it is originating from the public network and traveling to the private network?",
+          "options": [
+            "Traffic that is originating from the public network is not inspected when traveling to the private network.",
+            "Traffic that is originating from the public network is usually blocked when traveling to the private network.",
+            "Traffic that is originating from the public network is usually permitted with little or no restrictions when traveling to the private network.",
+            "Traffic that is originating from the public network is selectively permitted when traveling to the private network."
+          ],
+          "correct_indices": [
+            1
+          ],
+          "answer_rows": [
+            "Traffic that is originating from the public network is usually blocked when traveling to the private network."
+          ],
+          "images": []
+        },
+        {
+          "number": 12,
+          "type": "multichoice",
+          "question": "Which two statements describe the two configuration models for Cisco IOS firewalls? (Choose two.)",
+          "options": [
+            "ZPF must be enabled in the router configuration before enabling an IOS Classic Firewall.",
+            "The IOS Classic Firewall and ZPF cannot be combined on a single interface.",
+            "IOS Classic Firewalls and ZPF models can be enabled on a router concurrently.",
+            "Both IOS Classic Firewall and ZPF models require ACLs to define traffic filtering policies.",
+            "IOS Classic Firewalls must be enabled in the router configuration before enabling ZPF."
+          ],
+          "correct_indices": [
+            1,
+            2
+          ],
+          "answer_rows": [
+            "The IOS Classic Firewall and ZPF cannot be combined on a single interface.",
+            "IOS Classic Firewalls and ZPF models can be enabled on a router concurrently."
+          ],
+          "images": []
+        },
+        {
+          "number": 13,
+          "type": "multichoice",
+          "question": "Designing a ZPF requires several steps. Which step involves dictating the number of devices between most-secure and least-secure zones and determining redundant devices?",
+          "options": [
+            "determine the zones",
+            "design the physical infrastructure",
+            "establish policies between zones",
+            "identify subsets within zones and merge traffic requirements"
+          ],
+          "correct_indices": [
+            1
+          ],
+          "answer_rows": [
+            "design the physical infrastructure"
+          ],
+          "images": []
+        },
+        {
+          "number": 14,
+          "type": "multichoice",
+          "question": "When a Cisco IOS zone-based policy firewall is being configured, which three actions can be applied to a traffic class? (Choose three.)",
+          "options": [
+            "pass",
+            "shape",
+            "reroute",
+            "queue",
+            "inspect",
+            "drop"
+          ],
+          "correct_indices": [
+            0,
+            4,
+            5
+          ],
+          "answer_rows": [
+            "pass",
+            "inspect",
+            "drop"
+          ],
+          "images": []
+        },
+        {
+          "number": 15,
+          "type": "multichoice",
+          "question": "When using Cisco IOS zone-based policy firewall, where is the inspection policy applied?",
+          "options": [
+            "to a global service policy",
+            "to a zone",
+            "to an interface",
+            "to a zone pair"
+          ],
+          "correct_indices": [
+            3
+          ],
+          "answer_rows": [
+            "to a zone pair"
+          ],
+          "images": []
+        },
+        {
+          "number": 16,
+          "type": "multichoice",
+          "question": "What is the first step in configuring a Cisco IOS zone-based policy firewall via the CLI?",
+          "options": [
+            "Define traffic classes.",
+            "Assign router interfaces to zones.",
+            "Define firewall policies.",
+            "Assign policy maps to zone pairs.",
+            "Create zones."
+          ],
+          "correct_indices": [
+            4
+          ],
+          "answer_rows": [
+            "Create zones."
+          ],
+          "images": []
+        },
+        {
+          "number": 17,
+          "type": "multichoice",
+          "question": "What is one benefit of using a stateful firewall instead of a proxy server?",
+          "options": [
+            "ability to perform user authentication",
+            "better performance",
+            "ability to perform packet filtering",
+            "prevention of Layer 7 attacks"
+          ],
+          "correct_indices": [
+            1
+          ],
+          "answer_rows": [
+            "better performance"
+          ],
+          "images": []
+        },
+        {
+          "number": 18,
+          "type": "multichoice",
+          "question": "Which statement describes a typical security policy for a DMZ firewall configuration?",
+          "options": [
+            "Traffic that originates from the DMZ interface is selectively permitted to the outside interface.",
+            "Return traffic from the inside that is associated with traffic originating from the outside is permitted to traverse from the inside interface to the outside interface.",
+            "Return traffic from the outside that is associated with traffic originating from the inside is permitted to traverse from the outside interface to the DMZ interface.",
+            "Traffic that originates from the inside interface is generally blocked entirely or very selectively permitted to the outside interface.",
+            "Traffic that originates from the outside interface is permitted to traverse the firewall to the inside interface with few or no restrictions."
+          ],
+          "correct_indices": [
+            0
+          ],
+          "answer_rows": [
+            "Traffic that originates from the DMZ interface is selectively permitted to the outside interface."
+          ],
+          "images": []
+        },
+        {
+          "number": 19,
+          "type": "multichoice",
+          "question": "What is one limitation of a stateful firewall?",
+          "options": [
+            "weak user authentication",
+            "cannot filter unnecessary traffic",
+            "not as effective with UDP- or ICMP-based traffic",
+            "poor log information"
+          ],
+          "correct_indices": [
+            2
+          ],
+          "answer_rows": [
+            "not as effective with UDP- or ICMP-based traffic"
+          ],
+          "images": []
+        },
+        {
+          "number": 20,
+          "type": "multichoice",
+          "question": "Which statement describes Cisco IOS Zone-Based Policy Firewall operation?",
+          "options": [
+            "The pass action works in only one direction.",
+            "Router management interfaces must be manually assigned to the self zone.",
+            "A router interface can belong to multiple zones.",
+            "Service policies are applied in interface configuration mode."
+          ],
+          "correct_indices": [
+            0
+          ],
+          "answer_rows": [
+            "The pass action works in only one direction."
+          ],
+          "images": []
+        },
+        {
+          "number": 21,
+          "type": "multichoice",
+          "question": "What is the result in the self zone if a router is the source or destination of traffic?",
+          "options": [
+            "No traffic is permitted.",
+            "All traffic is permitted.",
+            "Only traffic that originates in the router is permitted.",
+            "Only traffic that is destined for the router is permitted."
+          ],
+          "correct_indices": [
+            1
+          ],
+          "answer_rows": [
+            "All traffic is permitted."
+          ],
+          "images": []
+        },
+        {
+          "number": 22,
+          "type": "multichoice",
+          "question": "What are two characteristics of ACLs? (Choose two.)",
+          "options": [
+            "Extended ACLs can filter on destination TCP and UDP ports.",
+            "Standard ACLs can filter on source TCP and UDP ports.",
+            "Extended ACLs can filter on source and destination IP addresses.",
+            "Standard ACLs can filter on source and destination IP addresses.",
+            "Standard ACLs can filter on source and destination TCP and UDP ports."
+          ],
+          "correct_indices": [
+            0,
+            2
+          ],
+          "answer_rows": [
+            "Extended ACLs can filter on destination TCP and UDP ports.",
+            "Extended ACLs can filter on source and destination IP addresses."
+          ],
+          "images": []
+        },
+        {
+          "number": 23,
+          "type": "multichoice",
+          "question": "Which three statements describe ACL processing of packets? (Choose three.)",
+          "options": [
+            "An implicit deny any rejects any packet that does not match any ACE.",
+            "A packet can either be rejected or forwarded as directed by the ACE that is matched.",
+            "A packet that has been denied by one ACE can be permitted by a subsequent ACE.",
+            "A packet that does not match the conditions of any ACE will be forwarded by default.",
+            "Each statement is checked only until a match is detected or until the end of the ACE list.",
+            "Each packet is compared to the conditions of every ACE in the ACL before a forwarding decision is made."
+          ],
+          "correct_indices": [
+            0,
+            1,
+            4
+          ],
+          "answer_rows": [
+            "An implicit deny any rejects any packet that does not match any ACE.",
+            "A packet can either be rejected or forwarded as directed by the ACE that is matched.",
+            "Each statement is checked only until a match is detected or until the end of the ACE list."
+          ],
+          "images": []
+        },
+        {
+          "number": 24,
+          "type": "multichoice",
+          "question": "A network administrator configures an ACL with the command R1(config)# access-list 1 permit 172.16.0.0 0.0.15.255. Which two IP addresses will match this ACL statement? (Choose two.)",
+          "options": [
+            "172.16.0.255",
+            "172.16.15.36",
+            "172.16.16.12",
+            "172.16.31.24",
+            "172.16.65.21"
+          ],
+          "correct_indices": [
+            0,
+            1
+          ],
+          "answer_rows": [
+            "172.16.0.255",
+            "172.16.15.36"
+          ],
+          "images": []
+        },
+        {
+          "number": 25,
+          "type": "multichoice",
+          "question": "What single access list statement matches all of the following networks?",
+          "options": [
+            "access-list 10 permit 192.168.16.0 0.0.3.255",
+            "access-list 10 permit 192.168.16.0 0.0.0.255",
+            "access-list 10 permit 192.168.16.0 0.0.15.255",
+            "access-list 10 permit 192.168.0.0 0.0.15.255"
+          ],
+          "correct_indices": [
+            0
+          ],
+          "answer_rows": [
+            "access-list 10 permit 192.168.16.0 0.0.3.255"
+          ],
+          "images": []
+        },
+        {
+          "number": 26,
+          "type": "multichoice",
+          "question": "Which two characteristics are shared by both standard and extended ACLs? (Choose two.)",
+          "options": [
+            "Both kinds of ACLs can filter based on protocol type.",
+            "Both can permit or deny specific services by port number.",
+            "Both include an implicit deny as a final statement.",
+            "Both filter packets for a specific destination host IP address.",
+            "Both can be created by using either a descriptive name or number."
+          ],
+          "correct_indices": [
+            2,
+            4
+          ],
+          "answer_rows": [
+            "Both include an implicit deny as a final statement.",
+            "Both can be created by using either a descriptive name or number."
+          ],
+          "images": []
+        },
+        {
+          "number": 27,
+          "type": "multichoice",
+          "question": "Refer to the exhibit. What is the result of adding the established argument to the end of the ACE?",
+          "options": [
+            "Any traffic is allowed to reach the 192.168.254.0 255.255.254.0 network.",
+            "Any IP traffic is allowed to reach the 192.168.254.0 255.255.254.0 network as long as it is in response to an originated request.",
+            "192.168.254.0 /23 traffic is allowed to reach any network.",
+            "Any TCP traffic is allowed to reach the 192.168.254.0 255.255.254.0 network if it is in response to an originated request."
+          ],
+          "correct_indices": [
+            3
+          ],
+          "answer_rows": [
+            "Any TCP traffic is allowed to reach the 192.168.254.0 255.255.254.0 network if it is in response to an originated request."
+          ],
+          "images": [
+            {
+              "source_url": "https://itexamanswers.net/wp-content/uploads/2016/02/i264419v1n1_ACL-Item-RSE-Ch-9-Established-1.png",
+              "local_path": "assets/s04_q27_01.png",
+              "source_sha256": "c97b47b1aaafdc456ff3559c31ad0908726bea4ff46ca67da13c3600cc0bd145",
+              "stored_sha256": "c97b47b1aaafdc456ff3559c31ad0908726bea4ff46ca67da13c3600cc0bd145",
+              "width_px": 627,
+              "height_px": 80,
+              "format": "PNG"
+            }
+          ]
+        },
+        {
+          "number": 28,
+          "type": "multichoice",
+          "question": "Which two keywords can be used in an access control list to replace a wildcard mask or address and wildcard mask pair? (Choose two.)",
+          "options": [
+            "most",
+            "host",
+            "all",
+            "any",
+            "some",
+            "gt"
+          ],
+          "correct_indices": [
+            1,
+            3
+          ],
+          "answer_rows": [
+            "host",
+            "any"
+          ],
+          "images": []
+        },
+        {
+          "number": 29,
+          "type": "multichoice",
+          "question": "If the provided ACEs are in the same ACL, which ACE should be listed first in the ACL according to best practice?",
+          "options": [
+            "permit ip any any",
+            "permit udp 172.16.0.0 0.0.255.255 host 172.16.1.5 eq snmptrap",
+            "permit tcp 172.16.0.0 0.0.3.255 any established",
+            "permit udp any any range 10000 20000",
+            "deny udp any host 172.16.1.5 eq snmptrap",
+            "deny tcp any any eq telnet"
+          ],
+          "correct_indices": [
+            1
+          ],
+          "answer_rows": [
+            "permit udp 172.16.0.0 0.0.255.255 host 172.16.1.5 eq snmptrap"
+          ],
+          "images": []
+        },
+        {
+          "number": 30,
+          "type": "multichoice",
+          "question": "To facilitate the troubleshooting process, which inbound ICMP message should be permitted on an outside interface?",
+          "options": [
+            "echo request",
+            "echo reply",
+            "time-stamp request",
+            "time-stamp reply",
+            "router advertisement"
+          ],
+          "correct_indices": [
+            1
+          ],
+          "answer_rows": [
+            "echo reply"
+          ],
+          "images": []
+        },
+        {
+          "number": 31,
+          "type": "multichoice",
+          "question": "A security specialist designs an ACL to deny access to a web server from all sales staff. The sales staff are assigned addressing from the IPv6 subnet 2001:db8:48:2c::/64. The web server is assigned the address 2001:db8:48:1c::50/64. Configuring the WebFilter ACL on the LAN interface for the sales staff will require which three commands? (Choose three.)",
+          "options": [
+            "permit tcp any host 2001:db8:48:1c::50 eq 80",
+            "deny tcp host 2001:db8:48:1c::50 any eq 80",
+            "deny tcp any host 2001:db8:48:1c::50 eq 80",
+            "permit ipv6 any any",
+            "deny ipv6 any any",
+            "ip access-group WebFilter in",
+            "ipv6 traffic-filter WebFilter in"
+          ],
+          "correct_indices": [
+            2,
+            3,
+            6
+          ],
+          "answer_rows": [
+            "deny tcp any host 2001:db8:48:1c::50 eq 80",
+            "permit ipv6 any any",
+            "ipv6 traffic-filter WebFilter in"
+          ],
+          "images": []
+        },
+        {
+          "number": 32,
+          "type": "multichoice",
+          "question": "What are two characteristics of a stateful firewall? (Choose two.)",
+          "options": [
+            "uses static packet filtering techniques",
+            "uses connection information maintained in a state table",
+            "analyzes traffic at Layers 3, 4 and 5 of the OSI model",
+            "uses complex ACLs which can be difficult to configure",
+            "prevents Layer 7 attacks"
+          ],
+          "correct_indices": [
+            1,
+            2
+          ],
+          "answer_rows": [
+            "uses connection information maintained in a state table",
+            "analyzes traffic at Layers 3, 4 and 5 of the OSI model"
+          ],
+          "images": []
+        },
+        {
+          "number": 33,
+          "type": "multichoice",
+          "question": "What are two differences between stateful and stateless firewalls? (Choose two.)",
+          "options": [
+            "A stateless firewall is able to filter sessions that use dynamic port negotiations while a stateful firewall cannot.",
+            "A stateless firewall will examine each packet individually while a stateful firewall observes the state of a connection.",
+            "A stateless firewall will provide more logging information than a stateful firewall.",
+            "A stateful firewall will prevent spoofing by determining whether packets belong to an existing connection while a stateless firewall follows pre-configured rule sets.",
+            "A stateless firewall provides more stringent control over security than a stateful firewall."
+          ],
+          "correct_indices": [
+            1,
+            3
+          ],
+          "answer_rows": [
+            "A stateless firewall will examine each packet individually while a stateful firewall observes the state of a connection.",
+            "A stateful firewall will prevent spoofing by determining whether packets belong to an existing connection while a stateless firewall follows pre-configured rule sets."
+          ],
+          "images": []
+        },
+        {
+          "number": 34,
+          "type": "multichoice",
+          "question": "When implementing a ZPF, what is the default security setting when forwarding traffic between two interfaces in the same zone?",
+          "options": [
+            "Traffic between interfaces in the same zone is selectively forwarded based on Layer 3 information.",
+            "Traffic between interfaces in the same zone is not subject to any policy and passes freely.",
+            "Traffic between interfaces in the same zone is blocked.",
+            "Traffic between interfaces in the same zone is selectively forwarded based on the default policy restrictions."
+          ],
+          "correct_indices": [
+            1
+          ],
+          "answer_rows": [
+            "Traffic between interfaces in the same zone is not subject to any policy and passes freely."
+          ],
+          "images": []
+        },
+        {
+          "number": 35,
+          "type": "multichoice",
+          "question": "Which two rules about interfaces are valid when implementing a Zone-Based Policy Firewall? (Choose two.)",
+          "options": [
+            "If neither interface is a zone member, then the action is to pass traffic.",
+            "If one interface is a zone member, but the other is not, all traffic will be passed.",
+            "If both interfaces belong to the same zone-pair and a policy exists, all traffic will be passed.",
+            "If both interfaces are members of the same zone, all traffic will be passed.",
+            "If one interface is a zone member and a zone-pair exists, all traffic will be passed."
+          ],
+          "correct_indices": [
+            0,
+            3
+          ],
+          "answer_rows": [
+            "If neither interface is a zone member, then the action is to pass traffic.",
+            "If both interfaces are members of the same zone, all traffic will be passed."
+          ],
+          "images": []
+        }
+      ]
+    },
+    {
+      "title": "Modules 11–12 — Intrusion Prevention",
+      "source_file": "Modules 11 - 12_ Intrusion Prevention Group Exam Answers Full.html",
+      "source_sha256": "640a5ad51ed126016b71765eeda2a7d1c38dd3b3965eebe3e4aca83df84c0b67",
+      "question_count": 22,
+      "questions": [
+        {
+          "number": 1,
+          "type": "multichoice",
+          "question": "What are two characteristics of both IPS and IDS sensors? (Choose two.)",
+          "options": [
+            "neither introduce latency or jitter",
+            "both use signatures to detect patterns",
+            "both are deployed inline in the data stream",
+            "both can stop trigger packets",
+            "both can detect atomic patterns"
+          ],
+          "correct_indices": [
+            1,
+            4
+          ],
+          "answer_rows": [
+            "both use signatures to detect patterns",
+            "both can detect atomic patterns"
+          ],
+          "images": []
+        },
+        {
+          "number": 2,
+          "type": "multichoice",
+          "question": "What is an advantage of using an IPS?",
+          "options": [
+            "It is installed outside of the data traffic flow.",
+            "It does not impact network traffic if there is a sensor overload.",
+            "It can stop trigger packets.",
+            "It has no impact on network latency."
+          ],
+          "correct_indices": [
+            2
+          ],
+          "answer_rows": [
+            "It can stop trigger packets."
+          ],
+          "images": []
+        },
+        {
+          "number": 3,
+          "type": "multichoice",
+          "question": "What is a characteristic of an IDS?",
+          "options": [
+            "It can affect network performance by introducing latency and jitter.",
+            "It often requires assistance from other network devices to respond to an attack.",
+            "It is installed inline with the network traffic flow.",
+            "It can be configured to drop trigger packets that are associated with a connection."
+          ],
+          "correct_indices": [
+            1
+          ],
+          "answer_rows": [
+            "It often requires assistance from other network devices to respond to an attack."
+          ],
+          "images": []
+        },
+        {
+          "number": 4,
+          "type": "multichoice",
+          "question": "What are two characteristics of an IPS operating in promiscuous mode? (Choose two.)",
+          "options": [
+            "It can stop malicious traffic from reaching the intended target for all types of attacks.",
+            "It sits directly in the path of the traffic flow.",
+            "It requires the assistance of another network device to respond to an attack.",
+            "It does not impact the flow of packets in forwarded traffic.",
+            "It sends alerts and drops any malicious packets."
+          ],
+          "correct_indices": [
+            2,
+            3
+          ],
+          "answer_rows": [
+            "It requires the assistance of another network device to respond to an attack.",
+            "It does not impact the flow of packets in forwarded traffic."
+          ],
+          "images": []
+        },
+        {
+          "number": 5,
+          "type": "multichoice",
+          "question": "Which tool can perform real-time traffic and port analysis, and can also detect port scans, fingerprinting and buffer overflow attacks?",
+          "options": [
+            "SIEM",
+            "Nmap",
+            "Snort",
+            "Netflow"
+          ],
+          "correct_indices": [
+            2
+          ],
+          "answer_rows": [
+            "Snort"
+          ],
+          "images": []
+        },
+        {
+          "number": 6,
+          "type": "multichoice",
+          "question": "Which Snort IPS feature enables a router to download rule sets directly from cisco.com or snort.org?",
+          "options": [
+            "Snort rule set pull",
+            "Signature allowed listing",
+            "Snort rule set push",
+            "Snort rule set updates"
+          ],
+          "correct_indices": [
+            0
+          ],
+          "answer_rows": [
+            "Snort rule set pull"
+          ],
+          "images": []
+        },
+        {
+          "number": 7,
+          "type": "multichoice",
+          "question": "What is a minimum system requirement to activate Snort IPS functionality on a Cisco router?",
+          "options": [
+            "at least 4 GB RAM",
+            "at least 4 GB flash",
+            "ISR 2900 or higher",
+            "K9 license"
+          ],
+          "correct_indices": [
+            3
+          ],
+          "answer_rows": [
+            "K9 license"
+          ],
+          "images": []
+        },
+        {
+          "number": 8,
+          "type": "multichoice",
+          "question": "What is PulledPork?",
+          "options": [
+            "an open source network IPS that performs real-time traffic analysis and generates alerts when threats are detected on IP networks",
+            "a centralized management tool to push the rule sets based on preconfigured policy, to Cisco routers",
+            "a virtual service container that runs on the Cisco ISR router operating system",
+            "a rule management application that can be used to automatically download Snort rule updates"
+          ],
+          "correct_indices": [
+            3
+          ],
+          "answer_rows": [
+            "a rule management application that can be used to automatically download Snort rule updates"
+          ],
+          "images": []
+        },
+        {
+          "number": 9,
+          "type": "multichoice",
+          "question": "What are two actions that an IPS can perform whenever a signature detects the activity for which it is configured? (Choose two.)",
+          "options": [
+            "disable the link",
+            "reconverge the network",
+            "drop or prevent the activity",
+            "allow the activity",
+            "restart the infected device"
+          ],
+          "correct_indices": [
+            2,
+            3
+          ],
+          "answer_rows": [
+            "drop or prevent the activity",
+            "allow the activity"
+          ],
+          "images": []
+        },
+        {
+          "number": 10,
+          "type": "multichoice",
+          "question": "Which IPS signature trigger category uses a decoy server to divert attacks away from production devices?",
+          "options": [
+            "honey pot-based detection",
+            "policy-based detection",
+            "pattern-based detection",
+            "anomaly-based detection"
+          ],
+          "correct_indices": [
+            0
+          ],
+          "answer_rows": [
+            "honey pot-based detection"
+          ],
+          "images": []
+        },
+        {
+          "number": 11,
+          "type": "multichoice",
+          "question": "What situation will generate a true negative IPS alarm type?",
+          "options": [
+            "normal traffic that generates a false alarm",
+            "a verified security incident that is detected",
+            "a known attack that is not detected",
+            "normal traffic that is correctly being ignored and forwarded"
+          ],
+          "correct_indices": [
+            3
+          ],
+          "answer_rows": [
+            "normal traffic that is correctly being ignored and forwarded"
+          ],
+          "images": []
+        },
+        {
+          "number": 12,
+          "type": "matching",
+          "question": "Match each intrusion protection service with the description.",
+          "options": [],
+          "correct_indices": [],
+          "answer_rows": [
+            "Cisco Firepower Next-Generation IPS → an IPS service enabled on a second generation ISR",
+            "Cisco Snort IPS → a dedicated inline threat prevention appliance",
+            "External Snort IPS Server → an IPS service enabled on first generation ISRs that is no longer supported",
+            "Cisco IOS IPS → an IPS solution that requires a promiscuous port and an external Snort IDS/IPS"
+          ],
+          "images": [
+            {
+              "source_url": "https://itexamanswers.net/wp-content/uploads/2021/05/2024-12-10_154812.jpg",
+              "local_path": "assets/s05_q12_01.jpg",
+              "source_sha256": "e85d74e34453ed8007d44b29ca196b0139952c5dd00fa95ab7d2ae7eab649a2f",
+              "stored_sha256": "e85d74e34453ed8007d44b29ca196b0139952c5dd00fa95ab7d2ae7eab649a2f",
+              "width_px": 1166,
+              "height_px": 419,
+              "format": "JPEG"
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "type": "matching",
+          "question": "Match each Snort IPS rule action with the description.",
+          "options": [],
+          "correct_indices": [],
+          "answer_rows": [
+            "Pass → blocks and logs the packet",
+            "Drop → blocks but does not log the packet",
+            "Reject → ignores the packet",
+            "Sdrop → blocks and logs the packet and sends a TCP reset or ICMP port unreachable message"
+          ],
+          "images": [
+            {
+              "source_url": "https://itexamanswers.net/wp-content/uploads/2021/05/2024-12-10_154602.jpg",
+              "local_path": "assets/s05_q13_01.jpg",
+              "source_sha256": "84d5b65615c122659927f2af5416af6d28fa34ca4c892c8967fcf8c78bd7f7e2",
+              "stored_sha256": "84d5b65615c122659927f2af5416af6d28fa34ca4c892c8967fcf8c78bd7f7e2",
+              "width_px": 1170,
+              "height_px": 418,
+              "format": "JPEG"
+            }
+          ]
+        },
+        {
+          "number": 14,
+          "type": "multichoice",
+          "question": "What is provided by the fail open and close functionality of Snort IPS?",
+          "options": [
+            "provides the ability to automatically disable problematic signatures that routinely cause false positives and pass traffic",
+            "blocks the traffic flow or bypasses IPS checking in the event of an IPS engine failure",
+            "keeps Snort current with the latest threat protection and term-based subscriptions",
+            "keeps track of the health of the Snort engine that is running in the service container"
+          ],
+          "correct_indices": [
+            1
+          ],
+          "answer_rows": [
+            "blocks the traffic flow or bypasses IPS checking in the event of an IPS engine failure"
+          ],
+          "images": []
+        },
+        {
+          "number": 15,
+          "type": "multichoice",
+          "question": "What is a characteristic of the Community Rule Set type of Snort term-based subscriptions?",
+          "options": [
+            "it has 60-day delayed access to updated signatures",
+            "it uses Cisco Talos to provide coverage in advance of exploits",
+            "it is fully supported by Cisco",
+            "it is available for free"
+          ],
+          "correct_indices": [
+            3
+          ],
+          "answer_rows": [
+            "it is available for free"
+          ],
+          "images": []
+        },
+        {
+          "number": 16,
+          "type": "multichoice",
+          "question": "What is a characteristic of the connectivity policy setting when configuring Snort threat protection?",
+          "options": [
+            "it attempts to balance network security with network performance",
+            "it prioritizes security over connectivity",
+            "it provides the lowest level of protection",
+            "it enables the highest number of signatures to be verified"
+          ],
+          "correct_indices": [
+            2
+          ],
+          "answer_rows": [
+            "it provides the lowest level of protection"
+          ],
+          "images": []
+        },
+        {
+          "number": 17,
+          "type": "multichoice",
+          "question": "What is contained in an OVA file?",
+          "options": [
+            "a current compilation of known threats and prevention mechanisms",
+            "an installable version of a virtual machine",
+            "a list of atomic and composite signatures",
+            "a set of rules for an IDS or IPS to detect intrusion activity"
+          ],
+          "correct_indices": [
+            1
+          ],
+          "answer_rows": [
+            "an installable version of a virtual machine"
+          ],
+          "images": []
+        },
+        {
+          "number": 18,
+          "type": "multichoice",
+          "question": "What is a network tap?",
+          "options": [
+            "a Cisco technology that provides statistics on packets flowing through a router or multilayer switch",
+            "a technology used to provide real-time reporting and long-term analysis of security events",
+            "a feature supported on Cisco switches that enables the switch to copy frames and forward them to an analysis device",
+            "a passive device that forwards all traffic and physical layer errors to an analysis device"
+          ],
+          "correct_indices": [
+            3
+          ],
+          "answer_rows": [
+            "a passive device that forwards all traffic and physical layer errors to an analysis device"
+          ],
+          "images": []
+        },
+        {
+          "number": 19,
+          "type": "multichoice",
+          "question": "Which statement describes the function of the SPAN tool used in a Cisco switch?",
+          "options": [
+            "It is a secure channel for a switch to send logging to a syslog server.",
+            "It provides interconnection between VLANs over multiple switches.",
+            "It supports the SNMP trap operation on a switch.",
+            "It copies the traffic from one switch port and sends it to another switch port that is connected to a monitoring device."
+          ],
+          "correct_indices": [
+            3
+          ],
+          "answer_rows": [
+            "It copies the traffic from one switch port and sends it to another switch port that is connected to a monitoring device."
+          ],
+          "images": []
+        },
+        {
+          "number": 20,
+          "type": "multichoice",
+          "question": "A network administrator is trying to download a valid file from an internal server. However, the process triggers an alert on a NMS tool. What condition describes this alert?",
+          "options": [
+            "false negative",
+            "false positive",
+            "true negative",
+            "true positive"
+          ],
+          "correct_indices": [
+            1
+          ],
+          "answer_rows": [
+            "false positive"
+          ],
+          "images": []
+        },
+        {
+          "number": 21,
+          "type": "multichoice",
+          "question": "What is an advantage of HIPS that is not provided by IDS?",
+          "options": [
+            "HIPS provides quick analysis of events through detailed logging.",
+            "HIPS deploys sensors at network entry points and protects critical network segments.",
+            "HIPS monitors network processes and protects critical files.",
+            "HIPS protects critical system resources and monitors operating system processes."
+          ],
+          "correct_indices": [
+            3
+          ],
+          "answer_rows": [
+            "HIPS protects critical system resources and monitors operating system processes."
+          ],
+          "images": []
+        },
+        {
+          "number": 22,
+          "type": "multichoice",
+          "question": "What information must an IPS track in order to detect attacks matching a composite signature?",
+          "options": [
+            "the total number of packets in the attack",
+            "the state of packets related to the attack",
+            "the attacking period used by the attacker",
+            "the network bandwidth consumed by all packets"
+          ],
+          "correct_indices": [
+            1
+          ],
+          "answer_rows": [
+            "the state of packets related to the attack"
+          ],
+          "images": []
+        }
+      ]
+    },
+    {
+      "title": "CCNA Security v2.0 — Practice Final",
+      "source_file": "CCNA Security v2.0 Practice Final Exam Answers 100%.html",
+      "source_sha256": "5627116838f23e70c808ba1ee1dfc08a79d16479610626d8f1456976700b510a",
+      "question_count": 58,
+      "questions": [
+        {
+          "number": 1,
+          "type": "multichoice",
+          "question": "Which three areas of router security must be maintained to secure an edge router at the network perimeter? (Choose three.)",
+          "options": [
+            "physical security",
+            "flash security",
+            "remote access security",
+            "operating system security",
+            "zone isolation",
+            "router hardening"
+          ],
+          "correct_indices": [
+            0,
+            3,
+            5
+          ],
+          "answer_rows": [
+            "physical security",
+            "operating system security",
+            "router hardening"
+          ],
+          "images": []
+        },
+        {
+          "number": 2,
+          "type": "multichoice",
+          "question": "What is the purpose of AAA accounting?",
+          "options": [
+            "to prove users are who they say they are",
+            "to determine which operations the user can perform",
+            "to determine which resources the user can access",
+            "to collect and report data usage"
+          ],
+          "correct_indices": [
+            3
+          ],
+          "answer_rows": [
+            "to collect and report data usage"
+          ],
+          "images": []
+        },
+        {
+          "number": 3,
+          "type": "multichoice",
+          "question": "What service or protocol does the Secure Copy Protocol rely on to ensure that secure copy transfers are from authorized users?",
+          "options": [
+            "RADIUS",
+            "SNMP",
+            "AAA",
+            "IPsec"
+          ],
+          "correct_indices": [
+            2
+          ],
+          "answer_rows": [
+            "AAA"
+          ],
+          "images": []
+        },
+        {
+          "number": 4,
+          "type": "multichoice",
+          "question": "Which statement accurately describes Cisco IOS Zone-Based Policy Firewall operation?",
+          "options": [
+            "The pass action works in only one direction.",
+            "Service policies are applied in interface configuration mode.",
+            "A router interface can belong to multiple zones.",
+            "Router management interfaces must be manually assigned to the self zone."
+          ],
+          "correct_indices": [
+            0
+          ],
+          "answer_rows": [
+            "The pass action works in only one direction."
+          ],
+          "images": []
+        },
+        {
+          "number": 5,
+          "type": "multichoice",
+          "question": "Which two statements describe the use of asymmetric algorithms? (Choose two.)",
+          "options": [
+            "Public and private keys may be used interchangeably.",
+            "If a public key is used to encrypt the data, a public key must be used to decrypt the data.",
+            "If a private key is used to encrypt the data, a public key must be used to decrypt the data.",
+            "If a public key is used to encrypt the data, a private key must be used to decrypt the data.",
+            "If a private key is used to encrypt the data, a private key must be used to decrypt the data."
+          ],
+          "correct_indices": [
+            2,
+            3
+          ],
+          "answer_rows": [
+            "If a private key is used to encrypt the data, a public key must be used to decrypt the data.",
+            "If a public key is used to encrypt the data, a private key must be used to decrypt the data."
+          ],
+          "images": []
+        },
+        {
+          "number": 6,
+          "type": "multichoice",
+          "question": "Refer to the exhibit. Based on the output generated by the show monitor session 1 command, how will SPAN operate on the switch?",
+          "options": [
+            "All traffic received on VLAN 10 or transmitted from VLAN 20 is forwarded to FastEthernet 0/1.",
+            "Native VLAN traffic transmitted from VLAN 10 or received on VLAN 20 is forwarded to FastEthernet 0/1.",
+            "All traffic transmitted from VLAN 10 or received on VLAN 20 is forwarded to FastEthernet 0/1.",
+            "Native VLAN traffic received on VLAN 10 or transmitted from VLAN 20 is forwarded to FastEthernet 0/1."
+          ],
+          "correct_indices": [
+            0
+          ],
+          "answer_rows": [
+            "All traffic received on VLAN 10 or transmitted from VLAN 20 is forwarded to FastEthernet 0/1."
+          ],
+          "images": [
+            {
+              "source_url": "https://itexamanswers.net/wp-content/uploads/2017/08/i272118v1n1_28957.jpg",
+              "local_path": "assets/s06_q06_01.jpg",
+              "source_sha256": "4e2c8c5b82eebdbb61173b401ec96766b746635ebe6964bb4ff305dca567c9df",
+              "stored_sha256": "4e2c8c5b82eebdbb61173b401ec96766b746635ebe6964bb4ff305dca567c9df",
+              "width_px": 486,
+              "height_px": 270,
+              "format": "JPEG"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "type": "multichoice",
+          "question": "Refer to the exhibit. The ISAKMP policy for the IKE Phase 1 tunnel was configured, but the tunnel does not yet exist. Which action should be taken next before IKE Phase 1 negotiations can begin?",
+          "options": [
+            "Configure the set of encryption and hashing algorithms that will be used to transform the data sent through the IPsec tunnel.",
+            "Bind the transform set with the rest of the IPsec policy in a crypto map.",
+            "Configure the IPsec tunnel lifetime.",
+            "Configure an ACL to define interesting traffic."
+          ],
+          "correct_indices": [
+            3
+          ],
+          "answer_rows": [
+            "Configure an ACL to define interesting traffic."
+          ],
+          "images": [
+            {
+              "source_url": "https://itexamanswers.net/wp-content/uploads/2017/08/i272392v1n1_Item-272392.png",
+              "local_path": "assets/s06_q07_01.png",
+              "source_sha256": "2825e1cb2ec3d30ba3fd261ea7e93987d9d0f1a589dacab2bcbe1b276df0bdd4",
+              "stored_sha256": "2825e1cb2ec3d30ba3fd261ea7e93987d9d0f1a589dacab2bcbe1b276df0bdd4",
+              "width_px": 670,
+              "height_px": 373,
+              "format": "PNG"
+            }
+          ]
+        },
+        {
+          "number": 8,
+          "type": "multichoice",
+          "question": "What ports can receive forwarded traffic from an isolated port that is part of a PVLAN?",
+          "options": [
+            "other isolated ports and community ports",
+            "only promiscuous ports",
+            "all other ports within the same community",
+            "only isolated ports"
+          ],
+          "correct_indices": [
+            1
+          ],
+          "answer_rows": [
+            "only promiscuous ports"
+          ],
+          "images": []
+        },
+        {
+          "number": 9,
+          "type": "multichoice",
+          "question": "What is the next step in the establishment of an IPsec VPN after IKE Phase 1 is complete?",
+          "options": [
+            "negotiation of the ISAKMP policy",
+            "negotiation of the IPsec SA policy",
+            "detection of interesting traffic",
+            "authentication of peers"
+          ],
+          "correct_indices": [
+            1
+          ],
+          "answer_rows": [
+            "negotiation of the IPsec SA policy"
+          ],
+          "images": []
+        },
+        {
+          "number": 10,
+          "type": "multichoice",
+          "question": "What is an advantage of HIPS that is not provided by IDS?",
+          "options": [
+            "HIPS protects critical system resources and monitors operating system processes.",
+            "HIPS deploys sensors at network entry points and protects critical network segments.",
+            "HIPS provides quick analysis of events through detailed logging.",
+            "HIPS monitors network processes and protects critical files."
+          ],
+          "correct_indices": [
+            0
+          ],
+          "answer_rows": [
+            "HIPS protects critical system resources and monitors operating system processes."
+          ],
+          "images": []
+        },
+        {
+          "number": 11,
+          "type": "multichoice",
+          "question": "Which interface setting can be configured in ASDM through the Device Setup tab?",
+          "options": [
+            "port-security",
+            "EtherChannel",
+            "NAT",
+            "security level"
+          ],
+          "correct_indices": [
+            3
+          ],
+          "answer_rows": [
+            "security level"
+          ],
+          "images": []
+        },
+        {
+          "number": 12,
+          "type": "multichoice",
+          "question": "A security technician uses an asymmetric algorithm to encrypt messages with a private key and then forwards that data to another technician. What key must be used to decrypt this data?",
+          "options": [
+            "The public key of the receiver.",
+            "The public key of the sender.",
+            "The private key of the receiver.",
+            "The private key of the sender."
+          ],
+          "correct_indices": [
+            1
+          ],
+          "answer_rows": [
+            "The public key of the sender."
+          ],
+          "images": []
+        },
+        {
+          "number": 13,
+          "type": "multichoice",
+          "question": "On what switch ports should PortFast be enabled to enhance STP stability?",
+          "options": [
+            "only ports that are elected as designated ports",
+            "only ports that attach to a neighboring switch",
+            "all trunk ports that are not root ports",
+            "all end-user ports"
+          ],
+          "correct_indices": [
+            3
+          ],
+          "answer_rows": [
+            "all end-user ports"
+          ],
+          "images": []
+        },
+        {
+          "number": 14,
+          "type": "multichoice",
+          "question": "What is the function of the Hashed Message Authentication Code (HMAC) algorithm in setting up an IPsec VPN?",
+          "options": [
+            "authenticates the IPsec peers",
+            "guarantees message integrity",
+            "protects IPsec keys during session negotiation",
+            "creates a secure channel for key negotiation"
+          ],
+          "correct_indices": [
+            1
+          ],
+          "answer_rows": [
+            "guarantees message integrity"
+          ],
+          "images": []
+        },
+        {
+          "number": 15,
+          "type": "multichoice",
+          "question": "What are three characteristics of the RADIUS protocol? (Choose three.)",
+          "options": [
+            "utilizes TCP port 49",
+            "is an open IETF standard AAA protocol",
+            "uses UDP ports for authentication and accounting",
+            "is widely used in VOIP and 802.1X implementations",
+            "separates authentication and authorization processes",
+            "encrypts the entire body of the packet"
+          ],
+          "correct_indices": [
+            1,
+            2,
+            3
+          ],
+          "answer_rows": [
+            "is an open IETF standard AAA protocol",
+            "uses UDP ports for authentication and accounting",
+            "is widely used in VOIP and 802.1X implementations"
+          ],
+          "images": []
+        },
+        {
+          "number": 16,
+          "type": "multichoice",
+          "question": "A network administrator is configuring an AAA server to manage TACACS+ authentication. What are two attributes of TACACS+ authentication? (Choose two.)",
+          "options": [
+            "UDP port 1645",
+            "encryption for only the password of a user",
+            "encryption for all communication",
+            "TCP port 40",
+            "single process for authentication and authorization",
+            "separate processes for authentication and authorization"
+          ],
+          "correct_indices": [
+            2,
+            5
+          ],
+          "answer_rows": [
+            "encryption for all communication",
+            "separate processes for authentication and authorization"
+          ],
+          "images": []
+        },
+        {
+          "number": 17,
+          "type": "multichoice",
+          "question": "What technology is used to separate physical interfaces on the ASA 5505 device into different security zones?",
+          "options": [
+            "Network Address Translation",
+            "quality of service",
+            "virtual local-area networks",
+            "access control lists"
+          ],
+          "correct_indices": [
+            2
+          ],
+          "answer_rows": [
+            "virtual local-area networks"
+          ],
+          "images": []
+        },
+        {
+          "number": 18,
+          "type": "multichoice",
+          "question": "How are Intrusion Prevention System (IPS) and Intrusion Detection System (IDS) components used conjunctively?",
+          "options": [
+            "The IDS blocks offending traffic and the IPS verifies that offending traffic was blocked.",
+            "The IPS will send alert messages when the IDS sends traffic through that is marked as malicious.",
+            "The IPS will block all traffic that the IDS does not mark as legitimate.",
+            "The IDS will send alert messages about “gray area” traffic while the IPS will block malicious traffic."
+          ],
+          "correct_indices": [
+            3
+          ],
+          "answer_rows": [
+            "The IDS will send alert messages about “gray area” traffic while the IPS will block malicious traffic."
+          ],
+          "images": []
+        },
+        {
+          "number": 19,
+          "type": "multichoice",
+          "question": "What is the result of a DHCP starvation attack?",
+          "options": [
+            "Legitimate clients are unable to lease IP addresses.",
+            "The IP addresses assigned to legitimate clients are hijacked.",
+            "The attacker provides incorrect DNS and default gateway information to clients.",
+            "Clients receive IP address assignments from a rogue DHCP server."
+          ],
+          "correct_indices": [
+            0
+          ],
+          "answer_rows": [
+            "Legitimate clients are unable to lease IP addresses."
+          ],
+          "images": []
+        },
+        {
+          "number": 20,
+          "type": "multichoice",
+          "question": "Which router component determines the number of signatures and engines that can be supported in an IPS implementation?",
+          "options": [
+            "USB availability",
+            "available memory",
+            "number of interfaces",
+            "CPU speed"
+          ],
+          "correct_indices": [
+            1
+          ],
+          "answer_rows": [
+            "available memory"
+          ],
+          "images": []
+        },
+        {
+          "number": 21,
+          "type": "multichoice",
+          "question": "What algorithm is used with IPsec to provide data confidentiality?",
+          "options": [
+            "AES",
+            "RSA",
+            "MD5",
+            "Diffie-Hellman",
+            "SHA"
+          ],
+          "correct_indices": [
+            0
+          ],
+          "answer_rows": [
+            "AES"
+          ],
+          "images": []
+        },
+        {
+          "number": 22,
+          "type": "multichoice",
+          "question": "When configuring SSH on a router to implement secure network management, a network engineer has issued the login local and transport input ssh line vty commands. What three additional configuration actions have to be performed to complete the SSH configuration? (Choose three.)",
+          "options": [
+            "Create a valid local username and password database.",
+            "Generate the asymmetric RSA keys.",
+            "Set the user privilege levels.",
+            "Configure role-based CLI access.",
+            "Configure the correct IP domain name.",
+            "Manually enable SSH after the RSA keys are generated."
+          ],
+          "correct_indices": [
+            0,
+            1,
+            4
+          ],
+          "answer_rows": [
+            "Create a valid local username and password database.",
+            "Generate the asymmetric RSA keys.",
+            "Configure the correct IP domain name."
+          ],
+          "images": []
+        },
+        {
+          "number": 23,
+          "type": "multichoice",
+          "question": "What can be used as an alternative to HMAC?",
+          "options": [
+            "SHA",
+            "MD5",
+            "symmetric encryption algorithms",
+            "digital signatures"
+          ],
+          "correct_indices": [
+            3
+          ],
+          "answer_rows": [
+            "digital signatures"
+          ],
+          "images": []
+        },
+        {
+          "number": 24,
+          "type": "multichoice",
+          "question": "How can DHCP spoofing attacks be mitigated?",
+          "options": [
+            "by disabling DTP negotiations on nontrunking ports",
+            "by implementing port security",
+            "by the application of the ip verify source command to untrusted ports",
+            "by implementing DHCP snooping on trusted ports"
+          ],
+          "correct_indices": [
+            3
+          ],
+          "answer_rows": [
+            "by implementing DHCP snooping on trusted ports"
+          ],
+          "images": []
+        },
+        {
+          "number": 25,
+          "type": "multichoice",
+          "question": "A network administrator is configuring an AAA server to manage RADIUS authentication. Which two features are included in RADIUS authentication? (Choose two.)",
+          "options": [
+            "single process for authentication and authorization",
+            "hidden passwords during transmission",
+            "encryption for only the data",
+            "encryption for all communication",
+            "separate processes for authentication and authorization"
+          ],
+          "correct_indices": [
+            0,
+            1
+          ],
+          "answer_rows": [
+            "single process for authentication and authorization",
+            "hidden passwords during transmission"
+          ],
+          "images": []
+        },
+        {
+          "number": 26,
+          "type": "multichoice",
+          "question": "A syslog server has received the message shown.\n*Mar 1 00:07:18.783: %SYS-5-CONFIG_I: Configured from console by vty0 (172.16.45.1)\nWhat can be determined from the syslog message?",
+          "options": [
+            "The message is a normal notification and should not be reviewed.",
+            "The message informs the administrator that a user with an IP address of 172.16.45.1 configured this device remotely.",
+            "The message is a Log_Alert notification message.",
+            "The message description displays that the console line was accessed locally."
+          ],
+          "correct_indices": [
+            1
+          ],
+          "answer_rows": [
+            "The message informs the administrator that a user with an IP address of 172.16.45.1 configured this device remotely."
+          ],
+          "images": []
+        },
+        {
+          "number": 27,
+          "type": "multichoice",
+          "question": "What is the default preconfigured security level for the outside network interface on a Cisco ASA 5505?",
+          "options": [
+            "255",
+            "1",
+            "0",
+            "100"
+          ],
+          "correct_indices": [
+            2
+          ],
+          "answer_rows": [
+            "0"
+          ],
+          "images": []
+        },
+        {
+          "number": 28,
+          "type": "multichoice",
+          "question": "What term describes a set of rules used by an IDS or IPS to detect typical intrusion activity?",
+          "options": [
+            "definition",
+            "trigger",
+            "signature",
+            "event file"
+          ],
+          "correct_indices": [
+            2
+          ],
+          "answer_rows": [
+            "signature"
+          ],
+          "images": []
+        },
+        {
+          "number": 29,
+          "type": "multichoice",
+          "question": "Which type of VLAN-hopping attack may be prevented by designating an unused VLAN as the native VLAN?",
+          "options": [
+            "VLAN double-tagging",
+            "DHCP starvation",
+            "DHCP spoofing",
+            "DTP spoofing"
+          ],
+          "correct_indices": [
+            0
+          ],
+          "answer_rows": [
+            "VLAN double-tagging"
+          ],
+          "images": []
+        },
+        {
+          "number": 30,
+          "type": "multichoice",
+          "question": "Which statement describes the Cisco Cloud Web Security?",
+          "options": [
+            "It is a secure web server specifically designed for cloud computing.",
+            "It is a cloud-based security service to scan traffic for malware and policy enforcement.",
+            "It is an advanced firewall solution to guard web servers against security threats.",
+            "It is a security appliance that provides an all-in-one solution for securing and controlling web traffic."
+          ],
+          "correct_indices": [
+            1
+          ],
+          "answer_rows": [
+            "It is a cloud-based security service to scan traffic for malware and policy enforcement."
+          ],
+          "images": []
+        },
+        {
+          "number": 31,
+          "type": "multichoice",
+          "question": "Why is Diffie-Hellman algorithm typically avoided for encrypting data?",
+          "options": [
+            "DH runs too quickly to be implemented with a high level of security.",
+            "Most data traffic is encrypted using asymmetrical algorithms.",
+            "The large numbers used by DH make it too slow for bulk data transfers.",
+            "DH requires a shared key which is easily exchanged between sender and receiver."
+          ],
+          "correct_indices": [
+            2
+          ],
+          "answer_rows": [
+            "The large numbers used by DH make it too slow for bulk data transfers."
+          ],
+          "images": []
+        },
+        {
+          "number": 32,
+          "type": "multichoice",
+          "question": "What information does the SIEM network security management tool provide to network administrators?",
+          "options": [
+            "real time reporting and analysis of security events",
+            "assessment of system security configurations",
+            "a map of network systems and services",
+            "detection of open TCP and UDP ports"
+          ],
+          "correct_indices": [
+            0
+          ],
+          "answer_rows": [
+            "real time reporting and analysis of security events"
+          ],
+          "images": []
+        },
+        {
+          "number": 33,
+          "type": "multichoice",
+          "question": "What can be configured as part of a network object?",
+          "options": [
+            "interface type",
+            "IP address and mask",
+            "upper layer protocol",
+            "source and destination MAC address"
+          ],
+          "correct_indices": [
+            1
+          ],
+          "answer_rows": [
+            "IP address and mask"
+          ],
+          "images": []
+        },
+        {
+          "number": 34,
+          "type": "multichoice",
+          "question": "A user complains about not being able to gain access to the network. What command would be used by the network administrator to determine which AAA method list is being used for this particular user as the user logs on?",
+          "options": [
+            "debug aaa accounting",
+            "debug aaa authorization",
+            "debug aaa authentication",
+            "debug aaa protocol"
+          ],
+          "correct_indices": [
+            2
+          ],
+          "answer_rows": [
+            "debug aaa authentication"
+          ],
+          "images": []
+        },
+        {
+          "number": 35,
+          "type": "multichoice",
+          "question": "What is a limitation to using OOB management on a large enterprise network?",
+          "options": [
+            "Production traffic shares the network with management traffic.",
+            "Terminal servers can have direct console connections to user devices needing management.",
+            "OOB management requires the creation of VPNs.",
+            "All devices appear to be attached to a single management network."
+          ],
+          "correct_indices": [
+            3
+          ],
+          "answer_rows": [
+            "All devices appear to be attached to a single management network."
+          ],
+          "images": []
+        },
+        {
+          "number": 36,
+          "type": "multichoice",
+          "question": "A company deploys a network-based IPS. Which statement describes a false negative alarm that is issued by the IPS sensor?",
+          "options": [
+            "A normal user packet passes and no alarm is generated.",
+            "A normal user packet passes and an alarm is generated.",
+            "An attack packet passes and an alarm is generated.",
+            "An attack packet passes and no alarm is generated."
+          ],
+          "correct_indices": [
+            3
+          ],
+          "answer_rows": [
+            "An attack packet passes and no alarm is generated."
+          ],
+          "images": []
+        },
+        {
+          "number": 37,
+          "type": "multichoice",
+          "question": "What type of ACL offers greater flexibility and control over network access?",
+          "options": [
+            "flexible",
+            "named standard",
+            "extended",
+            "numbered standard"
+          ],
+          "correct_indices": [
+            2
+          ],
+          "answer_rows": [
+            "extended"
+          ],
+          "images": []
+        },
+        {
+          "number": 38,
+          "type": "multichoice",
+          "question": "Which security document includes implementation details, usually with step-by-step instructions and graphics?",
+          "options": [
+            "overview document",
+            "procedure document",
+            "guideline document",
+            "standard document"
+          ],
+          "correct_indices": [
+            1
+          ],
+          "answer_rows": [
+            "procedure document"
+          ],
+          "images": []
+        },
+        {
+          "number": 39,
+          "type": "multichoice",
+          "question": "What is a characteristic of a DMZ zone?",
+          "options": [
+            "Traffic originating from the inside network going to the DMZ network is not permitted.",
+            "Traffic originating from the outside network going to the DMZ network is selectively permitted.",
+            "Traffic originating from the DMZ network going to the inside network is permitted.",
+            "Traffic originating from the inside network going to the DMZ network is selectively permitted."
+          ],
+          "correct_indices": [
+            1
+          ],
+          "answer_rows": [
+            "Traffic originating from the outside network going to the DMZ network is selectively permitted."
+          ],
+          "images": []
+        },
+        {
+          "number": 40,
+          "type": "multichoice",
+          "question": "Which type of ASDM connection would provide secure remote access for remote users into corporate networks?",
+          "options": [
+            "ASDM Launcher",
+            "AnyConnect SSL VPN",
+            "site-to-site VPN",
+            "Java Web Start VPN"
+          ],
+          "correct_indices": [
+            1
+          ],
+          "answer_rows": [
+            "AnyConnect SSL VPN"
+          ],
+          "images": []
+        },
+        {
+          "number": 41,
+          "type": "multichoice",
+          "question": "Which three forwarding plane services and functions are enabled by the Cisco AutoSecure feature?",
+          "options": [
+            "secure SSH access",
+            "Cisco IOS firewall inspection",
+            "Cisco Express Forwarding (CEF)",
+            "traffic filtering with ACLs",
+            "secure password and login functions",
+            "legal notification using a banner"
+          ],
+          "correct_indices": [
+            1,
+            2,
+            3
+          ],
+          "answer_rows": [
+            "Cisco IOS firewall inspection",
+            "Cisco Express Forwarding (CEF)",
+            "traffic filtering with ACLs"
+          ],
+          "images": []
+        },
+        {
+          "number": 42,
+          "type": "multichoice",
+          "question": "Which feature of the Cisco Network Foundation Protection framework prevents a route processor from being overwhelmed by unnecessary traffic?",
+          "options": [
+            "Control Plane Policing",
+            "IP Source Guard",
+            "port security",
+            "access control lists"
+          ],
+          "correct_indices": [
+            0
+          ],
+          "answer_rows": [
+            "Control Plane Policing"
+          ],
+          "images": []
+        },
+        {
+          "number": 43,
+          "type": "multichoice",
+          "question": "What three tasks can a network administrator accomplish with the Nmap and Zenmap security testing tools? (Choose three.)",
+          "options": [
+            "open UDP and TCP port detection",
+            "operating system fingerprinting",
+            "password recovery",
+            "security event analysis and reporting",
+            "assessment of Layer 3 protocol support on hosts",
+            "development of IDS signatures"
+          ],
+          "correct_indices": [
+            0,
+            1,
+            4
+          ],
+          "answer_rows": [
+            "open UDP and TCP port detection",
+            "operating system fingerprinting",
+            "assessment of Layer 3 protocol support on hosts"
+          ],
+          "images": []
+        },
+        {
+          "number": 44,
+          "type": "multichoice",
+          "question": "Which two end points can be on the other side of an ASA site-to-site VPN configured using ASDM? (Choose two.)",
+          "options": [
+            "another ASA",
+            "Frame Relay switch",
+            "multilayer switch",
+            "DSL switch",
+            "ISR router"
+          ],
+          "correct_indices": [
+            0,
+            4
+          ],
+          "answer_rows": [
+            "another ASA",
+            "ISR router"
+          ],
+          "images": []
+        },
+        {
+          "number": 45,
+          "type": "multichoice",
+          "question": "A company deploys a hub-and-spoke VPN topology where the security appliance is the hub and the remote VPN networks are the spokes. Which VPN method should be used in order for one spoke to communicate with another spoke through the single public interface of the security appliance?",
+          "options": [
+            "hairpinning",
+            "GRE",
+            "split tunneling",
+            "MPL"
+          ],
+          "correct_indices": [
+            0
+          ],
+          "answer_rows": [
+            "hairpinning"
+          ],
+          "images": []
+        },
+        {
+          "number": 46,
+          "type": "multichoice",
+          "question": "Which two types of hackers are typically classified as grey hat hackers? (Choose two.)",
+          "options": [
+            "script kiddies",
+            "hacktivists",
+            "state-sponsored hackers",
+            "vulnerability brokers",
+            "cyber criminals"
+          ],
+          "correct_indices": [
+            1,
+            3
+          ],
+          "answer_rows": [
+            "hacktivists",
+            "vulnerability brokers"
+          ],
+          "images": []
+        },
+        {
+          "number": 47,
+          "type": "multichoice",
+          "question": "Which security implementation will provide management plane protection for a network device?",
+          "options": [
+            "antispoofing",
+            "routing protocol authentication",
+            "role-based access control",
+            "access control lists"
+          ],
+          "correct_indices": [
+            2
+          ],
+          "answer_rows": [
+            "role-based access control"
+          ],
+          "images": []
+        },
+        {
+          "number": 48,
+          "type": "multichoice",
+          "question": "A security technician is evaluating a new operations security proposal designed to limit access to all servers. What is an advantage of using network security testing to evaluate the new proposal?",
+          "options": [
+            "Network security testing is specifically designed to evaluate administrative tasks involving server and workstation access.",
+            "Network security testing is simple because it requires just one test to evaluate the new proposal.",
+            "Network security testing is most effective when deploying new security proposals.",
+            "Network security testing proactively evaluates the effectiveness of the proposal before any real threat occurs."
+          ],
+          "correct_indices": [
+            3
+          ],
+          "answer_rows": [
+            "Network security testing proactively evaluates the effectiveness of the proposal before any real threat occurs."
+          ],
+          "images": []
+        },
+        {
+          "number": 49,
+          "type": "multichoice",
+          "question": "Which feature is specific to the Security Plus upgrade license of an ASA 5505 and provides increased availability?",
+          "options": [
+            "redundant ISP connections",
+            "transparent mode",
+            "routed mode",
+            "stateful packet inspection"
+          ],
+          "correct_indices": [
+            0
+          ],
+          "answer_rows": [
+            "redundant ISP connections"
+          ],
+          "images": []
+        },
+        {
+          "number": 50,
+          "type": "multichoice",
+          "question": "What is a characteristic of an ASA site-to-site VPN?",
+          "options": [
+            "ASA site-to-site VPNs create a secure single-user-to-LAN connection.",
+            "The IPsec protocol protects the data transmitted through the site-to-site tunnel.",
+            "ASA site-to-site VPNs can only be established between ASA devices.",
+            "The first echo request packet sent to test the establishment of the tunnel always succeeds."
+          ],
+          "correct_indices": [
+            1
+          ],
+          "answer_rows": [
+            "The IPsec protocol protects the data transmitted through the site-to-site tunnel."
+          ],
+          "images": []
+        },
+        {
+          "number": 51,
+          "type": "multichoice",
+          "question": "What is a result of enabling the Cisco IOS image resilience feature?",
+          "options": [
+            "Secured files can be viewed in the output of a CLI-issued command.",
+            "Multiple primary bootset files can be accessed.",
+            "The feature can only be disabled through a console session.",
+            "Images on a TFTP server can be secured."
+          ],
+          "correct_indices": [
+            2
+          ],
+          "answer_rows": [
+            "The feature can only be disabled through a console session."
+          ],
+          "images": []
+        },
+        {
+          "number": 52,
+          "type": "multichoice",
+          "question": "What does the keyword default specify when used with the aaa authentication login command?",
+          "options": [
+            "Authentication must be specifically set for all lines, otherwise access is denied and no authentication is performed.",
+            "Authentication is automatically enabled for the vty lines utilizing the enable password.",
+            "The local username/password database is accessed for authentication.",
+            "Authentication is automatically applied to the con 0, aux, and vty lines."
+          ],
+          "correct_indices": [
+            3
+          ],
+          "answer_rows": [
+            "Authentication is automatically applied to the con 0, aux, and vty lines."
+          ],
+          "images": []
+        },
+        {
+          "number": 53,
+          "type": "multichoice",
+          "question": "What are two protocols that are used by AAA to authenticate users against a central database of usernames and password? (Choose two.)",
+          "options": [
+            "RADIUS",
+            "SSH",
+            "HTTPS",
+            "CHAP",
+            "NTP",
+            "TACACS+"
+          ],
+          "correct_indices": [
+            0,
+            5
+          ],
+          "answer_rows": [
+            "RADIUS",
+            "TACACS+"
+          ],
+          "images": []
+        },
+        {
+          "number": 54,
+          "type": "multichoice",
+          "question": "Which service should be disabled on a router to prevent a malicious host from falsely responding to ARP requests with the intent to redirect the Ethernet frames?",
+          "options": [
+            "LLDP",
+            "reverse ARP",
+            "proxy ARP",
+            "CDP"
+          ],
+          "correct_indices": [
+            2
+          ],
+          "answer_rows": [
+            "proxy ARP"
+          ],
+          "images": []
+        },
+        {
+          "number": 55,
+          "type": "multichoice",
+          "question": "What is a characteristic of asymmetric algorithms?",
+          "options": [
+            "Key management is more difficult with asymmetric algorithms than it is with symmetric algorithms.",
+            "Very long key lengths are used.",
+            "Both the sender and the receiver know the key before communication is shared.",
+            "Asymmetric algorithms are easier for hardware to accelerate."
+          ],
+          "correct_indices": [
+            1
+          ],
+          "answer_rows": [
+            "Very long key lengths are used."
+          ],
+          "images": []
+        },
+        {
+          "number": 56,
+          "type": "multichoice",
+          "question": "What are two drawbacks in assigning user privilege levels on a Cisco router? (Choose two.)",
+          "options": [
+            "Only a root user can add or remove commands.",
+            "Privilege levels must be set to permit access control to specific device interfaces, ports, or slots.",
+            "Assigning a command with multiple keywords allows access to all commands using those keywords.",
+            "Commands from a lower level are always executable at a higher level.",
+            "AAA must be enabled."
+          ],
+          "correct_indices": [
+            2,
+            3
+          ],
+          "answer_rows": [
+            "Assigning a command with multiple keywords allows access to all commands using those keywords.",
+            "Commands from a lower level are always executable at a higher level."
+          ],
+          "images": []
+        },
+        {
+          "number": 57,
+          "type": "multichoice",
+          "question": "Which service is added to the Cisco ASA 5500 by the ASA 5500-X?",
+          "options": [
+            "ASA virtualization",
+            "FirePOWER service",
+            "high availability with failover",
+            "threat control and containment services"
+          ],
+          "correct_indices": [
+            1
+          ],
+          "answer_rows": [
+            "FirePOWER service"
+          ],
+          "images": []
+        },
+        {
+          "number": 58,
+          "type": "multichoice",
+          "question": "A network analyst inserts a USB drive into an ASA 5506-X device. How is the external storage treated by the IOS?",
+          "options": [
+            "It is mounted as disk0.",
+            "It is mounted as disk1.",
+            "It is mounted as diska.",
+            "It is mounted as diskb."
+          ],
+          "correct_indices": [
+            1
+          ],
+          "answer_rows": [
+            "It is mounted as disk1."
+          ],
+          "images": []
+        }
+      ]
+    },
+    {
+      "title": "CCNA 3 v7 Modules 3–5 — Network Security",
+      "source_file": "CCNA 3 v7 Modules 3 - 5_ Network Security Exam Answers.html",
+      "source_sha256": "113d94f726126606052bbeffbad3616af190bace76274e709ce4df7709e79d6b",
+      "question_count": 28,
+      "questions": [
+        {
+          "number": 1,
+          "type": "multichoice",
+          "question": "The IT department is reporting that a company web server is receiving an abnormally high number of web page requests from different locations simultaneously. Which type of security attack is occurring?",
+          "options": [
+            "adware",
+            "DDoS",
+            "phishing",
+            "social engineering",
+            "spyware"
+          ],
+          "correct_indices": [
+            1
+          ],
+          "answer_rows": [
+            "DDoS"
+          ],
+          "images": []
+        },
+        {
+          "number": 2,
+          "type": "multichoice",
+          "question": "What causes a buffer overflow?",
+          "options": [
+            "launching a security countermeasure to mitigate a Trojan horse",
+            "downloading and installing too many software updates at one time",
+            "attempting to write more data to a memory location than that location can hold",
+            "sending too much information to two or more interfaces of the same device, thereby causing dropped packets",
+            "sending repeated connections such as Telnet to a particular device, thus denying other data sources"
+          ],
+          "correct_indices": [
+            2
+          ],
+          "answer_rows": [
+            "attempting to write more data to a memory location than that location can hold"
+          ],
+          "images": []
+        },
+        {
+          "number": 3,
+          "type": "multichoice",
+          "question": "Which objective of secure communications is achieved by encrypting data?",
+          "options": [
+            "authentication",
+            "availability",
+            "confidentiality",
+            "integrity"
+          ],
+          "correct_indices": [
+            2
+          ],
+          "answer_rows": [
+            "confidentiality"
+          ],
+          "images": []
+        },
+        {
+          "number": 4,
+          "type": "multichoice",
+          "question": "What type of malware has the primary objective of spreading across the network?",
+          "options": [
+            "worm",
+            "virus",
+            "Trojan horse",
+            "botnet"
+          ],
+          "correct_indices": [
+            0
+          ],
+          "answer_rows": [
+            "worm"
+          ],
+          "images": []
+        },
+        {
+          "number": 5,
+          "type": "multichoice",
+          "question": "What commonly motivates cybercriminals to attack networks as compared to hactivists or state-sponsored hackers?",
+          "options": [
+            "financial gain",
+            "fame seeking",
+            "status among peers",
+            "political reasons"
+          ],
+          "correct_indices": [
+            0
+          ],
+          "answer_rows": [
+            "financial gain"
+          ],
+          "images": []
+        },
+        {
+          "number": 6,
+          "type": "multichoice",
+          "question": "Which type of hacker is motivated to protest against political and social issues?",
+          "options": [
+            "hacktivist",
+            "cybercriminal",
+            "script kiddie",
+            "vulnerability broker"
+          ],
+          "correct_indices": [
+            0
+          ],
+          "answer_rows": [
+            "hacktivist"
+          ],
+          "images": []
+        },
+        {
+          "number": 7,
+          "type": "multichoice",
+          "question": "What is a ping sweep?",
+          "options": [
+            "a query and response protocol that identifies information about a domain, including the addresses that are assigned to that domain.",
+            "a scanning technique that examines a range of TCP or UDP port numbers on a host to detect listening services.",
+            "a software application that enables the capture of all network packets that are sent across a LAN.",
+            "a network scanning technique that indicates the live hosts in a range of IP addresses."
+          ],
+          "correct_indices": [
+            3
+          ],
+          "answer_rows": [
+            "a network scanning technique that indicates the live hosts in a range of IP addresses."
+          ],
+          "images": []
+        },
+        {
+          "number": 8,
+          "type": "multichoice",
+          "question": "In what type of attack is a cybercriminal attempting to prevent legitimate users from accessing network services?",
+          "options": [
+            "address spoofing",
+            "MITM",
+            "session hijacking",
+            "DoS"
+          ],
+          "correct_indices": [
+            3
+          ],
+          "answer_rows": [
+            "DoS"
+          ],
+          "images": []
+        },
+        {
+          "number": 9,
+          "type": "multichoice",
+          "question": "Which requirement of secure communications is ensured by the implementation of MD5 or SHA hash generating algorithms?",
+          "options": [
+            "nonrepudiation",
+            "authentication",
+            "integrity",
+            "confidentiality"
+          ],
+          "correct_indices": [
+            2
+          ],
+          "answer_rows": [
+            "integrity"
+          ],
+          "images": []
+        },
+        {
+          "number": 10,
+          "type": "multichoice",
+          "question": "If an asymmetric algorithm uses a public key to encrypt data, what is used to decrypt it?",
+          "options": [
+            "a digital certificate",
+            "a different public key",
+            "a private key",
+            "DH"
+          ],
+          "correct_indices": [
+            2
+          ],
+          "answer_rows": [
+            "a private key"
+          ],
+          "images": []
+        },
+        {
+          "number": 11,
+          "type": "multichoice",
+          "question": "Refer to the exhibit. Which two ACLs would permit only the two LAN networks attached to R1 to access the network that connects to R2 G0/1 interface? (Choose two.)",
+          "options": [
+            "access-list 1 permit 192.168.10.0 0.0.0.127",
+            "access-list 2 permit host 192.168.10.9\naccess-list 2 permit host 192.168.10.69",
+            "access-list 5 permit 192.168.10.0 0.0.0.63\naccess-list 5 permit 192.168.10.64 0.0.0.63",
+            "access-list 3 permit 192.168.10.128 0.0.0.63",
+            "access-list 4 permit 192.168.10.0 0.0.0.255"
+          ],
+          "correct_indices": [
+            0,
+            2
+          ],
+          "answer_rows": [
+            "access-list 1 permit 192.168.10.0 0.0.0.127",
+            "access-list 5 permit 192.168.10.0 0.0.0.63\naccess-list 5 permit 192.168.10.64 0.0.0.63"
+          ],
+          "images": [
+            {
+              "source_url": "https://itexamanswers.net/wp-content/uploads/2019/12/i282152v1n2_282152.png",
+              "local_path": "assets/s07_q11_01.png",
+              "source_sha256": "db2db0784a5ab7158cf8e16b508324c9cf812737258d482c13b6b0234b0e187f",
+              "stored_sha256": "db2db0784a5ab7158cf8e16b508324c9cf812737258d482c13b6b0234b0e187f",
+              "width_px": 496,
+              "height_px": 273,
+              "format": "PNG"
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "type": "multichoice",
+          "question": "Which two packet filters could a network administrator use on an IPv4 extended ACL? (Choose two.)",
+          "options": [
+            "destination UDP port number",
+            "computer type",
+            "destination MAC address",
+            "ICMP message type",
+            "source TCP hello address"
+          ],
+          "correct_indices": [
+            0,
+            3
+          ],
+          "answer_rows": [
+            "destination UDP port number",
+            "ICMP message type"
+          ],
+          "images": []
+        },
+        {
+          "number": 13,
+          "type": "multichoice",
+          "question": "What type of ACL offers greater flexibility and control over network access?",
+          "options": [
+            "numbered standard",
+            "named standard",
+            "extended",
+            "flexible"
+          ],
+          "correct_indices": [
+            2
+          ],
+          "answer_rows": [
+            "extended"
+          ],
+          "images": []
+        },
+        {
+          "number": 14,
+          "type": "multichoice",
+          "question": "What is the quickest way to remove a single ACE from a named ACL?",
+          "options": [
+            "Use the no keyword and the sequence number of the ACE to be removed.",
+            "Copy the ACL into a text editor, remove the ACE, then copy the ACL back into the router.",
+            "Create a new ACL with a different number and apply the new ACL to the router interface.",
+            "Use the no access-list command to remove the entire ACL, then recreate it without the ACE."
+          ],
+          "correct_indices": [
+            0
+          ],
+          "answer_rows": [
+            "Use the no keyword and the sequence number of the ACE to be removed."
+          ],
+          "images": []
+        },
+        {
+          "number": 15,
+          "type": "multichoice",
+          "question": "Refer to the exhibit. A network administrator is configuring a standard IPv4 ACL. What is the effect after the command no access-list 10 is entered?",
+          "options": [
+            "ACL 10 is removed from both the running configuration and the interface Fa0/1.",
+            "ACL 10 is removed from the running configuration.",
+            "ACL 10 is disabled on Fa0/1.",
+            "ACL 10 will be disabled and removed after R1 restarts."
+          ],
+          "correct_indices": [
+            1
+          ],
+          "answer_rows": [
+            "ACL 10 is removed from the running configuration."
+          ],
+          "images": [
+            {
+              "source_url": "https://itexamanswers.net/wp-content/uploads/2019/12/i209863v1n1_209863.png",
+              "local_path": "assets/s07_q15_01.png",
+              "source_sha256": "7e3101566554026ed1d35930a92ea4fdc6d962be3c5d575a5f2ebdcdbd76999d",
+              "stored_sha256": "7e3101566554026ed1d35930a92ea4fdc6d962be3c5d575a5f2ebdcdbd76999d",
+              "width_px": 527,
+              "height_px": 244,
+              "format": "PNG"
+            }
+          ]
+        },
+        {
+          "number": 16,
+          "type": "multichoice",
+          "question": "Refer to the exhibit. A network administrator has configured ACL 9 as shown. Users on the 172.31.1.0 /24 network cannot forward traffic through router CiscoVille. What is the most likely cause of the traffic failure?",
+          "options": [
+            "The established keyword is not specified.",
+            "The sequence of the ACEs is incorrect.",
+            "The port number for the traffic has not been identified with the eq keyword.",
+            "The permit statement specifies an incorrect wildcard mask."
+          ],
+          "correct_indices": [
+            1
+          ],
+          "answer_rows": [
+            "The sequence of the ACEs is incorrect."
+          ],
+          "images": [
+            {
+              "source_url": "https://itexamanswers.net/wp-content/uploads/2019/12/i215685v4n1_ACL-item.png",
+              "local_path": "assets/s07_q16_01.png",
+              "source_sha256": "b5eb96d94e7a69804be3d0742f765bcfdf6f2479830cfaa8d6b598d450bbd87e",
+              "stored_sha256": "b5eb96d94e7a69804be3d0742f765bcfdf6f2479830cfaa8d6b598d450bbd87e",
+              "width_px": 570,
+              "height_px": 194,
+              "format": "PNG"
+            }
+          ]
+        },
+        {
+          "number": 17,
+          "type": "multichoice",
+          "question": "A network administrator needs to configure a standard ACL so that only the workstation of the administrator with the IP address 192.168.15.23 can access the virtual terminal of the main router. Which two configuration commands can achieve the task? (Choose two.)",
+          "options": [
+            "Router1(config)# access-list 10 permit 192.168.15.23 0.0.0.0",
+            "Router1(config)# access-list 10 permit 192.168.15.23 0.0.0.255",
+            "Router1(config)# access-list 10 permit 192.168.15.23 255.255.255.255",
+            "Router1(config)# access-list 10 permit host 192.168.15.23",
+            "Router1(config)# access-list 10 permit 192.168.15.23 255.255.255.0"
+          ],
+          "correct_indices": [
+            0,
+            3
+          ],
+          "answer_rows": [
+            "Router1(config)# access-list 10 permit 192.168.15.23 0.0.0.0",
+            "Router1(config)# access-list 10 permit host 192.168.15.23"
+          ],
+          "images": []
+        },
+        {
+          "number": 18,
+          "type": "multichoice",
+          "question": "Refer to the exhibit. Which command would be used in a standard ACL to allow only devices on the network attached to R2 G0/0 interface to access the networks attached to R1?",
+          "options": [
+            "access-list 1 permit 192.168.10.128 0.0.0.63",
+            "access-list 1 permit 192.168.10.0 0.0.0.255",
+            "access-list 1 permit 192.168.10.96 0.0.0.31",
+            "access-list 1 permit 192.168.10.0 0.0.0.63"
+          ],
+          "correct_indices": [
+            2
+          ],
+          "answer_rows": [
+            "access-list 1 permit 192.168.10.96 0.0.0.31"
+          ],
+          "images": [
+            {
+              "source_url": "https://itexamanswers.net/wp-content/uploads/2019/12/i282156v1n2_282156.png",
+              "local_path": "assets/s07_q18_01.png",
+              "source_sha256": "2d350b6982fee1b9599a3e66fb6e91487b67a502d0176a0135009008be97c47e",
+              "stored_sha256": "2d350b6982fee1b9599a3e66fb6e91487b67a502d0176a0135009008be97c47e",
+              "width_px": 496,
+              "height_px": 273,
+              "format": "PNG"
+            }
+          ]
+        },
+        {
+          "number": 19,
+          "type": "multichoice",
+          "question": "A network administrator is writing a standard ACL that will deny any traffic from the 172.16.0.0/16 network, but permit all other traffic. Which two commands should be used? (Choose two.)",
+          "options": [
+            "Router(config)# access-list 95 deny 172.16.0.0 255.255.0.0",
+            "Router(config)# access-list 95 permit any",
+            "Router(config)# access-list 95 host 172.16.0.0",
+            "Router(config)# access-list 95 deny 172.16.0.0 0.0.255.255",
+            "Router(config)# access-list 95 172.16.0.0 255.255.255.255",
+            "Router(config)# access-list 95 deny any"
+          ],
+          "correct_indices": [
+            1,
+            3
+          ],
+          "answer_rows": [
+            "Router(config)# access-list 95 permit any",
+            "Router(config)# access-list 95 deny 172.16.0.0 0.0.255.255"
+          ],
+          "images": []
+        },
+        {
+          "number": 20,
+          "type": "multichoice",
+          "question": "Refer to the exhibit. An ACL was configured on R1 with the intention of denying traffic from subnet 172.16.4.0/24 into subnet 172.16.3.0/24. All other traffic into subnet 172.16.3.0/24 should be permitted. This standard ACL was then applied outbound on interface Fa0/0. Which conclusion can be drawn from this configuration?",
+          "options": [
+            "The ACL should be applied outbound on all interfaces of R1.",
+            "The ACL should be applied to the FastEthernet 0/0 interface of R1 inbound to accomplish the requirements.",
+            "All traffic will be blocked, not just traffic from the 172.16.4.0/24 subnet.",
+            "Only traffic from the 172.16.4.0/24 subnet is blocked, and all other traffic is allowed.",
+            "An extended ACL must be used in this situation."
+          ],
+          "correct_indices": [
+            2
+          ],
+          "answer_rows": [
+            "All traffic will be blocked, not just traffic from the 172.16.4.0/24 subnet."
+          ],
+          "images": [
+            {
+              "source_url": "https://itexamanswers.net/wp-content/uploads/2019/12/i304992v1n1_304992.png",
+              "local_path": "assets/s07_q20_01.png",
+              "source_sha256": "6624d5dd7d0e77dee6021953e81dd58594cf51c9a64fefe0b4f843c573300233",
+              "stored_sha256": "6624d5dd7d0e77dee6021953e81dd58594cf51c9a64fefe0b4f843c573300233",
+              "width_px": 596,
+              "height_px": 302,
+              "format": "PNG"
+            }
+          ]
+        },
+        {
+          "number": 21,
+          "type": "multichoice",
+          "question": "Refer to the exhibit. A network administrator needs to add an ACE to the TRAFFIC-CONTROL ACL that will deny IP traffic from the subnet 172.23.16.0/20. Which ACE will meet this requirement?",
+          "options": [
+            "30 deny 172.23.16.0 0.0.15.255",
+            "15 deny 172.23.16.0 0.0.15.255",
+            "5 deny 172.23.16.0 0.0.15.255",
+            "5 deny 172.23.16.0 0.0.255.255"
+          ],
+          "correct_indices": [
+            2
+          ],
+          "answer_rows": [
+            "5 deny 172.23.16.0 0.0.15.255"
+          ],
+          "images": [
+            {
+              "source_url": "https://itexamanswers.net/wp-content/uploads/2019/12/i282896v1n2_282896.gif",
+              "local_path": "assets/s07_q21_01.png",
+              "source_sha256": "c487556a869226feaaeb34a5a91498b7c47be4f0549bbab89fc172bdbd48ead2",
+              "stored_sha256": "ba5569f4d1ad945c310c7ff2daaa7d6f799c5a716cc4abcbeb7fdb531dceb0ba",
+              "width_px": 471,
+              "height_px": 114,
+              "format": "PNG"
+            }
+          ]
+        },
+        {
+          "number": 22,
+          "type": "multichoice",
+          "question": "Refer to the exhibit. A network administrator configures an ACL on the router. Which statement describes the result of the configuration?",
+          "options": [
+            "An SSH connection is allowed from a workstation with IP 172.16.45.16 to a device with IP 192.168.25.18.",
+            "An SSH connection is allowed from a workstation with IP 192.168.25.18 to a device with IP 172.16.45.16.",
+            "A Telnet connection is allowed from a workstation with IP 192.168.25.18 to a device with IP 172.16.45.16.",
+            "A Telnet connection is allowed from a workstation with IP 172.16.45.16 to a device with IP 192.168.25.18."
+          ],
+          "correct_indices": [
+            1
+          ],
+          "answer_rows": [
+            "An SSH connection is allowed from a workstation with IP 192.168.25.18 to a device with IP 172.16.45.16."
+          ],
+          "images": [
+            {
+              "source_url": "https://itexamanswers.net/wp-content/uploads/2019/12/i209873v1n1_209873.png",
+              "local_path": "assets/s07_q22_01.png",
+              "source_sha256": "2d5e5682dc02f6b9dcf810ad246045985fb4dd01808310c60c171c20d2b38726",
+              "stored_sha256": "2d5e5682dc02f6b9dcf810ad246045985fb4dd01808310c60c171c20d2b38726",
+              "width_px": 696,
+              "height_px": 159,
+              "format": "PNG"
+            }
+          ]
+        },
+        {
+          "number": 23,
+          "type": "multichoice",
+          "question": "Refer to the exhibit. What can be determined from this output?",
+          "options": [
+            "The ACL is missing the deny ip any any ACE.",
+            "The ACL is only monitoring traffic destined for 10.23.77.101 from three specific hosts.",
+            "Because there are no matches for line 10, the ACL is not working.",
+            "The router has not had any Telnet packets from 10.35.80.22 that are destined for 10.23.77.101."
+          ],
+          "correct_indices": [
+            3
+          ],
+          "answer_rows": [
+            "The router has not had any Telnet packets from 10.35.80.22 that are destined for 10.23.77.101."
+          ],
+          "images": [
+            {
+              "source_url": "https://itexamanswers.net/wp-content/uploads/2019/12/i209869v1n1_209869.png",
+              "local_path": "assets/s07_q23_01.png",
+              "source_sha256": "4f1331e713fc17d2377fb4c0b05c6ca5e2376aba7c55f487532db401d5a7a407",
+              "stored_sha256": "4f1331e713fc17d2377fb4c0b05c6ca5e2376aba7c55f487532db401d5a7a407",
+              "width_px": 539,
+              "height_px": 107,
+              "format": "PNG"
+            }
+          ]
+        },
+        {
+          "number": 24,
+          "type": "multichoice",
+          "question": "Refer to the exhibit. A network administrator wants to permit only host 192.168.1.1 /24 to be able to access the server 192.168.2.1 /24. Which three commands will achieve this using best ACL placement practices? (Choose three.)",
+          "options": [
+            "R2(config)# interface fastethernet 0/1",
+            "R2(config-if)# ip access-group 101 out",
+            "R2(config)# access-list 101 permit ip 192.168.1.0 255.255.255.0 192.168.2.0 255.255.255.0",
+            "R2(config-if)# ip access-group 101 in",
+            "R2(config)# access-list 101 permit ip any any",
+            "R2(config)# interface fastethernet 0/0",
+            "R2(config)# access-list 101 permit ip host 192.168.1.1 host 192.168.2.1"
+          ],
+          "correct_indices": [
+            3,
+            5,
+            6
+          ],
+          "answer_rows": [
+            "R2(config-if)# ip access-group 101 in",
+            "R2(config)# interface fastethernet 0/0",
+            "R2(config)# access-list 101 permit ip host 192.168.1.1 host 192.168.2.1"
+          ],
+          "images": [
+            {
+              "source_url": "https://itexamanswers.net/wp-content/uploads/2019/12/i217141v1n1_2.png",
+              "local_path": "assets/s07_q24_01.png",
+              "source_sha256": "530cb5e7f5366c7702184c3e67e9a7175662502b66dda57961fc15b61e970681",
+              "stored_sha256": "530cb5e7f5366c7702184c3e67e9a7175662502b66dda57961fc15b61e970681",
+              "width_px": 444,
+              "height_px": 229,
+              "format": "PNG"
+            }
+          ]
+        },
+        {
+          "number": 25,
+          "type": "multichoice",
+          "question": "Consider the following access list.",
+          "options": [
+            "Only Layer 3 connections are allowed to be made from the router to any other network device.",
+            "Devices on the 192.168.10.0/24 network are not allowed to reply to any ping requests.",
+            "Devices on the 192.168.10.0/24 network can sucessfully ping devices on the 192.168.11.0 network.",
+            "A Telnet or SSH session is allowed from any device on the 192.168.10.0 into the router with this access list assigned.",
+            "Devices on the 192.168.10.0/24 network are allowed to reply to any ping requests.",
+            "Only the network device assigned the IP address 192.168.10.1 is allowed to access the router."
+          ],
+          "correct_indices": [
+            3,
+            4
+          ],
+          "answer_rows": [
+            "A Telnet or SSH session is allowed from any device on the 192.168.10.0 into the router with this access list assigned.",
+            "Devices on the 192.168.10.0/24 network are allowed to reply to any ping requests."
+          ],
+          "images": []
+        },
+        {
+          "number": 26,
+          "type": "multichoice",
+          "question": "Refer to the exhibit. The named ACL “Managers” already exists on the router. What will happen when the network administrator issues the commands that are shown in the exhibit?",
+          "options": [
+            "The commands are added at the end of the existing Managers ACL.",
+            "The commands overwrite the existing Managers ACL.",
+            "The commands are added at the beginning of the existing Managers ACL.",
+            "The network administrator receives an error that states that the ACL already exists."
+          ],
+          "correct_indices": [
+            0
+          ],
+          "answer_rows": [
+            "The commands are added at the end of the existing Managers ACL."
+          ],
+          "images": [
+            {
+              "source_url": "https://itexamanswers.net/wp-content/uploads/2019/12/i148460n1v1.jpg",
+              "local_path": "assets/s07_q26_01.jpg",
+              "source_sha256": "f4e03df4a97b370b97ce9f3e9fc1a0aaf145e26431f46e441c45c6e223dc1939",
+              "stored_sha256": "f4e03df4a97b370b97ce9f3e9fc1a0aaf145e26431f46e441c45c6e223dc1939",
+              "width_px": 409,
+              "height_px": 78,
+              "format": "JPEG"
+            }
+          ]
+        },
+        {
+          "number": 27,
+          "type": "multichoice",
+          "question": "In which TCP attack is the cybercriminal attempting to overwhelm a target host with half-open TCP connections?",
+          "options": [
+            "port scan attack",
+            "SYN flood attack",
+            "session hijacking attack",
+            "reset attack"
+          ],
+          "correct_indices": [
+            1
+          ],
+          "answer_rows": [
+            "SYN flood attack"
+          ],
+          "images": []
+        },
+        {
+          "number": 28,
+          "type": "multichoice",
+          "question": "Which protocol is attacked when a cybercriminal provides an invalid gateway in order to create a man-in-the-middle attack?",
+          "options": [
+            "DHCP",
+            "DNS",
+            "ICMP",
+            "HTTP or HTTPS"
+          ],
+          "correct_indices": [
+            0
+          ],
+          "answer_rows": [
+            "DHCP"
+          ],
+          "images": []
+        }
+      ]
+    }
+  ]
+}

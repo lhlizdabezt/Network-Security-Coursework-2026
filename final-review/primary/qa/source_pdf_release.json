@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "pdf": "source-build/Network-Security-Final-Review-Guide.pdf",
+  "pages": 39,
+  "page_size": "A4",
+  "file_size_bytes": 631836,
+  "text_characters": 37026,
+  "questions_checked": 97,
+  "options_checked": 417,
+  "answers_checked": 131,
+  "rendered_previews": 39,
+  "empty_pages": [],
+  "bad_page_sizes": [],
+  "bad_text_markers": [],
+  "missing_rendered_strings": [],
+  "metadata": {
+    "title": "Network Security Final Review Guide",
+    "author": "Luong Hai Long"
+  },
+  "errors": []
+}

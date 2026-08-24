@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "pdf": "source-build/Network-Security-Supplemental-Review-Guide.pdf",
+  "pages": 105,
+  "page_size": "A4",
+  "file_size_bytes": 2455389,
+  "text_characters": 93492,
+  "questions_checked": 230,
+  "options_checked": 979,
+  "matching_answer_rows_checked": 32,
+  "correct_option_marks": 293,
+  "rendered_previews": 105,
+  "empty_pages": [],
+  "bad_page_sizes": [],
+  "text_blocks_outside_page": [],
+  "bad_text_markers": [],
+  "missing_rendered_strings": [],
+  "fonts": [
+    "AXDQZN+TimesNewRomanPS-ItalicMT",
+    "FLVLGP+TimesNewRomanPSMT",
+    "RAQATN+SegoeUIEmoji",
+    "VTMSTJ+CascadiaMono-Roman",
+    "XFSZUJ+TimesNewRomanPS-BoldMT"
+  ],
+  "metadata": {
+    "title": "Network Security Supplemental Review Guide",
+    "author": "Luong Hai Long"
+  },
+  "errors": []
+}

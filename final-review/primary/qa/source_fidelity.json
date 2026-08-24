@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "source_files": 10,
+  "questions": 97,
+  "multiple_choice_questions": 94,
+  "short_answer_questions": 3,
+  "options": 417,
+  "correct_answers": 131,
+  "original_question_characters": 9857,
+  "short_question_characters": 6004,
+  "overall_prompt_reduction": 0.3909,
+  "errors": []
+}

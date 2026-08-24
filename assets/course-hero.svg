@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title description">
   <title id="title">Network Security Coursework 2026</title>
-  <desc id="description">Academic portfolio banner for secure management, verification, and cryptanalysis.</desc>
+  <desc id="description">Academic portfolio banner for SSH, AAA, ACL, Layer 2 security, and final review evidence.</desc>
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#071724"/>
@@ -22,7 +22,7 @@
   </g>
   <text x="252" y="122" fill="#a8dfe0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" letter-spacing="3">ACADEMIC PORTFOLIO</text>
   <text x="252" y="174" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700">Network Security Coursework</text>
-  <text x="252" y="213" fill="#d5e8e9" font-family="Arial, Helvetica, sans-serif" font-size="20">Secure management  |  Evidence  |  Cryptanalysis</text>
+  <text x="252" y="213" fill="#d5e8e9" font-family="Arial, Helvetica, sans-serif" font-size="20">SSH  |  AAA  |  ACL  |  Layer 2 Security  |  Review Guides</text>
   <text x="252" y="254" fill="#9fc6ca" font-family="Arial, Helvetica, sans-serif" font-size="16">Luong Hai Long  |  Student 22207056  |  2026</text>
   <g>
     <rect x="1012" y="94" width="74" height="12" rx="6" fill="#6bd7ca" opacity="0.35">

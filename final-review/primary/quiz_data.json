@@ -1,0 +1,2122 @@
+{
+  "document": {
+    "title": "Network Security Final Review Guide",
+    "student": "Luong Hai Long",
+    "student_id": "22207056",
+    "source_policy": "Only the ten supplied HCMUS Moodle quiz-review HTML files are used for question content, options, and answer keys.",
+    "section_count": 10,
+    "question_count": 97,
+    "multiple_choice_count": 94,
+    "short_answer_count": 3
+  },
+  "sections": [
+    {
+      "title": "Chapter 1 — Review",
+      "source_file": "Chapter 1 Review_ Attempt review _ HCMUS Moodle.html",
+      "source_sha256": "5dc0347e141e190a28538eea2328535e10579e3ae925554e54dd97dd6384989f",
+      "question_count": 14,
+      "questions": [
+        {
+          "number": 1,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "Which two statements describe access attacks? (Choose two.)",
+          "short_question": "Which two statements correctly describe access attacks? (Choose two.)",
+          "options": [
+            "Buffer overflow attacks write data beyond the allocated buffer memory to overwrite valid data or to exploit systems to execute malicious code.",
+            "Trust exploitation attacks often involve the use of a laptop to act as a rogue access point to capture and copy all network traffic in a public location, such as a wireless hotspot.",
+            "Password attacks can be implemented by the use of brute-force attack methods, Trojan horses, or packet sniffers.",
+            "Port redirection attacks use a network adapter card in promiscuous mode to capture all network packets that are sent across a LAN.",
+            "To detect listening services, port scanning attacks scan a range of TCP or UDP port numbers on a host."
+          ],
+          "correct_indices": [
+            0,
+            2
+          ],
+          "correct_answers": [
+            "Buffer overflow attacks write data beyond the allocated buffer memory to overwrite valid data or to exploit systems to execute malicious code.",
+            "Password attacks can be implemented by the use of brute-force attack methods, Trojan horses, or packet sniffers."
+          ],
+          "moodle_right_answer": "The correct answers are: Buffer overflow attacks write data beyond the allocated buffer memory to overwrite valid data or to exploit systems to execute malicious code., Password attacks can be implemented by the use of brute-force attack methods, Trojan horses, or packet sniffers."
+        },
+        {
+          "number": 2,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "Which two options can limit the information discovered from port scanning? (Choose two.)",
+          "short_question": "Which two controls limit information found by port scanning? (Choose two.)",
+          "options": [
+            "passwords",
+            "encryption",
+            "intrusion prevention system",
+            "authentication",
+            "firewall"
+          ],
+          "correct_indices": [
+            2,
+            4
+          ],
+          "correct_answers": [
+            "intrusion prevention system",
+            "firewall"
+          ],
+          "moodle_right_answer": "The correct answers are: intrusion prevention system, firewall"
+        },
+        {
+          "number": 3,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "What are two examples of DoS attacks? (Choose two.)",
+          "short_question": "Which two are DoS attacks? (Choose two.)",
+          "options": [
+            "phishing",
+            "port scanning",
+            "buffer overflow",
+            "ping of death",
+            "SQL injection"
+          ],
+          "correct_indices": [
+            2,
+            3
+          ],
+          "correct_answers": [
+            "buffer overflow",
+            "ping of death"
+          ],
+          "moodle_right_answer": "The correct answers are: ping of death, buffer overflow"
+        },
+        {
+          "number": 4,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "When describing malware, what is a difference between a virus and a worm?",
+          "short_question": "Virus vs. worm: what is the difference?",
+          "options": [
+            "A virus replicates itself by attaching to another file, whereas a worm can replicate itself independently.",
+            "A virus focuses on gaining privileged access to a device, whereas a worm does not.",
+            "A virus can be used to launch a DoS attack (but not a DDoS), but a worm can be used to launch both DoS and DDoS attacks.",
+            "A virus can be used to deliver advertisements without user consent, whereas a worm cannot."
+          ],
+          "correct_indices": [
+            0
+          ],
+          "correct_answers": [
+            "A virus replicates itself by attaching to another file, whereas a worm can replicate itself independently."
+          ],
+          "moodle_right_answer": "The correct answer is: A virus replicates itself by attaching to another file, whereas a worm can replicate itself independently."
+        },
+        {
+          "number": 5,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "An administrator is trying to develop a BYOD security policy for employees that are bringing a wide range of devices to connect to the company network. Which three objectives must the BYOD security policy address? (Choose three.)",
+          "short_question": "Which three objectives must a BYOD security policy address? (Choose three.)",
+          "options": [
+            "Safeguards must be put in place for any personal device being compromised.",
+            "All devices must be insured against liability if used to compromise the corporate network.",
+            "The level of access of employees when connecting to the corporate network must be defined.",
+            "Rights and activities permitted on the corporate network must be defined.",
+            "All devices must have open authentication with the corporate network."
+          ],
+          "correct_indices": [
+            0,
+            2,
+            3
+          ],
+          "correct_answers": [
+            "Safeguards must be put in place for any personal device being compromised.",
+            "The level of access of employees when connecting to the corporate network must be defined.",
+            "Rights and activities permitted on the corporate network must be defined."
+          ],
+          "moodle_right_answer": "The correct answers are: Rights and activities permitted on the corporate network must be defined., Safeguards must be put in place for any personal device being compromised., The level of access of employees when connecting to the corporate network must be defined."
+        },
+        {
+          "number": 6,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "A technician is to document the current configurations of all network devices in a college, including those in off-site buildings. Which protocol would be best to use to securely access the network devices?",
+          "short_question": "Which protocol securely accesses remote network devices?",
+          "options": [
+            "Telnet",
+            "FTP",
+            "SSH",
+            "HTTP"
+          ],
+          "correct_indices": [
+            2
+          ],
+          "correct_answers": [
+            "SSH"
+          ],
+          "moodle_right_answer": "The correct answer is: SSH"
+        },
+        {
+          "number": 7,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "What method can be used to mitigate ping sweeps?",
+          "short_question": "Which method mitigates ping sweeps?",
+          "options": [
+            "Installing antivirus software on hosts",
+            "Deploying antisniffer software on all network devices",
+            "Using encrypted or hashed authentication protocols",
+            "Blocking ICMP echo and echo-replies at the network edge"
+          ],
+          "correct_indices": [
+            3
+          ],
+          "correct_answers": [
+            "Blocking ICMP echo and echo-replies at the network edge"
+          ],
+          "moodle_right_answer": "The correct answer is: Blocking ICMP echo and echo-replies at the network edge"
+        },
+        {
+          "number": 8,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "Which two types of attacks are examples of reconnaissance attacks? (Choose two.)",
+          "short_question": "Which two are reconnaissance attacks? (Choose two.)",
+          "options": [
+            "brute force",
+            "man-in-the-middle",
+            "port scan",
+            "SYN flood",
+            "ping sweep"
+          ],
+          "correct_indices": [
+            2,
+            4
+          ],
+          "correct_answers": [
+            "port scan",
+            "ping sweep"
+          ],
+          "moodle_right_answer": "The correct answers are: port scan, ping sweep"
+        },
+        {
+          "number": 9,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "What is a characteristic of a Trojan horse as it relates to network security?",
+          "short_question": "Which characteristic describes a Trojan horse?",
+          "options": [
+            "Extreme quantities of data are sent to a particular network device interface.",
+            "An electronic dictionary is used to obtain a password to be used to infiltrate a key network device.",
+            "Too much information is destined for a particular memory block, causing additional memory areas to be affected.",
+            "Malware is contained in a seemingly legitimate executable program."
+          ],
+          "correct_indices": [
+            3
+          ],
+          "correct_answers": [
+            "Malware is contained in a seemingly legitimate executable program."
+          ],
+          "moodle_right_answer": "The correct answer is: Malware is contained in a seemingly legitimate executable program."
+        },
+        {
+          "number": 10,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "A web server administrator is configuring access settings to require users to authenticate first before accessing certain web pages. Which requirement of information security is addressed through the configuration?",
+          "short_question": "Requiring web authentication before access addresses which information-security requirement?",
+          "options": [
+            "scalability",
+            "availability",
+            "integrity",
+            "confidentiality"
+          ],
+          "correct_indices": [
+            3
+          ],
+          "correct_answers": [
+            "confidentiality"
+          ],
+          "moodle_right_answer": "The correct answer is: confidentiality"
+        },
+        {
+          "number": 11,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "A disgruntled employee is using Wireshark to discover administrative Telnet usernames and passwords. What type of network attack does this describe?",
+          "short_question": "Using Wireshark to discover Telnet credentials is what attack type?",
+          "options": [
+            "port redirection",
+            "trust exploitation",
+            "reconnaissance",
+            "denial of service"
+          ],
+          "correct_indices": [
+            2
+          ],
+          "correct_answers": [
+            "reconnaissance"
+          ],
+          "moodle_right_answer": "The correct answer is: reconnaissance"
+        },
+        {
+          "number": 12,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "An attacker is using a laptop as a rogue access point to capture all network traffic from a targeted user. Which type of attack is this?",
+          "short_question": "A rogue access point capturing a user’s traffic is what attack type?",
+          "options": [
+            "Port redirection",
+            "Trust exploitation",
+            "Man in the middle",
+            "Buffer overflow"
+          ],
+          "correct_indices": [
+            2
+          ],
+          "correct_answers": [
+            "Man in the middle"
+          ],
+          "moodle_right_answer": "The correct answer is: Man in the middle"
+        },
+        {
+          "number": 13,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "Which two types of hackers are typically classified as grey hat hackers? (Choose two.)",
+          "short_question": "Which two hacker types are typically grey hat? (Choose two.)",
+          "options": [
+            "state-sponsored hackers",
+            "cyber criminals",
+            "vulnerability brokers",
+            "hacktivists",
+            "script kiddies"
+          ],
+          "correct_indices": [
+            2,
+            3
+          ],
+          "correct_answers": [
+            "vulnerability brokers",
+            "hacktivists"
+          ],
+          "moodle_right_answer": "The correct answers are: hacktivists, vulnerability brokers"
+        },
+        {
+          "number": 14,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "What network testing tool is used for password auditing and recovery?",
+          "short_question": "Which network testing tool audits and recovers passwords?",
+          "options": [
+            "L0phtcrack",
+            "Metasploit",
+            "Nessus",
+            "SuperScan"
+          ],
+          "correct_indices": [
+            0
+          ],
+          "correct_answers": [
+            "L0phtcrack"
+          ],
+          "moodle_right_answer": "The correct answer is: L0phtcrack"
+        }
+      ]
+    },
+    {
+      "title": "Chapter 1 — Security Tools",
+      "source_file": "Chapter 1 Security Tools_ Attempt review _ HCMUS Moodle.html",
+      "source_sha256": "c459b1e941060d33c559b4ba2a3443ee6faf809308983a1cc3a947f5e33bdb83",
+      "question_count": 12,
+      "questions": [
+        {
+          "number": 1,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "Encryption tools are used to _____________",
+          "short_question": "Encryption tools are used to …",
+          "options": [
+            "scan for known vulnerabilities and scan VMs, BYOD devices, and client databases.",
+            "crack or recover the password.",
+            "probe and test a firewall’s robustness using specially crafted forged packets.",
+            "encode the data to prevent unauthorized access to the data. These tools safeguard the contents of an organization’s data when it is stored or transmitted. Encryption tools use algorithm schemes to encode the data to prevent unauthorized access to the data. Examples of these tools include VeraCrypt, CipherShed, Open SSH, OpenSSL, OpenVPN, and Stunnel."
+          ],
+          "correct_indices": [
+            3
+          ],
+          "correct_answers": [
+            "encode the data to prevent unauthorized access to the data. These tools safeguard the contents of an organization’s data when it is stored or transmitted. Encryption tools use algorithm schemes to encode the data to prevent unauthorized access to the data. Examples of these tools include VeraCrypt, CipherShed, Open SSH, OpenSSL, OpenVPN, and Stunnel."
+          ],
+          "moodle_right_answer": "The correct answer is: encode the data to prevent unauthorized access to the data."
+        },
+        {
+          "number": 2,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "Packet sniffers are used to _____________",
+          "short_question": "Packet sniffers are used to …",
+          "options": [
+            "probe network devices, servers, and hosts for open TCP or UDP ports.",
+            "intentionally hack into a wireless network to detect security vulnerabilities.",
+            "capture and analyze packets within traditional Ethernet LANs or WLANs. Packet sniffer tools are used to capture and analyze packets within traditional Ethernet LANs or WLANs. Tools include Wireshark, Tcpdump, Ettercap, Dsniff, EtherApe, Paros, Fiddler, Ratproxy, and SSLstrip.",
+            "scan for known vulnerabilities and scan VMs, BYOD devices, and client databases."
+          ],
+          "correct_indices": [
+            2
+          ],
+          "correct_answers": [
+            "capture and analyze packets within traditional Ethernet LANs or WLANs. Packet sniffer tools are used to capture and analyze packets within traditional Ethernet LANs or WLANs. Tools include Wireshark, Tcpdump, Ettercap, Dsniff, EtherApe, Paros, Fiddler, Ratproxy, and SSLstrip."
+          ],
+          "moodle_right_answer": "The correct answer is: capture and analyze packets within traditional Ethernet LANs or WLANs."
+        },
+        {
+          "number": 3,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "Network scanning and hacking tools are used to _____________",
+          "short_question": "Network scanning and hacking tools are used to …",
+          "options": [
+            "discover a computer system’s security vulnerabilities.",
+            "detect installed root kits.",
+            "capture and analyze packets within traditional Ethernet LANs or WLANs.",
+            "probe network devices, servers, and hosts for open TCP or UDP ports. Network scanning tools are used to probe network devices, servers, and hosts for open TCP or UDP ports. Examples of scanning tools include Nmap, SuperScan, Angry IP Scanner, and NetScanTools."
+          ],
+          "correct_indices": [
+            3
+          ],
+          "correct_answers": [
+            "probe network devices, servers, and hosts for open TCP or UDP ports. Network scanning tools are used to probe network devices, servers, and hosts for open TCP or UDP ports. Examples of scanning tools include Nmap, SuperScan, Angry IP Scanner, and NetScanTools."
+          ],
+          "moodle_right_answer": "The correct answer is: probe network devices, servers, and hosts for open TCP or UDP ports."
+        },
+        {
+          "number": 4,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "Packet crafting tools are used to _____________",
+          "short_question": "Packet crafting tools are used to …",
+          "options": [
+            "scan for known vulnerabilities and scan VMs, BYOD devices, and client databases.",
+            "probe network devices, servers, and hosts for open TCP or UDP ports.",
+            "sniff out any trace of evidence existing in a particular computer system.",
+            "probe and test a firewall’s robustness using specially crafted forged packets. Packet crafting tools are used to probe and test a firewall’s robustness using specially crafted forged packets. Examples of such tools include Hping, Scapy, Socat, Yersinia, Netcat, Nping, and Nemesis."
+          ],
+          "correct_indices": [
+            3
+          ],
+          "correct_answers": [
+            "probe and test a firewall’s robustness using specially crafted forged packets. Packet crafting tools are used to probe and test a firewall’s robustness using specially crafted forged packets. Examples of such tools include Hping, Scapy, Socat, Yersinia, Netcat, Nping, and Nemesis."
+          ],
+          "moodle_right_answer": "The correct answer is: probe and test a firewall’s robustness using specially crafted forged packets."
+        },
+        {
+          "number": 5,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "Rootkit detectors are used to _____________",
+          "short_question": "Rootkit detectors are used to …",
+          "options": [
+            "crack or recover the password.",
+            "sniff out any trace of evidence existing in a particular computer system.",
+            "detect installed root kits. A rootkit detector is a directory and file integrity checker used by white hat hackers to detect installed root kits. Example tools include AIDE, Netfilter, and PF: OpenBSD Packet Filter.",
+            "probe network devices, servers, and hosts for open TCP or UDP ports."
+          ],
+          "correct_indices": [
+            2
+          ],
+          "correct_answers": [
+            "detect installed root kits. A rootkit detector is a directory and file integrity checker used by white hat hackers to detect installed root kits. Example tools include AIDE, Netfilter, and PF: OpenBSD Packet Filter."
+          ],
+          "moodle_right_answer": "The correct answer is: detect installed root kits."
+        },
+        {
+          "number": 6,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "Password crackers are used to _____________",
+          "short_question": "Password crackers are used to …",
+          "options": [
+            "encode the data to prevent unauthorized access to the data.",
+            "intentionally hack into a wireless network to detect security vulnerabilities.",
+            "sniff out any trace of evidence existing in a particular computer system.",
+            "crack or recover the password. Passwords are the most vulnerable security threat. Password cracking tools are often referred to as password recovery tools and can be used to crack or recover the password. Password crackers repeatedly make guesses in order to crack the password and access the system. Examples of password cracking tools include John the Ripper, Ophcrack, L0phtCrack, THC Hydra, RainbowCrack, and Medusa."
+          ],
+          "correct_indices": [
+            3
+          ],
+          "correct_answers": [
+            "crack or recover the password. Passwords are the most vulnerable security threat. Password cracking tools are often referred to as password recovery tools and can be used to crack or recover the password. Password crackers repeatedly make guesses in order to crack the password and access the system. Examples of password cracking tools include John the Ripper, Ophcrack, L0phtCrack, THC Hydra, RainbowCrack, and Medusa."
+          ],
+          "moodle_right_answer": "The correct answer is: crack or recover the password."
+        },
+        {
+          "number": 7,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "Debuggers are used to _____________",
+          "short_question": "Debuggers are used to …",
+          "options": [
+            "sniff out any trace of evidence existing in a particular computer system.",
+            "capture and analyze packets within traditional Ethernet LANs or WLANs.",
+            "to reverse engineer binary files when writing exploits or to analyze malware. Debugger tools are used by black hat hackers to reverse engineer binary files when writing exploits. They are also used by white hat hackers when analyzing malware. Debugging tools include GDB, WinDbg, IDA Pro, and Immunity Debugger.",
+            "crack or recover the password."
+          ],
+          "correct_indices": [
+            2
+          ],
+          "correct_answers": [
+            "to reverse engineer binary files when writing exploits or to analyze malware. Debugger tools are used by black hat hackers to reverse engineer binary files when writing exploits. They are also used by white hat hackers when analyzing malware. Debugging tools include GDB, WinDbg, IDA Pro, and Immunity Debugger."
+          ],
+          "moodle_right_answer": "The correct answer is: to reverse engineer binary files when writing exploits or to analyze malware."
+        },
+        {
+          "number": 8,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "Vulnerability scanners are used to _____________",
+          "short_question": "Vulnerability scanners are used to …",
+          "options": [
+            "scan for known vulnerabilities and scan VMs, BYOD devices, and client databases. These tools scan a network or system to identify open ports. They can also be used to scan for known vulnerabilities and scan VMs, BYOD devices, and client databases. Examples of these tools include Nipper, Securia PSI, Core Impact, Nessus, SAINT, and Open VAS.",
+            "probe and test a firewall’s robustness using specially crafted forged packets.",
+            "probe network devices, servers, and hosts for open TCP or UDP ports.",
+            "discover a computer system’s security vulnerabilities."
+          ],
+          "correct_indices": [
+            0
+          ],
+          "correct_answers": [
+            "scan for known vulnerabilities and scan VMs, BYOD devices, and client databases. These tools scan a network or system to identify open ports. They can also be used to scan for known vulnerabilities and scan VMs, BYOD devices, and client databases. Examples of these tools include Nipper, Securia PSI, Core Impact, Nessus, SAINT, and Open VAS."
+          ],
+          "moodle_right_answer": "The correct answer is: scan for known vulnerabilities and scan VMs, BYOD devices, and client databases."
+        },
+        {
+          "number": 9,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "Forensic tools are used to _____________",
+          "short_question": "Forensic tools are used to …",
+          "options": [
+            "detect installed root kits.",
+            "to reverse engineer binary files when writing exploits.",
+            "identify whether a remote host is vulnerable to a security attack.",
+            "sniff out any trace of evidence existing in a particular computer system. White hat hackers use forensic tools to sniff out any trace of evidence existing in a particular computer system. Example of tools include Sleuth Kit, Helix, Maltego, and Encase."
+          ],
+          "correct_indices": [
+            3
+          ],
+          "correct_answers": [
+            "sniff out any trace of evidence existing in a particular computer system. White hat hackers use forensic tools to sniff out any trace of evidence existing in a particular computer system. Example of tools include Sleuth Kit, Helix, Maltego, and Encase."
+          ],
+          "moodle_right_answer": "The correct answer is: sniff out any trace of evidence existing in a particular computer system."
+        },
+        {
+          "number": 10,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "Wireless hacking tools are used to _____________",
+          "short_question": "Wireless hacking tools are used to …",
+          "options": [
+            "probe and test a firewall’s robustness using specially crafted forged packets.",
+            "intentionally hack into a wireless network to detect security vulnerabilities. Wireless networks are more susceptible to network security threats. Wireless hacking tools are used to intentionally hack into a wireless network to detect security vulnerabilities. Examples of wireless hacking tools include Aircrack-ng, Kismet, InSSIDer, KisMAC, Firesheep, and NetStumbler.",
+            "capture and analyze packets within traditional Ethernet LANs or WLANs.",
+            "crack or recover the password."
+          ],
+          "correct_indices": [
+            1
+          ],
+          "correct_answers": [
+            "intentionally hack into a wireless network to detect security vulnerabilities. Wireless networks are more susceptible to network security threats. Wireless hacking tools are used to intentionally hack into a wireless network to detect security vulnerabilities. Examples of wireless hacking tools include Aircrack-ng, Kismet, InSSIDer, KisMAC, Firesheep, and NetStumbler."
+          ],
+          "moodle_right_answer": "The correct answer is: intentionally hack into a wireless network to detect security vulnerabilities."
+        },
+        {
+          "number": 11,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "Fuzzers are used to _____________",
+          "short_question": "Fuzzers are used to …",
+          "options": [
+            "intentionally hack into a wireless network to detect security vulnerabilities.",
+            "discover a computer system’s security vulnerabilities. Fuzzers are tools used by threat actors when attempting to discover a computer system’s security vulnerabilities. Examples of fuzzers include Skipfish, Wapiti, and W3af.",
+            "identify whether a remote host is vulnerable to a security attack.",
+            "probe network devices, servers, and hosts for open TCP or UDP ports."
+          ],
+          "correct_indices": [
+            1
+          ],
+          "correct_answers": [
+            "discover a computer system’s security vulnerabilities. Fuzzers are tools used by threat actors when attempting to discover a computer system’s security vulnerabilities. Examples of fuzzers include Skipfish, Wapiti, and W3af."
+          ],
+          "moodle_right_answer": "The correct answer is: discover a computer system’s security vulnerabilities."
+        },
+        {
+          "number": 12,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "Vulnerability exploitation tools are used to _____________",
+          "short_question": "Vulnerability exploitation tools are used to …",
+          "options": [
+            "sniff out any trace of evidence existing in a particular computer system.",
+            "intentionally hack into a wireless network to detect security vulnerabilities.",
+            "identify whether a remote host is vulnerable to a security attack. These tools identify whether a remote host is vulnerable to a security attack. Examples of vulnerability exploitation tools include Metasploit, Core Impact, Sqlmap, Social Engineer Tool Kit, and Netsparker.",
+            "discover a computer system’s security vulnerabilities."
+          ],
+          "correct_indices": [
+            2
+          ],
+          "correct_answers": [
+            "identify whether a remote host is vulnerable to a security attack. These tools identify whether a remote host is vulnerable to a security attack. Examples of vulnerability exploitation tools include Metasploit, Core Impact, Sqlmap, Social Engineer Tool Kit, and Netsparker."
+          ],
+          "moodle_right_answer": "The correct answer is: identify whether a remote host is vulnerable to a security attack."
+        }
+      ]
+    },
+    {
+      "title": "Chapter 2 — Review",
+      "source_file": "Chapter 2 Review_ Attempt review _ HCMUS Moodle.html",
+      "source_sha256": "22bad1f7197f7e4a3103f44efaf57c16244d8e2f6b297eee99a68c3d6f19b8bd",
+      "question_count": 12,
+      "questions": [
+        {
+          "number": 1,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "What are two characteristics of the RADIUS protocol? (Choose two.)",
+          "short_question": "Which two characteristics describe RADIUS? (Choose two.)",
+          "options": [
+            "encryption of the entire body of the packet",
+            "the use of TCP port 49",
+            "the separation of the authentication and authorization processes",
+            "the use of UDP ports for authentication and accounting",
+            "encryption of the password only"
+          ],
+          "correct_indices": [
+            3,
+            4
+          ],
+          "correct_answers": [
+            "the use of UDP ports for authentication and accounting",
+            "encryption of the password only"
+          ],
+          "moodle_right_answer": "The correct answers are: encryption of the password only, the use of UDP ports for authentication and accounting"
+        },
+        {
+          "number": 2,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "Because of implemented security controls, a user can only access a server with FTP. Which AAA component accomplishes this?",
+          "short_question": "Restricting a user to FTP is handled by which AAA component?",
+          "options": [
+            "authorization",
+            "authentication",
+            "accounting",
+            "accessibility"
+          ],
+          "correct_indices": [
+            0
+          ],
+          "correct_answers": [
+            "authorization"
+          ],
+          "moodle_right_answer": "The correct answer is: authorization"
+        },
+        {
+          "number": 3,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "What is the one major difference between local AAA authentication and using the login local command when configuring device access authentication?",
+          "short_question": "What major difference separates local AAA authentication from login local?",
+          "options": [
+            "The login local command uses local usernames and passwords stored on the router, but local AAA authentication does not.",
+            "The login local command requires the administrator to manually configure the usernames and passwords, but local AAA authentication does not.",
+            "Local AAA authentication allows more than one user account to be configured, but login local does not.",
+            "Local AAA authentication provides a way to configure backup methods of authentication, but login local does not."
+          ],
+          "correct_indices": [
+            3
+          ],
+          "correct_answers": [
+            "Local AAA authentication provides a way to configure backup methods of authentication, but login local does not."
+          ],
+          "moodle_right_answer": "The correct answer is: Local AAA authentication provides a way to configure backup methods of authentication, but login local does not."
+        },
+        {
+          "number": 4,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "An administrator needs to create a user account with custom access to most privileged EXEC commands. Which privilege command is used to create this custom account?",
+          "short_question": "Which privilege command creates a custom account with most privileged EXEC commands?",
+          "options": [
+            "privilege exec level 15",
+            "privilege exec level 0",
+            "privilege exec level 1",
+            "privilege exec level 2"
+          ],
+          "correct_indices": [
+            3
+          ],
+          "correct_answers": [
+            "privilege exec level 2"
+          ],
+          "moodle_right_answer": "The correct answer is: privilege exec level 2"
+        },
+        {
+          "number": 5,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "A network engineer is implementing security on all company routers. Which two commands must be issued to force authentication via the password 1A2b3C for all OSPF-enabled interfaces in the backbone area of the company network? (Choose two.)",
+          "short_question": "Which two commands enforce OSPF MD5 authentication with password 1A2b3C on all area 0 interfaces? (Choose two.)",
+          "options": [
+            "ip ospf message-digest-key 1 md5 1A2b3C",
+            "enable password 1A2b3C",
+            "area 0 authentication message-digest",
+            "area 1 authentication message-digest",
+            "username OSPF password 1A2b3C"
+          ],
+          "correct_indices": [
+            0,
+            2
+          ],
+          "correct_answers": [
+            "ip ospf message-digest-key 1 md5 1A2b3C",
+            "area 0 authentication message-digest"
+          ],
+          "moodle_right_answer": "The correct answers are: area 0 authentication message-digest, ip ospf message-digest-key 1 md5 1A2b3C"
+        },
+        {
+          "number": 6,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "A network administrator is analyzing the features supported by the multiple versions of SNMP. What are two features that are supported by SNMPv3 but not by SNMPv1 or SNMPv2c? (Choose two.)",
+          "short_question": "Which two features are unique to SNMPv3 versus SNMPv1/v2c? (Choose two.)",
+          "options": [
+            "SNMP trap mechanism",
+            "bulk retrieval of MIB information",
+            "message encryption",
+            "message source validation",
+            "community-based security"
+          ],
+          "correct_indices": [
+            2,
+            3
+          ],
+          "correct_answers": [
+            "message encryption",
+            "message source validation"
+          ],
+          "moodle_right_answer": "The correct answers are: message encryption, message source validation"
+        },
+        {
+          "number": 7,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "Which three items are prompted for a user response during interactive AutoSecure setup? (Choose three.)",
+          "short_question": "Which three items does interactive AutoSecure prompt the user for? (Choose three.)",
+          "options": [
+            "IP addresses of interfaces",
+            "content of a security banner",
+            "interfaces to enable",
+            "enable secret password",
+            "enable password",
+            "services to disable"
+          ],
+          "correct_indices": [
+            1,
+            3,
+            4
+          ],
+          "correct_answers": [
+            "content of a security banner",
+            "enable secret password",
+            "enable password"
+          ],
+          "moodle_right_answer": "The correct answers are: content of a security banner, enable secret password, enable password"
+        },
+        {
+          "number": 8,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "What is the biggest issue with local implementation of AAA?",
+          "short_question": "What is the biggest problem with local AAA?",
+          "options": [
+            "Local implementation supports only RADIUS servers.",
+            "Local implementation does not scale well.",
+            "Local implementation supports only TACACS+ servers.",
+            "Local implementation cannot provide secure authentication."
+          ],
+          "correct_indices": [
+            1
+          ],
+          "correct_answers": [
+            "Local implementation does not scale well."
+          ],
+          "moodle_right_answer": "The correct answer is: Local implementation does not scale well."
+        },
+        {
+          "number": 9,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "A student is learning about role-based views and role-based view configurations. The student enters the Router(config)# parser view TECH-view command. What is the purpose of this command?",
+          "short_question": "What does parser view TECH-view do?",
+          "options": [
+            "to check the current setup of the CLI view named TECH-view",
+            "to enter the superview named TECH-view",
+            "to create a CLI view named TECH-view",
+            "to enter the CLI view named TECH-view"
+          ],
+          "correct_indices": [
+            2
+          ],
+          "correct_answers": [
+            "to create a CLI view named TECH-view"
+          ],
+          "moodle_right_answer": "The correct answer is: to create a CLI view named TECH-view"
+        },
+        {
+          "number": 10,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "Which privilege level is predefined for the privileged EXEC mode?",
+          "short_question": "Which privilege level is predefined for privileged EXEC mode?",
+          "options": [
+            "level 0",
+            "level 1",
+            "level 16",
+            "level 15"
+          ],
+          "correct_indices": [
+            3
+          ],
+          "correct_answers": [
+            "level 15"
+          ],
+          "moodle_right_answer": "The correct answer is: level 15"
+        },
+        {
+          "number": 11,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "Which task is necessary to encrypt the transfer of data between the ACS server and the AAA-enabled router?",
+          "short_question": "What is required to encrypt transfers between an ACS server and an AAA-enabled router?",
+          "options": [
+            "Use identical reserved ports on the server and the router.",
+            "Create a VPN tunnel between the server and the router.",
+            "Specify the single-connection keyword.",
+            "Configure the key exactly the same way on the server and the router."
+          ],
+          "correct_indices": [
+            3
+          ],
+          "correct_answers": [
+            "Configure the key exactly the same way on the server and the router."
+          ],
+          "moodle_right_answer": "The correct answer is: Configure the key exactly the same way on the server and the router."
+        },
+        {
+          "number": 12,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "A network administrator is configuring an AAA server to manage TACACS+ authentication. What are two attributes of TACACS+ authentication? (Choose two.)",
+          "short_question": "Which two attributes describe TACACS+ authentication? (Choose two.)",
+          "options": [
+            "TCP port 40",
+            "single process for authentication and authorization",
+            "UDP port 1645",
+            "encryption for all communication",
+            "separate processes for authentication and authorization"
+          ],
+          "correct_indices": [
+            3,
+            4
+          ],
+          "correct_answers": [
+            "encryption for all communication",
+            "separate processes for authentication and authorization"
+          ],
+          "moodle_right_answer": "The correct answers are: encryption for all communication, separate processes for authentication and authorization"
+        }
+      ]
+    },
+    {
+      "title": "Chapter 3 — ACL Practice 1",
+      "source_file": "Chapter 3 - ACL_1_ Attempt review _ HCMUS Moodle.html",
+      "source_sha256": "cab90ae08fda24c73653a311308f88e6faa6541ba7aa9343684d9f5d962b37eb",
+      "question_count": 3,
+      "questions": [
+        {
+          "number": 1,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "Select the source IP addresses that match the following access list. (multiple choices) permit 10.0.0.0 0.0.255.0",
+          "short_question": "Which source IPs match permit 10.0.0.0 0.0.255.0? (Choose all that apply.)",
+          "options": [
+            "10.0.1.0",
+            "10.1.0.0",
+            "10.0.2.0",
+            "10.0.0.1",
+            "10.0.0.2",
+            "10.2.0.0"
+          ],
+          "correct_indices": [
+            0,
+            2
+          ],
+          "correct_answers": [
+            "10.0.1.0",
+            "10.0.2.0"
+          ],
+          "moodle_right_answer": "The correct answers are: 10.0.1.0, 10.0.2.0"
+        },
+        {
+          "number": 2,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Partially correct",
+          "original_question": "Select the source IP addresses that match the following access list. (multiple choices) permit 192.168.10.128 0.0.0.252",
+          "short_question": "Which source IPs match permit 192.168.10.128 0.0.0.252? (Choose all that apply.)",
+          "options": [
+            "192.168.10.130",
+            "192.168.10.136",
+            "192.168.10.250",
+            "192.168.10.16",
+            "192.168.10.240",
+            "192.168.10.4"
+          ],
+          "correct_indices": [
+            1,
+            4
+          ],
+          "correct_answers": [
+            "192.168.10.136",
+            "192.168.10.240"
+          ],
+          "moodle_right_answer": "The correct answers are: 192.168.10.136, 192.168.10.240"
+        },
+        {
+          "number": 3,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "Select the source IP addresses that match the following access list. (multiple choices) permit 172.16.0.0 0.0.0.30",
+          "short_question": "Which source IPs match permit 172.16.0.0 0.0.0.30? (Choose all that apply.)",
+          "options": [
+            "172.16.1.0",
+            "172.16.0.64",
+            "172.17.0.30",
+            "172.17.0.128",
+            "172.16.0.24",
+            "172.16.0.8"
+          ],
+          "correct_indices": [
+            4,
+            5
+          ],
+          "correct_answers": [
+            "172.16.0.24",
+            "172.16.0.8"
+          ],
+          "moodle_right_answer": "The correct answers are: 172.16.0.8, 172.16.0.24"
+        }
+      ]
+    },
+    {
+      "title": "Chapter 3 — ACL Practice 2",
+      "source_file": "Chapter 3 - ACL_2_ Attempt review _ HCMUS Moodle.html",
+      "source_sha256": "7b1d39731862ca4b9df9ae5dc82923f873a7d498b9c2338cd3de49930546d9e7",
+      "question_count": 3,
+      "questions": [
+        {
+          "number": 1,
+          "type": "shortanswer",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "Assuming the network 172.16.20.0/24, what is the standard ACL that permits all odd IP hosts? (1 ACE) Ex: permit 172.16.20.0 0.0.0.255",
+          "short_question": "For 172.16.20.0/24, write one standard ACL ACE permitting all odd hosts.",
+          "options": [],
+          "correct_indices": [],
+          "correct_answers": [
+            "permit 172.16.20.1 0.0.0.254"
+          ],
+          "moodle_right_answer": "The correct answer is: permit 172.16.20.1 0.0.0.254"
+        },
+        {
+          "number": 2,
+          "type": "shortanswer",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "Assuming the network 172.16.20.0/24, what is the standard ACL that permits hosts with IP addresses from 172.16.20.1 to 172.16.20.11 ? (2 ACEs) Ex: permit 172.16.20.0 0.0.0.255<>permit 172.16.20.11 0.0.0.0 (Note: addresses must be in ascending order, with no spacing at the end)",
+          "short_question": "For 172.16.20.0/24, write two standard ACL ACEs permitting 172.16.20.1 through 172.16.20.11 in ascending order.",
+          "options": [],
+          "correct_indices": [],
+          "correct_answers": [
+            "permit 172.16.20.0 0.0.0.7<>permit 172.16.20.8 0.0.0.3"
+          ],
+          "moodle_right_answer": "The correct answer is: permit 172.16.20.0 0.0.0.7<>permit 172.16.20.8 0.0.0.3"
+        },
+        {
+          "number": 3,
+          "type": "shortanswer",
+          "state_in_saved_attempt": "Incorrect",
+          "original_question": "Assuming the network 172.16.20.0/24, what is the standard ACL that denies hosts with IP addresses from 172.16.20.130 to 172.16.20.190 ? (3 ACEs) Ex: deny 172.16.20.0 0.0.0.255<>permit 172.16.20.11 0.0.0.0<>permit 172.16.20.190 0.0.0.0 (Note: addresses must be in ascending order, with no spacing at the end)",
+          "short_question": "For 172.16.20.0/24, write three standard ACL ACEs denying 172.16.20.130 through 172.16.20.190 in ascending order.",
+          "options": [],
+          "correct_indices": [],
+          "correct_answers": [
+            "permit 172.16.20.128 0.0.0.1<>permit 172.16.20.191 0.0.0.0<>deny 172.16.20.128 0.0.0.63"
+          ],
+          "moodle_right_answer": "The correct answer is: permit 172.16.20.128 0.0.0.1<>permit 172.16.20.191 0.0.0.0<>deny 172.16.20.128 0.0.0.63"
+        }
+      ]
+    },
+    {
+      "title": "Chapter 3 — Review",
+      "source_file": "Chapter 3 Review_ Attempt review _ HCMUS Moodle.html",
+      "source_sha256": "5add254c9ab47185efadaf04f39adbb36a34cc1cceacf4dfc3dce4dd7bd9ed06",
+      "question_count": 17,
+      "questions": [
+        {
+          "number": 1,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "When implementing components into an enterprise network, what is the purpose of a firewall?",
+          "short_question": "What is a firewall’s purpose in an enterprise network?",
+          "options": [
+            "A firewall is a system that inspects network traffic and makes forwarding decisions based solely on Layer 2 Ethernet MAC addresses.",
+            "A firewall is a system that stores vast quantities of sensitive and business-critical information.",
+            "A firewall is a system that enforces an access control policy between internal corporate networks and external networks.",
+            "A firewall is a system that is designed to secure, monitor, and manage mobile devices, including corporate-owned devices and employee-owned devices."
+          ],
+          "correct_indices": [
+            2
+          ],
+          "correct_answers": [
+            "A firewall is a system that enforces an access control policy between internal corporate networks and external networks."
+          ],
+          "moodle_right_answer": "The correct answer is: A firewall is a system that enforces an access control policy between internal corporate networks and external networks."
+        },
+        {
+          "number": 2,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "What two statements describe characteristics of IPv6 access control lists? (Choose two.)",
+          "short_question": "Which two characteristics describe IPv6 ACLs? (Choose two.)",
+          "options": [
+            "They can be named or numbered.",
+            "They permit ICMPv6 router advertisements by default.",
+            "They include two implicit permit statements by default.",
+            "They use prefix lengths to indicate how much of an address to match.",
+            "They are applied to an interface with the ip access-group command."
+          ],
+          "correct_indices": [
+            2,
+            3
+          ],
+          "correct_answers": [
+            "They include two implicit permit statements by default.",
+            "They use prefix lengths to indicate how much of an address to match."
+          ],
+          "moodle_right_answer": "The correct answers are: They include two implicit permit statements by default. , They use prefix lengths to indicate how much of an address to match."
+        },
+        {
+          "number": 3,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "What is the result in the self zone if a router is the source or destination of traffic?",
+          "short_question": "For router-originated or router-destined traffic, what happens in the self zone?",
+          "options": [
+            "Only traffic that is destined for the router is permitted.",
+            "No traffic is permitted.",
+            "All traffic is permitted.",
+            "Only traffic that originates in the router is permitted."
+          ],
+          "correct_indices": [
+            2
+          ],
+          "correct_answers": [
+            "All traffic is permitted."
+          ],
+          "moodle_right_answer": "The correct answer is: All traffic is permitted."
+        },
+        {
+          "number": 4,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "Which two pieces of information are required when creating a standard access control list? (Choose two.)",
+          "short_question": "Which two items are required to create a standard ACL? (Choose two.)",
+          "options": [
+            "access list number between 100 and 199",
+            "subnet mask and wildcard mask",
+            "access list number between 1 and 99",
+            "destination address and wildcard mask",
+            "source address and wildcard mask"
+          ],
+          "correct_indices": [
+            2,
+            4
+          ],
+          "correct_answers": [
+            "access list number between 1 and 99",
+            "source address and wildcard mask"
+          ],
+          "moodle_right_answer": "The correct answers are: access list number between 1 and 99 , source address and wildcard mask"
+        },
+        {
+          "number": 5,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "What two steps provide the quickest way to completely remove an ACL from a router? (Choose two.)",
+          "short_question": "Which two quickest steps completely remove an ACL? (Choose two.)",
+          "options": [
+            "Use the no access-list command to remove the entire ACL.",
+            "Modify the number of the ACL so that it doesn’t match the ACL associated with the interface.",
+            "Remove the inbound/outbound reference to the ACL from the interface.",
+            "Use the no keyword and the sequence number of every ACE within the named ACL to be removed.",
+            "Copy the ACL into a text editor, add no before each ACE, then copy the ACL back into the router."
+          ],
+          "correct_indices": [
+            0,
+            2
+          ],
+          "correct_answers": [
+            "Use the no access-list command to remove the entire ACL.",
+            "Remove the inbound/outbound reference to the ACL from the interface."
+          ],
+          "moodle_right_answer": "The correct answers are: Remove the inbound/outbound reference to the ACL from the interface. , Use the no access-list command to remove the entire ACL."
+        },
+        {
+          "number": 6,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "Which type of firewall makes use of a proxy server to connect to remote servers on behalf of clients?",
+          "short_question": "Which firewall uses a proxy server to connect to remote servers for clients?",
+          "options": [
+            "stateful firewall",
+            "application gateway firewall",
+            "packet filtering firewall",
+            "stateless firewall"
+          ],
+          "correct_indices": [
+            1
+          ],
+          "correct_answers": [
+            "application gateway firewall"
+          ],
+          "moodle_right_answer": "The correct answer is: application gateway firewall"
+        },
+        {
+          "number": 7,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "What are two possible limitations of using a firewall in a network? (Choose two.)",
+          "short_question": "Which two limitations can a firewall introduce? (Choose two.)",
+          "options": [
+            "It provides accessibility of applications and sensitive resources to external untrusted users.",
+            "It increases security management complexity by requiring off-loading network access control to the device.",
+            "Network performance can slow down.",
+            "A misconfigured firewall can create a single point of failure.",
+            "It cannot sanitize protocol flows."
+          ],
+          "correct_indices": [
+            2,
+            3
+          ],
+          "correct_answers": [
+            "Network performance can slow down.",
+            "A misconfigured firewall can create a single point of failure."
+          ],
+          "moodle_right_answer": "The correct answers are: A misconfigured firewall can create a single point of failure. , Network performance can slow down."
+        },
+        {
+          "number": 8,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "What single access list statement matches all of the following networks? 192.168.16.0 192.168.17.0 192.168.18.0 192.168.19.0",
+          "short_question": "Which single ACL statement matches 192.168.16.0, 192.168.17.0, 192.168.18.0, and 192.168.19.0?",
+          "options": [
+            "access-list 10 permit 192.168.16.0 0.0.3.255",
+            "access-list 10 permit 192.168.16.0 0.0.0.255",
+            "access-list 10 permit 192.168.16.0 0.0.15.255",
+            "access-list 10 permit 192.168.0.0 0.0.15.255"
+          ],
+          "correct_indices": [
+            0
+          ],
+          "correct_answers": [
+            "access-list 10 permit 192.168.16.0 0.0.3.255"
+          ],
+          "moodle_right_answer": "The correct answer is: access-list 10 permit 192.168.16.0 0.0.3.255"
+        },
+        {
+          "number": 9,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "What are two characteristics of ACLs? (Choose two.)",
+          "short_question": "Which two characteristics describe ACLs? (Choose two.)",
+          "options": [
+            "Extended ACLs can filter on source and destination IP addresses.",
+            "Extended ACLs can filter on destination TCP and UDP ports.",
+            "Standard ACLs can filter on source and destination IP addresses.",
+            "Standard ACLs can filter on source and destination TCP and UDP ports.",
+            "Standard ACLs can filter on source TCP and UDP ports."
+          ],
+          "correct_indices": [
+            0,
+            1
+          ],
+          "correct_answers": [
+            "Extended ACLs can filter on source and destination IP addresses.",
+            "Extended ACLs can filter on destination TCP and UDP ports."
+          ],
+          "moodle_right_answer": "The correct answers are: Extended ACLs can filter on destination TCP and UDP ports. , Extended ACLs can filter on source and destination IP addresses."
+        },
+        {
+          "number": 10,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "When a Cisco IOS zone-based policy firewall is being configured, which three actions can be applied to a traffic class? (Choose three.)",
+          "short_question": "Which three actions can a Cisco IOS zone-based policy firewall apply to a traffic class? (Choose three.)",
+          "options": [
+            "drop",
+            "pass",
+            "reroute",
+            "queue",
+            "shape",
+            "inspect"
+          ],
+          "correct_indices": [
+            0,
+            1,
+            5
+          ],
+          "correct_answers": [
+            "drop",
+            "pass",
+            "inspect"
+          ],
+          "moodle_right_answer": "The correct answers are: pass , inspect , drop"
+        },
+        {
+          "number": 11,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "A security specialist designs an ACL to deny access to a web server from all sales staff. The sales staff are assigned addressing from the IPv6 subnet 2001:db8:48:2c::/64. The web server is assigned the address 2001:db8:48:1c::50/64. Configuring the WebFilter ACL on the LAN interface for the sales staff will require which three commands? (Choose three.)",
+          "short_question": "Which three commands configure IPv6 ACL WebFilter to block sales subnet 2001:db8:48:2c::/64 from web server 2001:db8:48:1c::50/64? (Choose three.)",
+          "options": [
+            "ip access-group WebFilter in",
+            "deny tcp any host 2001:db8:48:1c::50 eq 80",
+            "deny ipv6 any any",
+            "permit tcp any host 2001:db8:48:1c::50 eq 80",
+            "ipv6 traffic-filter WebFilter in",
+            "deny tcp host 2001:db8:48:1c::50 any eq 80",
+            "permit ipv6 any any"
+          ],
+          "correct_indices": [
+            1,
+            4,
+            6
+          ],
+          "correct_answers": [
+            "deny tcp any host 2001:db8:48:1c::50 eq 80",
+            "ipv6 traffic-filter WebFilter in",
+            "permit ipv6 any any"
+          ],
+          "moodle_right_answer": "The correct answers are: deny tcp any host 2001:db8:48:1c::50 eq 80 , permit ipv6 any any , ipv6 traffic-filter WebFilter in"
+        },
+        {
+          "number": 12,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "In the creation of an IPv6 ACL, what is the purpose of the implicit final command entries, permit icmp any any nd-na and permit icmp any any nd-ns ?",
+          "short_question": "Why do IPv6 ACLs end implicitly with permit icmp any any nd-na and permit icmp any any nd-ns?",
+          "options": [
+            "to allow forwarding of IPv6 multicast packets",
+            "to allow automatic address configuration",
+            "to allow IPv6 to MAC address resolution",
+            "to allow forwarding of ICMPv6 packets"
+          ],
+          "correct_indices": [
+            2
+          ],
+          "correct_answers": [
+            "to allow IPv6 to MAC address resolution"
+          ],
+          "moodle_right_answer": "The correct answer is: to allow IPv6 to MAC address resolution"
+        },
+        {
+          "number": 13,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "Which three statements describe ACL processing of packets? (Choose three.)",
+          "short_question": "Which three statements describe ACL packet processing? (Choose three.)",
+          "options": [
+            "An implicit deny any rejects any packet that does not match any ACE.",
+            "A packet can either be rejected or forwarded as directed by the ACE that is matched.",
+            "A packet that has been denied by one ACE can be permitted by a subsequent ACE.",
+            "Each packet is compared to the conditions of every ACE in the ACL before a forwarding decision is made.",
+            "Each statement is checked only until a match is detected or until the end of the ACE list.",
+            "A packet that does not match the conditions of any ACE will be forwarded by default."
+          ],
+          "correct_indices": [
+            0,
+            1,
+            4
+          ],
+          "correct_answers": [
+            "An implicit deny any rejects any packet that does not match any ACE.",
+            "A packet can either be rejected or forwarded as directed by the ACE that is matched.",
+            "Each statement is checked only until a match is detected or until the end of the ACE list."
+          ],
+          "moodle_right_answer": "The correct answers are: An implicit deny any rejects any packet that does not match any ACE. , A packet can either be rejected or forwarded as directed by the ACE that is matched. , Each statement is checked only until a match is detected or until the end of the ACE list."
+        },
+        {
+          "number": 14,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "Which statement describes a typical security policy for a DMZ firewall configuration?",
+          "short_question": "Which statement describes a typical DMZ firewall policy?",
+          "options": [
+            "Return traffic from the outside that is associated with traffic originating from the inside is permitted to traverse from the outside interface to the DMZ interface.",
+            "Traffic that originates from the inside interface is generally blocked entirely or very selectively permitted to the outside interface.",
+            "Traffic that originates from the outside interface is permitted to traverse the firewall to the inside interface with few or no restrictions.",
+            "Traffic that originates from the DMZ interface is selectively permitted to the outside interface.",
+            "Return traffic from the inside that is associated with traffic originating from the outside is permitted to traverse from the inside interface to the outside interface."
+          ],
+          "correct_indices": [
+            3
+          ],
+          "correct_answers": [
+            "Traffic that originates from the DMZ interface is selectively permitted to the outside interface."
+          ],
+          "moodle_right_answer": "The correct answer is: Traffic that originates from the DMZ interface is selectively permitted to the outside interface."
+        },
+        {
+          "number": 15,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "If the provided ACEs are in the same ACL, which ACE should be listed first in the ACL according to best practice?",
+          "short_question": "Which ACE should appear first, following ACL best practice?",
+          "options": [
+            "permit udp 172.16.0.0 0.0.255.255 host 172.16.1.5 eq snmptrap",
+            "deny udp any host 172.16.1.5 eq snmptrap",
+            "deny tcp any any eq telnet",
+            "permit tcp 172.16.0.0 0.0.3.255 any established",
+            "permit udp any any range 10000 20000",
+            "permit ip any any"
+          ],
+          "correct_indices": [
+            0
+          ],
+          "correct_answers": [
+            "permit udp 172.16.0.0 0.0.255.255 host 172.16.1.5 eq snmptrap"
+          ],
+          "moodle_right_answer": "The correct answer is: permit udp 172.16.0.0 0.0.255.255 host 172.16.1.5 eq snmptrap"
+        },
+        {
+          "number": 16,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "What is one benefit of using a stateful firewall instead of a proxy server?",
+          "short_question": "What benefit does a stateful firewall have over a proxy server?",
+          "options": [
+            "ability to perform user authentication",
+            "prevention of Layer 7 attacks",
+            "better performance",
+            "ability to perform packet filtering"
+          ],
+          "correct_indices": [
+            2
+          ],
+          "correct_answers": [
+            "better performance"
+          ],
+          "moodle_right_answer": "The correct answer is: better performance"
+        },
+        {
+          "number": 17,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "A network administrator configures an ACL with the command R1(config)# access-list 1 permit 172.16.0.0 0.0.15.255 . Which two IP addresses will match this ACL statement? (Choose two.)",
+          "short_question": "Which two IPs match access-list 1 permit 172.16.0.0 0.0.15.255? (Choose two.)",
+          "options": [
+            "172.16.0.255",
+            "172.16.16.12",
+            "172.16.65.21",
+            "172.16.31.24",
+            "172.16.15.36"
+          ],
+          "correct_indices": [
+            0,
+            4
+          ],
+          "correct_answers": [
+            "172.16.0.255",
+            "172.16.15.36"
+          ],
+          "moodle_right_answer": "The correct answers are: 172.16.0.255 , 172.16.15.36"
+        }
+      ]
+    },
+    {
+      "title": "Chapter 4 — Review",
+      "source_file": "Chapter 4 Review_ Attempt review _ HCMUS Moodle.html",
+      "source_sha256": "f1b22dc97bd75678c470ccada27d2cc553f0d44d81e53049b162d2c0afcaeca4",
+      "question_count": 9,
+      "questions": [
+        {
+          "number": 1,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "Which IPS signature trigger category uses a decoy server to divert attacks away from production devices?",
+          "short_question": "Which IPS signature trigger uses a decoy server to divert attacks?",
+          "options": [
+            "policy-based detection",
+            "honey pot-based detection",
+            "pattern-based detection",
+            "anomaly-based detection"
+          ],
+          "correct_indices": [
+            1
+          ],
+          "correct_answers": [
+            "honey pot-based detection"
+          ],
+          "moodle_right_answer": "The correct answer is: honey pot-based detection"
+        },
+        {
+          "number": 2,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "What are two characteristics of an IPS operating in promiscuous mode? (Choose two.)",
+          "short_question": "Which two characteristics describe an IPS in promiscuous mode? (Choose two.)",
+          "options": [
+            "It does not impact the flow of packets in forwarded traffic.",
+            "It sits directly in the path of the traffic flow.",
+            "It requires the assistance of another network device to respond to an attack.",
+            "It can stop malicious traffic from reaching the intended target for all types of attacks.",
+            "It sends alerts and drops any malicious packets."
+          ],
+          "correct_indices": [
+            0,
+            2
+          ],
+          "correct_answers": [
+            "It does not impact the flow of packets in forwarded traffic.",
+            "It requires the assistance of another network device to respond to an attack."
+          ],
+          "moodle_right_answer": "The correct answers are: It requires the assistance of another network device to respond to an attack., It does not impact the flow of packets in forwarded traffic."
+        },
+        {
+          "number": 3,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "A network administrator is trying to download a valid file from an internal server. However, the process triggers an alert on a NMS tool. What condition describes this alert?",
+          "short_question": "A valid internal download triggers an NMS alert. What condition is this?",
+          "options": [
+            "false negative",
+            "false positive",
+            "true positive",
+            "true negative"
+          ],
+          "correct_indices": [
+            1
+          ],
+          "correct_answers": [
+            "false positive"
+          ],
+          "moodle_right_answer": "The correct answer is: false positive"
+        },
+        {
+          "number": 4,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "Which statement describes the function of the SPAN tool used in a Cisco switch?",
+          "short_question": "What does SPAN do on a Cisco switch?",
+          "options": [
+            "It provides interconnection between VLANs over multiple switches.",
+            "It is a secure channel for a switch to send logging to a syslog server.",
+            "It supports the SNMP trap operation on a switch.",
+            "It copies the traffic from one switch port and sends it to another switch port that is connected to a monitoring device."
+          ],
+          "correct_indices": [
+            3
+          ],
+          "correct_answers": [
+            "It copies the traffic from one switch port and sends it to another switch port that is connected to a monitoring device."
+          ],
+          "moodle_right_answer": "The correct answer is: It copies the traffic from one switch port and sends it to another switch port that is connected to a monitoring device."
+        },
+        {
+          "number": 5,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "What is an advantage of using an IPS?",
+          "short_question": "What is one advantage of an IPS?",
+          "options": [
+            "It is installed outside of the data traffic flow.",
+            "It has no impact on network latency.",
+            "It does not impact network traffic if there is a sensor overload.",
+            "It can stop trigger packets."
+          ],
+          "correct_indices": [
+            3
+          ],
+          "correct_answers": [
+            "It can stop trigger packets."
+          ],
+          "moodle_right_answer": "The correct answer is: It can stop trigger packets."
+        },
+        {
+          "number": 6,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "What is a characteristic of an IDS?",
+          "short_question": "Which characteristic describes an IDS?",
+          "options": [
+            "It often requires assistance from other network devices to respond to an attack.",
+            "It can affect network performance by introducing latency and jitter.",
+            "It is installed inline with the network traffic flow.",
+            "It can be configured to drop trigger packets that are associated with a connection."
+          ],
+          "correct_indices": [
+            0
+          ],
+          "correct_answers": [
+            "It often requires assistance from other network devices to respond to an attack."
+          ],
+          "moodle_right_answer": "The correct answer is: It often requires assistance from other network devices to respond to an attack."
+        },
+        {
+          "number": 7,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "What information must an IPS track in order to detect attacks matching a composite signature?",
+          "short_question": "What must an IPS track to detect a composite signature?",
+          "options": [
+            "the total number of packets in the attack",
+            "the network bandwidth consumed by all packets",
+            "the state of packets related to the attack",
+            "the attacking period used by the attacker"
+          ],
+          "correct_indices": [
+            2
+          ],
+          "correct_answers": [
+            "the state of packets related to the attack"
+          ],
+          "moodle_right_answer": "The correct answer is: the state of packets related to the attack"
+        },
+        {
+          "number": 8,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "What situation will generate a true negative IPS alarm type?",
+          "short_question": "Which situation produces a true-negative IPS alarm?",
+          "options": [
+            "a known attack that is not detected",
+            "normal traffic that generates a false alarm",
+            "normal traffic that is correctly being ignored and forwarded",
+            "a verified security incident that is detected"
+          ],
+          "correct_indices": [
+            2
+          ],
+          "correct_answers": [
+            "normal traffic that is correctly being ignored and forwarded"
+          ],
+          "moodle_right_answer": "The correct answer is: normal traffic that is correctly being ignored and forwarded"
+        },
+        {
+          "number": 9,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "What are two characteristics of both IPS and IDS sensors? (Choose two.)",
+          "short_question": "Which two characteristics are shared by IPS and IDS sensors? (Choose two.)",
+          "options": [
+            "neither introduce latency or jitter",
+            "both can detect atomic patterns",
+            "both can stop trigger packets",
+            "both use signatures to detect patterns",
+            "both are deployed inline in the data stream"
+          ],
+          "correct_indices": [
+            1,
+            3
+          ],
+          "correct_answers": [
+            "both can detect atomic patterns",
+            "both use signatures to detect patterns"
+          ],
+          "moodle_right_answer": "The correct answers are: both use signatures to detect patterns, both can detect atomic patterns"
+        }
+      ]
+    },
+    {
+      "title": "Chapter 5 — Review",
+      "source_file": "Chapter 5 Review_ Attempt review _ HCMUS Moodle.html",
+      "source_sha256": "8c70fad24f40b72af61f34bee678c14f7e6ab36e13aaa8c90817e2dc64add937",
+      "question_count": 8,
+      "questions": [
+        {
+          "number": 1,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "How can DHCP spoofing attacks be mitigated?",
+          "short_question": "How can DHCP spoofing attacks be mitigated?",
+          "options": [
+            "by disabling DTP negotiations on nontrunking ports",
+            "by the application of the ip verify source command to untrusted ports​",
+            "by implementing DHCP snooping on trusted ports",
+            "by implementing port security"
+          ],
+          "correct_indices": [
+            2
+          ],
+          "correct_answers": [
+            "by implementing DHCP snooping on trusted ports"
+          ],
+          "moodle_right_answer": "The correct answer is: by implementing DHCP snooping on trusted ports"
+        },
+        {
+          "number": 2,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "Two devices that are connected to the same switch need to be totally isolated from one another. Which Cisco switch security feature will provide this isolation?",
+          "short_question": "Which Cisco switch feature completely isolates two devices on the same switch?",
+          "options": [
+            "DTP",
+            "PVLAN Edge",
+            "BPDU guard",
+            "SPAN"
+          ],
+          "correct_indices": [
+            1
+          ],
+          "correct_answers": [
+            "PVLAN Edge"
+          ],
+          "moodle_right_answer": "The correct answer is: PVLAN Edge"
+        },
+        {
+          "number": 3,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "What Layer 2 attack is mitigated by disabling Dynamic Trunking Protocol?",
+          "short_question": "Disabling DTP mitigates which Layer 2 attack?",
+          "options": [
+            "VLAN hopping",
+            "DHCP spoofing",
+            "ARP poisoning",
+            "ARP spoofing"
+          ],
+          "correct_indices": [
+            0
+          ],
+          "correct_answers": [
+            "VLAN hopping"
+          ],
+          "moodle_right_answer": "The correct answer is: VLAN hopping"
+        },
+        {
+          "number": 4,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "What is the behavior of a switch as a result of a successful CAM table attack?",
+          "short_question": "After a successful CAM table attack, how does the switch behave?",
+          "options": [
+            "The switch interfaces will transition to the error-disabled state.",
+            "The switch will forward all received frames to all other ports.",
+            "The switch will drop all received frames.",
+            "The switch will shut down."
+          ],
+          "correct_indices": [
+            1
+          ],
+          "correct_answers": [
+            "The switch will forward all received frames to all other ports."
+          ],
+          "moodle_right_answer": "The correct answer is: The switch will forward all received frames to all other ports."
+        },
+        {
+          "number": 5,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "In an 802.1x deployment, which device is a supplicant?",
+          "short_question": "In 802.1X, which device is the supplicant?",
+          "options": [
+            "switch",
+            "access point",
+            "end-user station",
+            "RADIUS server"
+          ],
+          "correct_indices": [
+            2
+          ],
+          "correct_answers": [
+            "end-user station"
+          ],
+          "moodle_right_answer": "The correct answer is: end-user station"
+        },
+        {
+          "number": 6,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "A network administrator uses the spanning-tree loopguard default global configuration command to enable Loop Guard on switches. What components in a LAN are protected with Loop Guard?",
+          "short_question": "Which LAN components does Loop Guard protect?",
+          "options": [
+            "All BPDU Guard enabled ports.",
+            "All PortFast enabled ports.",
+            "All point-to-point links between switches.",
+            "All Root Guard enabled ports."
+          ],
+          "correct_indices": [
+            2
+          ],
+          "correct_answers": [
+            "All point-to-point links between switches."
+          ],
+          "moodle_right_answer": "The correct answer is: All point-to-point links between switches."
+        },
+        {
+          "number": 7,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "Which Cisco solution helps prevent MAC and IP address spoofing attacks?",
+          "short_question": "Which Cisco feature helps prevent MAC and IP spoofing?",
+          "options": [
+            "DHCP Snooping",
+            "IP Source Guard",
+            "Dynamic ARP Inspection",
+            "Port Security"
+          ],
+          "correct_indices": [
+            1
+          ],
+          "correct_answers": [
+            "IP Source Guard"
+          ],
+          "moodle_right_answer": "The correct answer is: IP Source Guard"
+        },
+        {
+          "number": 8,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "What is the result of a DHCP starvation attack?",
+          "short_question": "What is the result of a DHCP starvation attack?",
+          "options": [
+            "Legitimate clients are unable to lease IP addresses.",
+            "Clients receive IP address assignments from a rogue DHCP server.",
+            "The attacker provides incorrect DNS and default gateway information to clients.",
+            "The IP addresses assigned to legitimate clients are hijacked."
+          ],
+          "correct_indices": [
+            0
+          ],
+          "correct_answers": [
+            "Legitimate clients are unable to lease IP addresses."
+          ],
+          "moodle_right_answer": "The correct answer is: Legitimate clients are unable to lease IP addresses."
+        }
+      ]
+    },
+    {
+      "title": "Chapter 6 — Review",
+      "source_file": "Chapter 6 Review_ Attempt review _ HCMUS Moodle.html",
+      "source_sha256": "9b494f644c8eb7adb0a47b6421efb091793df772365c22a11eca93e3d0357154",
+      "question_count": 10,
+      "questions": [
+        {
+          "number": 1,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "Which requirement of secure communications is ensured by the implementation of MD5 or SHA hash generating algorithms?​",
+          "short_question": "MD5 or SHA hashing ensures which secure-communication requirement?",
+          "options": [
+            "authentication",
+            "integrity",
+            "confidentiality",
+            "nonrepudiation"
+          ],
+          "correct_indices": [
+            1
+          ],
+          "correct_answers": [
+            "integrity"
+          ],
+          "moodle_right_answer": "The correct answer is: integrity"
+        },
+        {
+          "number": 2,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "As data is being stored on a local hard disk, which method would secure the data from unauthorized access?",
+          "short_question": "How should data stored on a local hard disk be protected from unauthorized access?",
+          "options": [
+            "deletion of sensitive files",
+            "two factor authentication",
+            "a duplicate hard drive copy",
+            "data encryption"
+          ],
+          "correct_indices": [
+            3
+          ],
+          "correct_answers": [
+            "data encryption"
+          ],
+          "moodle_right_answer": "The correct answer is: data encryption"
+        },
+        {
+          "number": 3,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "Alice and Bob are using a digital signature to sign a document. What key should Alice use to sign the document so that Bob can make sure that the document came from Alice?",
+          "short_question": "Which key must Alice use to sign a document so Bob can verify it came from her?",
+          "options": [
+            "public key from Bob",
+            "username and password from Alice",
+            "private key from Bob",
+            "private key from Alice"
+          ],
+          "correct_indices": [
+            3
+          ],
+          "correct_answers": [
+            "private key from Alice"
+          ],
+          "moodle_right_answer": "The correct answer is: private key from Alice"
+        },
+        {
+          "number": 4,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "What technology has a function of using trusted third-party protocols to issue credentials that are accepted as an authoritative identity?",
+          "short_question": "Which technology uses trusted third parties to issue authoritative identity credentials?",
+          "options": [
+            "PKI certificates",
+            "symmetric keys",
+            "digital signatures",
+            "hashing algorithms"
+          ],
+          "correct_indices": [
+            0
+          ],
+          "correct_answers": [
+            "PKI certificates"
+          ],
+          "moodle_right_answer": "The correct answer is: PKI certificates"
+        },
+        {
+          "number": 5,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "The following message was encrypted using a Caesar cipher with a key of 5: ijkjsi ymj wjlnts What is the plaintext message?",
+          "short_question": "Decrypt Caesar ciphertext ijkjsi ymj wjlnts with key 5.",
+          "options": [
+            "defend the castle",
+            "defend the region",
+            "invade the castle",
+            "invade the region"
+          ],
+          "correct_indices": [
+            1
+          ],
+          "correct_answers": [
+            "defend the region"
+          ],
+          "moodle_right_answer": "The correct answer is: defend the region"
+        },
+        {
+          "number": 6,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "Which algorithm can ensure data integrity?",
+          "short_question": "Which algorithm can ensure data integrity?",
+          "options": [
+            "RSA",
+            "MD5",
+            "PKI",
+            "AES"
+          ],
+          "correct_indices": [
+            1
+          ],
+          "correct_answers": [
+            "MD5"
+          ],
+          "moodle_right_answer": "The correct answer is: MD5"
+        },
+        {
+          "number": 7,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "In which method used in cryptanalysis does the attacker know a portion of the plaintext and the corresponding ciphertext?​",
+          "short_question": "In which cryptanalysis method does the attacker know part of the plaintext and corresponding ciphertext?",
+          "options": [
+            "meet-in-the-middle",
+            "chosen-plaintext​",
+            "ciphertext",
+            "brute-force"
+          ],
+          "correct_indices": [
+            0
+          ],
+          "correct_answers": [
+            "meet-in-the-middle"
+          ],
+          "moodle_right_answer": "The correct answer is: meet-in-the-middle"
+        },
+        {
+          "number": 8,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "What is the keyspace of an encryption algorithm?",
+          "short_question": "What is the keyspace of an encryption algorithm?",
+          "options": [
+            "the set of procedures used to calculate asymmetric keys",
+            "the set of all possible values used to generate a key",
+            "the set of hash functions used to generate a key",
+            "the mathematical equation that is used to create a key"
+          ],
+          "correct_indices": [
+            1
+          ],
+          "correct_answers": [
+            "the set of all possible values used to generate a key"
+          ],
+          "moodle_right_answer": "The correct answer is: the set of all possible values used to generate a key"
+        },
+        {
+          "number": 9,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "What are two properties of a cryptographic hash function? (Choose two.)",
+          "short_question": "Which two properties describe a cryptographic hash function? (Choose two.)",
+          "options": [
+            "Hash functions can be duplicated for authentication purposes.",
+            "Complex inputs will produce complex hashes.",
+            "The input for a particular hash algorithm has to have a fixed size.",
+            "The output is a fixed length.",
+            "The hash function is one way and irreversible."
+          ],
+          "correct_indices": [
+            3,
+            4
+          ],
+          "correct_answers": [
+            "The output is a fixed length.",
+            "The hash function is one way and irreversible."
+          ],
+          "moodle_right_answer": "The correct answers are: The hash function is one way and irreversible. , The output is a fixed length."
+        },
+        {
+          "number": 10,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "What popular encryption algorithm requires that both the sender and receiver know a pre-shared key?",
+          "short_question": "Which popular encryption algorithm requires sender and receiver to share a pre-shared key?",
+          "options": [
+            "MD5",
+            "PKI",
+            "HMAC",
+            "AES"
+          ],
+          "correct_indices": [
+            3
+          ],
+          "correct_answers": [
+            "AES"
+          ],
+          "moodle_right_answer": "The correct answer is: AES"
+        }
+      ]
+    },
+    {
+      "title": "Chapter 7 — Review",
+      "source_file": "Chapter 7 Review_ Attempt review _ HCMUS Moodle.html",
+      "source_sha256": "8ed4cafbf56a4c26f55747a1c0aadb2277b15d1776616faf04e95f89af1c531a",
+      "question_count": 9,
+      "questions": [
+        {
+          "number": 1,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "Which two statements describe a remote access VPN? (Choose two.)",
+          "short_question": "Which two statements describe a remote-access VPN? (Choose two.)",
+          "options": [
+            "It requires static configuration of the VPN tunnel.",
+            "It may require VPN client software on hosts.",
+            "It is used to connect individual hosts securely to a company network over the Internet.",
+            "It connects entire networks to each other.",
+            "It requires hosts to send TCP/IP traffic through a VPN gateway."
+          ],
+          "correct_indices": [
+            1,
+            2
+          ],
+          "correct_answers": [
+            "It may require VPN client software on hosts.",
+            "It is used to connect individual hosts securely to a company network over the Internet."
+          ],
+          "moodle_right_answer": "The correct answers are: It may require VPN client software on hosts. , It is used to connect individual hosts securely to a company network over the Internet."
+        },
+        {
+          "number": 2,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Incorrect",
+          "original_question": "What type of traffic is supported by IPsec?",
+          "short_question": "What traffic type does IPsec support?",
+          "options": [
+            "IPsec supports layer 2 multicast traffic.",
+            "IPsec supports all IPv4 traffic.",
+            "IPsec supports all traffic permitted through an ACL.",
+            "IPsec only supports unicast traffic."
+          ],
+          "correct_indices": [
+            3
+          ],
+          "correct_answers": [
+            "IPsec only supports unicast traffic."
+          ],
+          "moodle_right_answer": "The correct answer is: IPsec only supports unicast traffic."
+        },
+        {
+          "number": 3,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "Which statement describes the effect of key length in deterring an attacker from hacking through an encryption key?",
+          "short_question": "How does key length affect resistance to key cracking?",
+          "options": [
+            "The length of a key will not vary between encryption algorithms.",
+            "The length of a key does not affect the degree of security.",
+            "The shorter the key, the harder it is to break.",
+            "The longer the key, the more key possibilities exist."
+          ],
+          "correct_indices": [
+            3
+          ],
+          "correct_answers": [
+            "The longer the key, the more key possibilities exist."
+          ],
+          "moodle_right_answer": "The correct answer is: The longer the key, the more key possibilities exist."
+        },
+        {
+          "number": 4,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "How is “tunneling” accomplished in a VPN?",
+          "short_question": "How is tunneling performed in a VPN?",
+          "options": [
+            "Packets are disguised to look like other types of traffic so that they will be ignored by potential attackers.",
+            "New headers from one or more VPN protocols encapsulate the original packets.",
+            "A dedicated circuit is established between the source and destination devices for the duration of the connection.",
+            "All packets between two hosts are assigned to a single physical medium to ensure that the packets are kept private."
+          ],
+          "correct_indices": [
+            1
+          ],
+          "correct_answers": [
+            "New headers from one or more VPN protocols encapsulate the original packets."
+          ],
+          "moodle_right_answer": "The correct answer is: New headers from one or more VPN protocols encapsulate the original packets."
+        },
+        {
+          "number": 5,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "What technology is used to negotiate security associations and calculate shared keys for an IPsec VPN tunnel?",
+          "short_question": "Which technology negotiates security associations and calculates shared keys for an IPsec tunnel?",
+          "options": [
+            "3DES",
+            "IKE",
+            "PSK",
+            "SHA"
+          ],
+          "correct_indices": [
+            1
+          ],
+          "correct_answers": [
+            "IKE"
+          ],
+          "moodle_right_answer": "The correct answer is: IKE"
+        },
+        {
+          "number": 6,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "Which statement accurately describes a characteristic of IPsec?",
+          "short_question": "Which statement accurately describes IPsec?",
+          "options": [
+            "IPsec is a framework of open standards that relies on existing algorithms.",
+            "IPsec works at the transport layer and protects data at the network layer.",
+            "IPsec is a framework of proprietary standards that depend on Cisco specific algorithms.",
+            "IPsec works at the application layer and protects all application data.",
+            "IPsec is a framework of standards developed by Cisco that relies on OSI algorithms."
+          ],
+          "correct_indices": [
+            0
+          ],
+          "correct_answers": [
+            "IPsec is a framework of open standards that relies on existing algorithms."
+          ],
+          "moodle_right_answer": "The correct answer is: IPsec is a framework of open standards that relies on existing algorithms."
+        },
+        {
+          "number": 7,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "Which is a requirement of a site-to-site VPN?",
+          "short_question": "What is required for a site-to-site VPN?",
+          "options": [
+            "It requires a client/server architecture.",
+            "It requires a VPN gateway at each end of the tunnel to encrypt and decrypt traffic.",
+            "It requires the placement of a VPN server at the edge of the company network.",
+            "It requires hosts to use VPN client software to encapsulate traffic."
+          ],
+          "correct_indices": [
+            1
+          ],
+          "correct_answers": [
+            "It requires a VPN gateway at each end of the tunnel to encrypt and decrypt traffic."
+          ],
+          "moodle_right_answer": "The correct answer is: It requires a VPN gateway at each end of the tunnel to encrypt and decrypt traffic."
+        },
+        {
+          "number": 8,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "Which two scenarios are examples of remote access VPNs? (Choose two.)",
+          "short_question": "Which two scenarios are remote-access VPNs? (Choose two.)",
+          "options": [
+            "A mobile sales agent is connecting to the company network via the Internet connection at a hotel.",
+            "All users at a large branch office can access company resources through a single VPN connection.",
+            "A toy manufacturer has a permanent VPN connection to one of its parts suppliers.",
+            "A small branch office with three employees has a Cisco ASA that is used to create a VPN connection to the HQ.",
+            "An employee who is working from home uses VPN client software on a laptop in order to connect to the company network."
+          ],
+          "correct_indices": [
+            0,
+            4
+          ],
+          "correct_answers": [
+            "A mobile sales agent is connecting to the company network via the Internet connection at a hotel.",
+            "An employee who is working from home uses VPN client software on a laptop in order to connect to the company network."
+          ],
+          "moodle_right_answer": "The correct answers are: An employee who is working from home uses VPN client software on a laptop in order to connect to the company network. , A mobile sales agent is connecting to the company network via the Internet connection at a hotel."
+        },
+        {
+          "number": 9,
+          "type": "multichoice",
+          "state_in_saved_attempt": "Correct",
+          "original_question": "Which two statements describe the IPsec protocol framework? (Choose two.)",
+          "short_question": "Which two statements describe the IPsec protocol framework? (Choose two.)",
+          "options": [
+            "AH provides integrity and authentication.",
+            "AH provides encryption and integrity.",
+            "AH provides both authentication and encryption.",
+            "AH uses IP protocol 51.",
+            "ESP uses UDP protocol 51."
+          ],
+          "correct_indices": [
+            0,
+            3
+          ],
+          "correct_answers": [
+            "AH provides integrity and authentication.",
+            "AH uses IP protocol 51."
+          ],
+          "moodle_right_answer": "The correct answers are: AH uses IP protocol 51. , AH provides integrity and authentication."
+        }
+      ]
+    }
+  ]
+}
