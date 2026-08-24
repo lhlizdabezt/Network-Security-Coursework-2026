@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title description">
+  <title id="title">Network Security Coursework 2026</title>
+  <desc id="description">Academic portfolio banner for secure management, verification, and cryptanalysis.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071724"/>
+      <stop offset="0.55" stop-color="#0d3348"/>
+      <stop offset="1" stop-color="#0b5d70"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#001018" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="360" fill="url(#background)"/>
+  <rect x="72" y="56" width="1056" height="248" rx="24" fill="#07131d" fill-opacity="0.48" stroke="#9ed7dc" stroke-opacity="0.28"/>
+  <g filter="url(#shadow)">
+    <rect x="96" y="86" width="116" height="116" rx="18" fill="#0c4155" stroke="#95d7d5" stroke-width="2"/>
+    <rect x="130" y="124" width="48" height="50" rx="8" fill="#d8efe9"/>
+    <rect x="140" y="105" width="28" height="34" rx="14" fill="none" stroke="#d8efe9" stroke-width="8"/>
+    <circle cx="154" cy="147" r="5" fill="#0b5368"/>
+    <rect x="151" y="150" width="6" height="12" rx="3" fill="#0b5368"/>
+  </g>
+  <text x="252" y="122" fill="#a8dfe0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" letter-spacing="3">ACADEMIC PORTFOLIO</text>
+  <text x="252" y="174" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700">Network Security Coursework</text>
+  <text x="252" y="213" fill="#d5e8e9" font-family="Arial, Helvetica, sans-serif" font-size="20">Secure management  |  Evidence  |  Cryptanalysis</text>
+  <text x="252" y="254" fill="#9fc6ca" font-family="Arial, Helvetica, sans-serif" font-size="16">Luong Hai Long  |  Student 22207056  |  2026</text>
+  <g>
+    <rect x="1012" y="94" width="74" height="12" rx="6" fill="#6bd7ca" opacity="0.35">
+      <animate attributeName="opacity" values="0.35;0.9;0.35" dur="4s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1012" y="120" width="50" height="12" rx="6" fill="#d1aa57" opacity="0.8"/>
+    <rect x="1012" y="146" width="62" height="12" rx="6" fill="#75a9c3" opacity="0.65"/>
+  </g>
+</svg>

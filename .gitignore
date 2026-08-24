@@ -1,0 +1,13 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+*.aux
+*.log
+*.tmp
+*.bak
+*.7z
+*.zip
+mineru_output*/
+_qa*/
+.codex/
+.agents/
