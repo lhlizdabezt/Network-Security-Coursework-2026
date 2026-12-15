@@ -4,7 +4,7 @@ This repository is an academic portfolio and personal study archive. Access to a
 
 ## Published material
 
-- Four student-labelled Cisco Packet Tracer activity-state files requested for the Network Security course.
+- Four student-labeled Cisco Packet Tracer activity-state files requested for the Network Security course.
 - Student-authored Typst report source, compiled output, and curated laboratory screenshots.
 - Two final-review guide projects with normalized data, Typst source, final PDFs, source figures, and QA records.
 - An English domain glossary for a separate Vigenere cryptanalysis exercise.
@@ -22,7 +22,7 @@ Packet Tracer activity shells and referenced Cisco course concepts remain the pr
 
 ## Claim boundary
 
-Lab 1 includes report and screenshot evidence from Cisco Packet Tracer. Labs 2-4 are published as student-labelled binary submissions; their internal assessment state must be checked in Packet Tracer. Lab 4's labelled file is byte-identical to an unlabelled local duplicate, so completion is not inferred from its filename.
+Lab 1 includes report and screenshot evidence from Cisco Packet Tracer. Labs 2-4 are published as student-labeled binary submissions; their internal assessment state must be checked in Packet Tracer. Lab 4's labeled file is byte-identical to an unlabeled local duplicate, so completion is not inferred from its filename.
 
 Simulation results do not establish production readiness, physical Cisco hardware validation, resilience against every attack, or compliance with an organizational standard. Any real deployment requires a device-specific threat model, credential policy, change control, logging design, and independent verification.
 

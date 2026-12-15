@@ -1,0 +1,7 @@
+4c3a24dc233dced84101e389dee89abd17ad67e11d0ceec0e358339aa23fa1df  labs/01-secure-passwords-ssh/report.pdf
+0c6f15b76bda6b18477c9f73949b24f488d1f6f706275e5ff661f11d960c70a0  labs/01-secure-passwords-ssh/Lab01-Secure-Passwords-and-SSH-Luong-Hai-Long.pka
+f0083636ea549317825c8dd907a210cc38034434cf95a979babe774b5ead0e01  labs/02-server-based-aaa/Lab02-TACACS-and-RADIUS-Luong-Hai-Long-22207056.pka
+348939117df8f588f6c5aacf6abf6f8f83afc9bb15b6decb3a1fe895afe3a4dd  labs/03-ip-acl-attack-mitigation/Lab03-IP-ACL-Attack-Mitigation-Luong-Hai-Long-22207056.pka
+c3ff4e83085f8b2c89cf9470e68b151d567ed0e1300d45ab58e37708f904f8ad  labs/04-layer-2-vlan-security/Lab04-Layer-2-VLAN-Security-Luong-Hai-Long-22207056.pka
+cdbbccc0df305911e0499ac3f0525cf533485f166f7a56cd6e2ad632f198c323  final-review/primary/Network-Security-Final-Review-Guide.pdf
+82e7ec14827d8d64396860bcca991a314f8bd3a245ecdf7355dad099e4b8333c  final-review/supplemental/Network-Security-Supplemental-Review-Guide.pdf

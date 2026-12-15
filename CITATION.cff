@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If this repository supports your work, cite the repository and its author."
 title: "Network Security Coursework 2026"
 type: software
-version: 1.1.0
-date-released: 2026-08-24
+version: 1.1.1
+date-released: 2026-12-15
 authors:
   - family-names: "Luong"
     given-names: "Hai Long"

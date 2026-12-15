@@ -5,7 +5,7 @@ Prepared on 24 August 2026 for release v1.1.0.
 | Source class | Decision | Reason |
 |---|---|---|
 | Student-authored secure-management report | Included | Primary portfolio artifact with traceable screenshots and reproducible Typst source |
-| Four requested student-labelled Packet Tracer files | Included | Explicitly requested assessment artifacts; one canonical copy per activity |
+| Four student-labeled Packet Tracer files | Included | One assessment file per activity |
 | Blank or duplicate Packet Tracer files | Excluded | Redundant and not evidence of student work |
 | Primary final-review guide project | Included | Normalized data, English public Typst presentation, final PDF, and QA record |
 | Supplemental final-review guide project | Included | Normalized data, 31 source figures, English public Typst presentation, final PDF, and QA record |

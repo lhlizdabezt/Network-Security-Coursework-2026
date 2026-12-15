@@ -6,10 +6,10 @@ The source tree under `D:\AnNinhMang` was scanned recursively before this releas
 
 | Lab | Source-state decision | Public path |
 |---|---|---|
-| 4.4.8 - Secure Passwords and SSH | Student-labelled solved file retained; distinct from the blank activity hash | `labs/01-secure-passwords-ssh/Lab01-Secure-Passwords-and-SSH-Luong-Hai-Long.pka` |
-| 7.4.9 - TACACS+ and RADIUS | Only student-labelled copy found | `labs/02-server-based-aaa/Lab02-TACACS-and-RADIUS-Luong-Hai-Long-22207056.pka` |
-| 8.6.5 - IP ACL Attack Mitigation | Only student-labelled copy found | `labs/03-ip-acl-attack-mitigation/Lab03-IP-ACL-Attack-Mitigation-Luong-Hai-Long-22207056.pka` |
-| 14.9.11 - Layer 2 VLAN Security | Labelled and unlabelled local names have the same SHA-256; one canonical copy retained | `labs/04-layer-2-vlan-security/Lab04-Layer-2-VLAN-Security-Luong-Hai-Long-22207056.pka` |
+| 4.4.8 - Secure Passwords and SSH | Student-labeled solved file retained; distinct from the blank activity hash | `labs/01-secure-passwords-ssh/Lab01-Secure-Passwords-and-SSH-Luong-Hai-Long.pka` |
+| 7.4.9 - TACACS+ and RADIUS | Only student-labeled copy found | `labs/02-server-based-aaa/Lab02-TACACS-and-RADIUS-Luong-Hai-Long-22207056.pka` |
+| 8.6.5 - IP ACL Attack Mitigation | Only student-labeled copy found | `labs/03-ip-acl-attack-mitigation/Lab03-IP-ACL-Attack-Mitigation-Luong-Hai-Long-22207056.pka` |
+| 14.9.11 - Layer 2 VLAN Security | Labeled and unlabeled local names have the same SHA-256; one canonical copy retained | `labs/04-layer-2-vlan-security/Lab04-Layer-2-VLAN-Security-Luong-Hai-Long-22207056.pka` |
 
 ## Final review projects
 

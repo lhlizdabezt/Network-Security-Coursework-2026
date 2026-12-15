@@ -1,6 +1,6 @@
 # Lab 2 - Configure Server-Based Authentication with TACACS+ and RADIUS
 
-Cisco Packet Tracer activity 7.4.9 is retained as the student-labelled submission file for centralized AAA practice.
+Cisco Packet Tracer activity 7.4.9 is retained as the student-labeled submission file for centralized AAA practice.
 
 ## Integrity record
 

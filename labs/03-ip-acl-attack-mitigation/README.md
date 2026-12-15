@@ -1,6 +1,6 @@
 # Lab 3 - Configure IP ACLs to Mitigate Attacks
 
-Cisco Packet Tracer activity 8.6.5 is retained as the student-labelled submission file for access-control validation in a simulated routed network.
+Cisco Packet Tracer activity 8.6.5 is retained as the student-labeled submission file for access-control validation in a simulated routed network.
 
 ## Integrity record
 
